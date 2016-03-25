@@ -31,7 +31,7 @@ Test these examples once the userscript is installed
 }
 ```
 
-#### Canvas
+#### Javascript (Canvas)
 
 ```js
 // code slightly modified from the source:
