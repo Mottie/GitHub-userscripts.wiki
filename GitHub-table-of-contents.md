@@ -1,0 +1,30 @@
+[[GitHub-code-colors]] | [[GitHub-issue-counts]] | GitHub-table-of-contents | [[GitHub-title-notification]] | [[Gist-to-dabblet]]
+
+# GitHub Table of Contents
+
+A userscript that adds a table of contents to both readme and wiki pages.
+
+* A draggable popup window is automatically added when rendered markdown is detected; there must be at least one anchor.
+* The TOC will refresh while switching between pages, and previewing markdown changes.
+* Click and hold on the header to move the TOC window. If it gets moved and you can't get it back, use the keyboard shortcut.
+* Click on the header icon to toggle the window between the upper right corner and its last position. Or use the keyboard shortcut.
+* Each anchor within the rendered markdown will be included in the TOC window.
+* Some anchor link text may be truncated, hover over the link to see the full title.
+* Click on the arrow next to the anchor link to collapse the sub-group.
+* To modify the "Table of Contents" text, open the userscript addon popup window and look for the "Set Table of Contents Title" setting.
+* Keyboard commands:
+  * Press <kbd>Esc</kbd> to "hide" the TOC in the upper right corner.
+  * Press <kbd>g</kbd> + <kbd>t</kbd>, within one second of each other, to toggle the TOC view.
+  * Press <kbd>g</kbd> + <kbd>r</kbd>, within one second of each other, to reset the TOC position.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toc.user.js) to install.
+* Then test it on [this page](https://github.com/sinatra/sinatra).
+
+## Screenshot
+
+![github-toc](https://cloud.githubusercontent.com/assets/136959/14096460/8f05ae3e-f52e-11e5-9194-8506ffb2068e.gif)
+
+## Change Log
+
+#### Version 1.0.0 (3/28/2016)
+
+* Initial commit

@@ -1,4 +1,4 @@
-[[GitHub-code-colors]] | [[GitHub-issue-counts]] | [[GitHub-title-notification]] | Gist-to-dabblet
+[[GitHub-code-colors]] | [[GitHub-issue-counts]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | Gist-to-dabblet
 
 # Gist to Dabblet
 
