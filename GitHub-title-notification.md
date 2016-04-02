@@ -12,6 +12,8 @@ A userscript that changes the document title if there are unread messages
 
 ## Screenshot
 
+![title-notification](https://cloud.githubusercontent.com/assets/136959/14227779/c9ea7382-f8ca-11e5-8c50-e4973d2831bc.png)
+
 ![github-title-notification](https://cloud.githubusercontent.com/assets/136959/14006552/629a3608-f13c-11e5-8037-ff669302088c.png)
 
 ## Change Log
