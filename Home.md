@@ -4,4 +4,5 @@ Go to the specific userscript page:
 * [[GitHub issue counts]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
+* [[GitHub toggle wiki sidebar]]
 * [[Gist to dabblet]]
