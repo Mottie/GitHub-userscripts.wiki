@@ -8,6 +8,7 @@ A userscript that adds a popup menu that allows toggling comments
 * Items include just about all timeline entries including title, label, milestone and other changes.
 * There is also an option to toggle reactions and "+1" comments; it does include emojis and "+1!!!!!!" type entries as well.
 * Toggle comments from specific users by clicking on their avatar in the popup menu.
+* All menu settings are saved except for specific user that have their comments hidden.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-comments.user.js) to install.
 
 ## Screenshot
