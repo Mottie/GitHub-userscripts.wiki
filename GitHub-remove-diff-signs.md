@@ -13,6 +13,10 @@ A userscript that removes the "+" and "-" from code diffs
 
 ## Change Log
 
+#### Version 1.0.1 (4/5/2016)
+
+* Add missing `@grant` parameter.
+
 #### Version 1.0.0 (4/5/2016)
 
 * Initial commit
