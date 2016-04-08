@@ -21,6 +21,12 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.1 (4/7/2016)
+
+* Consider any emoji as a +1 (e.g. cake, tada, etc)
+* Update selections after (ajax) page change.
+* Prevent JS error with a solitary empty comment.
+
 #### Version 1.0.0 (4/4/2016)
 
 * Initial commit
