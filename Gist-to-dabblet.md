@@ -20,6 +20,10 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ## Change Log
 
+#### Version 2.0.1 (4/7/2016)
+
+* Fix alphanumeric match of Gist Id.
+
 #### Version 2.0.0 (3/24/2016)
 
 * Updated & rewritten in plain javascript.
