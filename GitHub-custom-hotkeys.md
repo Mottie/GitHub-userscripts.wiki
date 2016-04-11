@@ -10,6 +10,7 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 * Adding a definition using this script *will* override GitHub's built-in hotkeys, so please be aware of this fact!
 * It might be best to use a key sequence that GitHub doesn't already use (e.g. <kbd>g</kbd> <kbd>1</kbd>, <kbd>g</kbd> <kbd>2</kbd>, etc).
 * JSON code can be copied from or pasted into this userscript settings panel to make it easy to transfer your hotkeys to and from other computers.
+* Definitions set by this userscript are *not* added to GitHub's "Keyboard shortcuts" panel (opened by pressing <kbd>?</kbd>).
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-custom-hotkeys.user.js) to install.
 
 ## Screenshot
