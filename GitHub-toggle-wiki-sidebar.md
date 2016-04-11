@@ -6,7 +6,7 @@ A userscript that adds a button to toggle the GitHub Wiki sidebar
 
 * This userscript only adds a button to GitHub wiki pages.
 * It works on both editable and non-editable page.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-wiki-sidebar.user.js) to install.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-wiki-sidebar.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18433-github-toggle-wiki-sidebar).
 
 ## Screenshot
 

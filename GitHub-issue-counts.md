@@ -6,7 +6,7 @@ A userscript that adds a repo issues count to the repository tab & organization 
 
 * This script makes it easy to see the total number of open issues & pull requests for each repository.
 * It works on both user & organization pages.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-counts.user.js) to install.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-counts.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/15560-github-show-repo-issues).
 
 ## Screen shots
 

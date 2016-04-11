@@ -8,7 +8,7 @@ A userscript that changes the document title if there are unread messages
 * This script only works on GitHub pages that contain a notification bell icon because it checks for a class name every 30 seconds.
 * The symbol and time interval can be changed using the userscript plugin popup window.
 * It does not currently use GitHub's API.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-title-notification.user.js) to install.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-title-notification.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18253-github-title-notification).
 
 ## Screenshot
 

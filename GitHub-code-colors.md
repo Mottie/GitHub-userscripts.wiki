@@ -8,7 +8,7 @@ A userscript that adds a color swatch next to the code color definition
 * Supports hex, rgb, rgba, hsl, hsla and all named colors.
 * Additional support for colors set inside strings (e.g. javascript or canvas).
 * It does not interfere if you copy & paste the code.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-colors.user.js) to install.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-colors.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18141-github-code-colors).
 
 ## Screenshot
 
