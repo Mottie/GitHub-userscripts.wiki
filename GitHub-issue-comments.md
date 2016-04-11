@@ -1,4 +1,4 @@
-[[GitHub-code-colors]] | GitHub-issue-comments | [[GitHub-issue-counts]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-issue-comments | [[GitHub-issue-counts]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
 
 # GitHub Issue Comments
 
@@ -20,6 +20,10 @@ A userscript that adds a popup menu that allows toggling comments
 ![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/14270725/8c846c4e-fab6-11e5-9e23-27d95429b033.png)
 
 ## Change Log
+
+#### Version 1.0.2 (4/10/2016)
+
+* Include "pleeeassseee" comments when removing +1s.
 
 #### Version 1.0.1 (4/7/2016)
 

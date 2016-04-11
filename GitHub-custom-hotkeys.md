@@ -1,0 +1,203 @@
+[[GitHub-code-colors]] | GitHub custom hotkeys | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+
+# GitHub Custom Hotkeys
+
+A userscript that allows you to add custom GitHub keyboard hotkeys
+
+* Keyboard shortcuts are added using GitHub's "hotkey" method.
+* A hotkey will not execute any code, it is set up to only be associated with a URL.
+* Custom hotkeys in this userscript can be scoped to specific GitHub URLs so they only work on those pages.
+* Adding a definition using this script *will* override GitHub's built-in hotkeys, so please be aware of this fact!
+* It might be best to use a key sequence that GitHub doesn't already use (e.g. <kbd>g</kbd> <kbd>1</kbd>, <kbd>g</kbd> <kbd>2</kbd>, etc).
+* JSON code can be copied from or pasted into this userscript settings panel to make it easy to transfer your hotkeys to and from other computers.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-custom-hotkeys.user.js) to install.
+
+## Screenshot
+
+![hotkey-settings](https://cloud.githubusercontent.com/assets/136959/14413597/63a1fe1c-ff44-11e5-9697-fdfaa85b4fcd.png)
+
+## Setup
+
+### Open the settings panel
+
+* Open the settings panel by pressing "F1" (default setting). Feel free to change this hotkey as desired.
+* Or, click on your avatar and select "GitHub Hotkey Settings".
+
+### Panel Elements
+
+![hotkey-panel-elements](https://cloud.githubusercontent.com/assets/136959/14413480/1be69c48-ff41-11e5-9757-2b55d057095e.png)
+
+#### Header
+
+* The help (`?`) button will open this wiki page.
+* The code (`{}`) button will toggle the view of a textarea containing the JSON code equivalent of the current settings.
+* The close (`x`) button will save the settings and close the panel.
+
+#### Scope block
+
+Each scope block contains:
+* An editable label (except for the first block).
+* A delete (`x`) button next to the label to completely remove that scope.
+* A `+ Click to add a new hotkey` button which adds a new hotkey block.
+
+Below the last scope block is a `+ Click to add a new scope` button to add a new scope block.
+
+#### Hotkey block
+
+Each hotkey block contains:
+* A hotkey &amp; URL input.
+* A delete (`x`) button to the right of the inputs will remove the hotkey block.
+
+Below the last hotkey block is a `+ Click to add a new hotkey` button to add a new hotkey block.
+
+### Add or edit a Scope
+
+* **A scope is a grouping of hotkeys that will only be applied to a set URL**.
+* The "All of GitHub..." scope applies to all GitHub pages and subdomains.
+* A custom scope can be added to:
+  * Target a specific page (e.g. `http://github.com/search`, or `{root}/search` using a placeholder).
+  * Target a type of page (e.g. `{repo}/issue` will only apply to the issue pages of the current repository).
+* To add a new scope, click on the `+ Click to add a new scope` button at the bottom of the settings panel.
+* Click on the `Enter Scope` label to edit the scope.
+* A scope with an invalid URL will silently fail &amp; any hotkeys within the scope will be ignored.
+* Closing the settings panel will update all changes which will be immediately available for use.
+
+### Add or edit a Hotkey
+
+* **A hotkey is a keyboard key or sequence of keys that when pressed will apply the associated URL**.
+* Hotkeys can only be added inside a defined scope.
+* Hotkeys will not be active outside their scope.
+* To add a hotkey, click on the `+ Click to add a new hotkey` button inside the desired scope.
+* Two inputs will be added for every entry, because a hotkey is a combination of the a keyboard key (or sequence) and a URL.
+* Enter any hotkey or sequence of hotkeys. Please review the [valid hotkeys](#valid-hotkeys) section below.
+* Enter the target URL (full URL, URL using a placeholder, or hash) to be applied after the sequence has been completed (e.g. `{repo}/issues` - see the [valid hotkey URLs](#valid-hotkey-urls) section below.
+* Closing the settings panel will update all changes which will be immediately available for use.
+
+### Add or edit JSON
+
+![hotkeys-code](https://cloud.githubusercontent.com/assets/136959/14413602/82bede96-ff44-11e5-8536-01b44c577f81.png)
+
+* In the hotkey settings panel header is a code (`{}`) button which will toggle the view of a textarea that contains the current hotkey settings in JSON format.
+* Copy this JSON to other computers to transfer your desired settings quickly and easily.
+* Note: changes to the JSON will only be applied
+  * If the JSON is valid
+  * Immediately after content is pasted into the textarea (<kbd>ctrl</kbd> or <kbd>Command</kbd> <kbd>v</kbd>).
+  * If you want to edit the JSON instead of using the main settings panel, then edit, select all, copy and then repaste the JSON into the textarea.
+
+### Remove a scope
+
+* To remove a scope, click the delete (`x`) button to the right of the scope label. The `x` will turn red when hovered.
+* Any hotkeys within the scope will be removed &amp; can not be restored.
+
+### Remove a hotkey
+
+* To remove a hotkey block, click the delete (`x`) button to the right of the hotkey inputs. The `x` will turn red when hovered.
+* Any values within the hotkey and url inputs will be remove &amp; can not be restored.
+
+### Remove all hotkeys & scopes
+
+* To remove all hotkey settings &amp; scopes, click on the code (`{}`) button to reveal the textarea.
+* Enter `[]`.
+* All hotkeys &amp; scopes will be removed from the panel.
+* Any active hotkeys applied to the page will be removed once the settings panel is closed.
+
+### Valid Hotkeys
+
+* Only a sequence of hotkeys will work in GitHub's hotkey module; e.g. `g g` means that the `g` key is pressed &amp; released, then the `g` key is pressed &amp; released again.
+* More than two hotkeys in the sequence is also valid; e.g. `"g 1 2"`.
+* Hotkey combinations (e.g. `ctrl+q`) *can not* be used.
+
+#### Key or key sequence
+
+From looking at the source, it appears the following keys are permitted:
+
+<kbd>backspace</kbd>, <kbd>tab</kbd>, <kbd>enter</kbd>, <kbd>shift</kbd>, <kbd>ctrl</kbd>, <kbd>alt</kbd>, <kbd>pause</kbd>, <kbd>capslock</kbd>, <kbd>esc</kbd>, <kbd>space</kbd>, <kbd>pageup</kbd>, <kbd>pagedown</kbd>, <kbd>end</kbd>, <kbd>home</kbd>, <kbd>left</kbd>, <kbd>up</kbd>, <kbd>right</kbd>, <kbd>down</kbd>, <kbd>insert</kbd>, <kbd>del</kbd>, <kbd>0</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>, <kbd>a</kbd>, <kbd>b</kbd>, <kbd>c</kbd>, <kbd>d</kbd>, <kbd>e</kbd>, <kbd>f</kbd>, <kbd>g</kbd>, <kbd>h</kbd>, <kbd>i</kbd>, <kbd>j</kbd>, <kbd>k</kbd>, <kbd>l</kbd>, <kbd>m</kbd>, <kbd>n</kbd>, <kbd>o</kbd>, <kbd>p</kbd>, <kbd>q</kbd>, <kbd>r</kbd>, <kbd>s</kbd>, <kbd>t</kbd>, <kbd>u</kbd>, <kbd>v</kbd>, <kbd>w</kbd>, <kbd>x</kbd>, <kbd>y</kbd>, <kbd>z</kbd>, <kbd>meta</kbd>, <kbd>0</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>, <kbd>*</kbd>, <kbd>+</kbd>, <kbd>-</kbd>, <kbd>.</kbd>, <kbd>/</kbd>, <kbd>f1</kbd>, <kbd>f2</kbd>, <kbd>f3</kbd>, <kbd>f4</kbd>, <kbd>f5</kbd>, <kbd>f6</kbd>, <kbd>f7</kbd>, <kbd>f8</kbd>, <kbd>f9</kbd>, <kbd>f10</kbd>, <kbd>f11</kbd>, <kbd>f12</kbd>, <kbd>numlock</kbd>, <kbd>scroll</kbd>, <kbd>=</kbd>, <kbd>,</kbd>, <kbd>-</kbd>, <kbd>.</kbd>, <kbd>/</kbd>, <kbd>`</kbd>, <kbd>[</kbd>, <kbd>&#92;</kbd>, <kbd>]</kbd>, <kbd>'</kbd>
+
+#### Modifiable keys
+
+These keys can be added (as a sequence, not a combo) after an <kbd>alt</kbd>, <kbd>ctrl</kbd>, <kbd>meta</kbd> or <kbd>shift</kbd> key.
+
+<kbd>)</kbd>, <kbd>!</kbd>, <kbd>@</kbd>, <kbd>#</kbd>, <kbd>$</kbd>, <kbd>%</kbd>, <kbd>^</kbd>, <kbd>&</kbd>, <kbd>*</kbd>, <kbd>(</kbd>, <kbd>A</kbd>, <kbd>B</kbd>, <kbd>C</kbd>, <kbd>D</kbd>, <kbd>E</kbd>, <kbd>F</kbd>, <kbd>G</kbd>, <kbd>H</kbd>, <kbd>I</kbd>, <kbd>J</kbd>, <kbd>K</kbd>, <kbd>L</kbd>, <kbd>M</kbd>, <kbd>N</kbd>, <kbd>O</kbd>, <kbd>P</kbd>, <kbd>Q</kbd>, <kbd>R</kbd>, <kbd>S</kbd>, <kbd>T</kbd>, <kbd>U</kbd>, <kbd>V</kbd>, <kbd>W</kbd>, <kbd>X</kbd>, <kbd>Y</kbd>, <kbd>Z</kbd>, <kbd>:</kbd>, <kbd>+</kbd>, <kbd><</kbd>, <kbd>_</kbd>, <kbd>></kbd>, <kbd>?</kbd>, <kbd>~</kbd>, <kbd>{</kbd>, <kbd>|</kbd>, <kbd>}</kbd>, <kbd>&quot;</kbd>
+
+**Note:**
+
+**Ok, this is *really* weird**, but it is how GitHub set it up... when you use a modifier key like <kbd>shift</kbd>, the modifier key is first pressed *then* released, followed by the pressing and releasing of the next key.
+
+That being said, this method does not appear to work for the <kbd>alt</kbd> key in Windows because pressing that key once takes focus away from the browser window. Pressing it a second time will return focus, but then this appears to break the hotkey sequence.
+
+Your results may vary.
+
+### Valid Hotkey URLs
+
+The following placeholders can be used within the hotkey scope &amp; URL.
+
+| Placeholder  | Description                                                                                |
+|--------------|--------------------------------------------------------------------------------------------|
+| `{root}`     | Always points to `https://github.com`                                                      |
+| `{origin}`   | Points to the (sub)domain, e.g on any gist page it will be `https://gist.github.com`       |
+| `{me}`       | Points to your user profile page. This uses your login name.                               |
+| `{m}`        | Contains your user name.                                                                   |
+| `{user}`     | Points to the current user profile page, e.g. `https://github.com/Mottie`                  |
+| `{u}`        | Contains the current user name, e.g. `Mottie`                                              |
+| `{repo}`     | Points to the current repo home page, e.g. `https://github.com/Mottie/GitHub-userscripts`  |
+| `{r}`        | Contains the current repo name, e.g. `GitHub-userscripts`                                  |
+| `{tab}`      | Points to the current repo tab, e.g. `https://github.com/Mottie/GitHub-userscripts/issues` |
+| `{t}`        | Contains the current tab name, e.g. `issues`                                               |
+| `{upstream}` | Points to the upstream repository only if the current repository is a fork.                |
+| `{issue}`    | Contains the current issue number, if on an issue page.                                    |
+| `{issue+#}` or `{issue-#}` | Gets replaces with the current issue number plus or minus a number.<br>Here are some examples:<ul><li>`{issue+1}` points to the current issue plus one</li><li>`{issue+10}` points to the current issue number plus ten.</li><li>`{issue-1}` points to the current issue minus one.</li></ul> |
+| `{page+#}` or `{page-#}` | Gets replaces the page search parameter with the page plus or minus a number.<br>Here are some examples:<ul><li>`{page+1}` points to the current page plus one</li><li>`{page+10}` points to the current page number plus ten.</li><li>`{page-1}` points to the current page minus one.</li></ul> |
+
+* If the placeholder data doesn't exist, then the URL is considered invalid and associated hotkeys will not be applied.
+* For example, if a hotkey is in the "All of GitHub..." scope and can not be defined, then the hotkey will not work; i.e. when the browser is set to `http://github.com`, then the `{repo}` placeholder will not be valid and any associated hotkeys will not be active.
+* Hotkey URLs can also contain hash tags. This userscript opens the settings panel when a `#hotkey-settings` hash exists in the URL.
+
+## Closing the settings panel
+
+Any of the following actions will close the custom hotkey settings panel:
+
+* Press <kbd>Esc</kbd>.
+* Click outside the panel.
+* Click the close (`x`) key in the header.
+
+Before the panel disappears, all settings are saved. So do not close the browser tab if any changes were made to these settings.
+
+## Examples
+
+Here is a basic hotkey example (paste this JSON into the code window)
+
+```js
+{
+  "all": [
+    { "f1" : "#hotkey-settings" },
+    { "g g": "{repo}/graphs" },
+    { "g p": "{repo}/pulse" },
+    { "g u": "{user}" },
+    { "g s": "{upstream}" }
+  ],
+  "{repo}/issues": [
+    { "g right": "{issue+1}" },
+    { "g left": "{issue-1}" }
+  ],
+  "{root}/search": [
+    { "g right": "{page+1}" },
+    { "g left": "{page-1}" }
+  ]
+}
+```
+
+* The `"all"` scope refers to hotkeys that are applied to all GitHub pages, including subdomains.
+* The "f1" entry opens the hotkeys settings panel for this userscript; alternatively, click on your avatar in the upper right corner and select "GitHub Hotkey Settings".
+* The first entry `"g g"` is the sequence of <kbd>g</kbd> followed by another <kbd>g</kbd> key pressed and released separately. Use a space between key definitions if more than one hotkey is added.
+* The second entry `"g p"` is already set by GitHub as a hotkey that goes to the current repository's pull request page. This setting **will** override the original and the key sequence will go to the pulse page instead.
+* `"g u"` points to the owner of the current repo. Use a `{me}` placeholder instead of `{user}` to point to your own profile page.
+* The `"g s"` hotkey example will only work when viewing a forked repository, otherwise the `{upstream}` hotkey sequence will not be active.
+* There are special placeholders in the custom scopes:
+  * `{issue+#}` and `{issue-#}` - these placeholders will only work on issue pages, allowing incrementing or decrementing the current issue number. It can not determine if the targeted issue is open or closed.
+  * `{page+#}` and `{page-#}` - these placeholders only work when a search query (`?q=`) is active in the current URL. It increments or decrements the result page number.
+
+## Change Log
+
+#### Version 0.1.0 (4/10/2016)
+
+* Initial commit

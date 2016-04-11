@@ -1,6 +1,7 @@
 Go to the specific userscript page:
 
 * [[GitHub code colors]]
+* [[GitHub custom hotkeys]]
 * [[GitHub issue comments]]
 * [[GitHub issue counts]]
 * [[Github remove diff signs]]
