@@ -21,6 +21,10 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.3 (5/17/2016)
+
+* Fix checkmark wrap in Firefox ([ref](https://greasyfork.org/en/forum/discussion/9166/x)).
+
 #### Version 1.0.2 (4/10/2016)
 
 * Include "pleeeassseee" comments when removing +1s.
