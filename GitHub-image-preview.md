@@ -16,6 +16,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+#### Version 1.0.2 (5/18/2016)
+
+* Show file extension for non-image files.
+
 #### Version 1.0.1 (5/18/2016)
 
 * Increase check display mode delay on init.
