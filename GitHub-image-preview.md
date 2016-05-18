@@ -2,7 +2,7 @@
 
 # GitHub Image Preview
 
-A userscript that adds buttons to
+A userscript that allows the previewing of repository images.
 
 * This script adds the ability to preview images (png, jpg, jpeg, gif, tif, tiff, bmp, webp and svg).
 * There are two preview modes:
