@@ -1,0 +1,21 @@
+[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-image-preview | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+
+# GitHub Image Preview
+
+A userscript that adds buttons to
+
+* This script adds the ability to preview images (png, jpg, jpeg, gif, tif, tiff, bmp, webp and svg).
+* There are two preview modes:
+  * Mini preview where the image maximum size is around 180 pixels x 130 pixels in size.
+  * Full height image preview (870 pixels maximum width with proportional height).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-image-preview.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/19773-github-image-preview).
+
+## Screenshot
+
+![image-preview](https://cloud.githubusercontent.com/assets/136959/15345789/c60ba684-1c77-11e6-86fd-dada166324e6.gif)
+
+## Change Log
+
+#### Version 1.0.0 (5/17/2016)
+
+* Initial commit
