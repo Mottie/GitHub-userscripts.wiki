@@ -16,6 +16,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+#### Version 1.0.1 (5/18/2016)
+
+* Increase check display mode delay on init.
+
 #### Version 1.0.0 (5/17/2016)
 
 * Initial commit
