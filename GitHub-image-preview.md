@@ -16,6 +16,12 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+#### Version 1.0.4 (5/19/2016)
+
+* Fix file extension display:
+  * Ignore extensionless files (e.g. "LICENSE").
+  * Ignore files starting with a period (e.g. ".gitignore").
+
 #### Version 1.0.3 (5/18/2016)
 
 * Add `@connect` setting to prevent popup warnings.
