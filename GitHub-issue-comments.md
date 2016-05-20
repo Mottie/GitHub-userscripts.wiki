@@ -21,6 +21,10 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.4 (5/19/2016)
+
+* Remove regex test, use replace instead. Hide plus 1 was including "Fixes gh-123" comments.
+
 #### Version 1.0.3 (5/17/2016)
 
 * Fix checkmark wrap in Firefox ([ref](https://greasyfork.org/en/forum/discussion/9166/x)).
