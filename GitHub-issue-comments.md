@@ -21,6 +21,10 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.5 (5/22/2016)
+
+* Include a count of hidden items in the menu.
+
 #### Version 1.0.4 (5/19/2016)
 
 * Remove regex test, use replace instead. Hide plus 1 was including "Fixes gh-123" comments.
