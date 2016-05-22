@@ -1,4 +1,4 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-image-preview | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-image-preview | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
 
 # GitHub Image Preview
 
@@ -15,6 +15,10 @@ A userscript that allows the previewing of repository images.
 ![image-preview](https://cloud.githubusercontent.com/assets/136959/15345789/c60ba684-1c77-11e6-86fd-dada166324e6.gif)
 
 ## Change Log
+
+#### Version 1.0.5 (5/21/2016)
+
+* Move file extension text over the file icon.
 
 #### Version 1.0.4 (5/19/2016)
 
