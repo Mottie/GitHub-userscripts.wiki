@@ -17,7 +17,7 @@ A userscript that adds a popup menu that allows toggling comments
 
 #### Menu (with ZenHub installed)
 
-![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/14270725/8c846c4e-fab6-11e5-9e23-27d95429b033.png)
+![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/15455107/da04fd8e-200f-11e6-9039-2e06c5c359c2.png)
 
 ## Change Log
 
