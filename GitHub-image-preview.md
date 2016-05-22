@@ -16,6 +16,11 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+#### Version 1.0.6 (5/22/2016)
+
+* Support submodules & non-links.
+* Add link colors to non-image files.
+
 #### Version 1.0.5 (5/21/2016)
 
 * Move file extension text over the file icon.

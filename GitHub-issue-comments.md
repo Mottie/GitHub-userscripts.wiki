@@ -21,9 +21,10 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
-#### Version 1.0.5 (5/22/2016)
+#### Version 1.0.5 & 1.0.6 (5/22/2016)
 
 * Include a count of hidden items in the menu.
+* Only run script on issue pages.
 
 #### Version 1.0.4 (5/19/2016)
 
