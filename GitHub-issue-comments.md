@@ -21,6 +21,10 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.8 (5/24/2016)
+
+* Hide more comments, but don't count authors twice.
+
 #### Version 1.0.7 (5/23/2016)
 
 * Do not remove link only comments (see [these comments](https://github.com/isaacs/github/issues/618#issuecomment-200869630)).
