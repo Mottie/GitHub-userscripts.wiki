@@ -21,6 +21,12 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Change Log
 
+#### Version 1.0.7 (5/23/2016)
+
+* Do not remove link only comments (see [these comments](https://github.com/isaacs/github/issues/618#issuecomment-200869630)).
+* Add hidden +1 count to top post. Requested [here](https://github.com/isaacs/github/issues/64).
+* Ayti yodate after "View more" comments is used (see [a link here](https://github.com/isaacs/github/issues/215#issuecomment-110343438)).
+
 #### Version 1.0.5 & 1.0.6 (5/22/2016)
 
 * Include a count of hidden items in the menu.
