@@ -39,7 +39,7 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 * Do not remove link only comments (see [these comments](https://github.com/isaacs/github/issues/618#issuecomment-200869630)).
 * Add hidden +1 count to top post. Requested [here](https://github.com/isaacs/github/issues/64).
-* Ayti yodate after "View more" comments is used (see [a link here](https://github.com/isaacs/github/issues/215#issuecomment-110343438)).
+* Auto update after "View more" comments is used (see [a link here](https://github.com/isaacs/github/issues/215#issuecomment-110343438)).
 
 #### Version 1.0.5 & 1.0.6 (5/22/2016)
 
