@@ -199,6 +199,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+#### Version 0.2.0 (5/25/2016)
+
+* Add more to the list of non-user pages (e.g. "github.com/contact").
+
 #### Version 0.1.0 (4/10/2016)
 
 * Initial commit

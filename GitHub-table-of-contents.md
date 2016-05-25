@@ -25,6 +25,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+#### Version 1.0.1 (5/25/2016)
+
+* Prevent JS errors on pages with no ".header".
+
 #### Version 1.0.0 (3/28/2016)
 
 * Initial commit
