@@ -19,7 +19,9 @@ A userscript that adds a popup menu that allows toggling comments
 
 ![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/15455157/8429a26e-2011-11e6-980e-33ace4d3c786.png)
 
-#### Reaction text (repeat +1s removed, so this number may not match the "Hide +1s" value)
+#### Reaction text
+
+Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ![github-issue-comments-reaction-text](https://cloud.githubusercontent.com/assets/136959/15557225/8758c518-2297-11e6-9c46-f859d4578177.png)
 
