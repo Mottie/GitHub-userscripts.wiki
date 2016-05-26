@@ -20,9 +20,13 @@ A userscript that adds a repo issues count to the repository tab & organization 
 
 ## Change Log
 
+#### Version 2.3.2 (5/25/2016)
+
+* Prevent JS error on "github.com/stars" page.
+
 #### Version 2.3.1 (4/11/2016)
 
-* Issue count: Add @connect setting ([ref](https://greasyfork.org/en/forum/discussion/7853/devs-tampermonkeys-upcoming-support-of-connect-may-break-scripts-with-gm-xmlhttprequest#latest)).
+* Add `@connect` setting ([ref](https://greasyfork.org/en/forum/discussion/7853/devs-tampermonkeys-upcoming-support-of-connect-may-break-scripts-with-gm-xmlhttprequest#latest)).
 
 #### Version 2.3.0 (3/24/2016)
 
