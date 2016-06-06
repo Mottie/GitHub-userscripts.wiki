@@ -27,6 +27,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+#### Version 1.0.10 (6/6/2016)
+
+* Use native element matches.
+
 #### Version 1.0.9 (5/25/2016)
 
 * Remove parentheses from reaction count.

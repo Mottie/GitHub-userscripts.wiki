@@ -10,7 +10,8 @@ A userscript that adds a table of contents to both readme and wiki pages.
 * Click on the header icon to toggle the window between the upper right corner and its last position. Or use the keyboard shortcut.
 * Each anchor within the rendered markdown will be included in the TOC window.
 * Some anchor link text may be truncated, hover over the link to see the full title.
-* Click on the arrow next to the anchor link to collapse the sub-group.
+* Click on the arrow next to the anchor link to toggle the sub-group.
+* <kbd>Shift</kbd> + Click on the arrow next to the anchor to toggle *all* same level items.
 * To modify the "Table of Contents" text, open the userscript addon popup window and look for the "Set Table of Contents Title" setting.
 * Keyboard commands:
   * Press <kbd>Esc</kbd> to "hide" the TOC in the upper right corner.
@@ -24,6 +25,12 @@ A userscript that adds a table of contents to both readme and wiki pages.
 ![github-toc](https://cloud.githubusercontent.com/assets/136959/14096460/8f05ae3e-f52e-11e5-9194-8506ffb2068e.gif)
 
 ## Change Log
+
+#### Version 1.1.0 (6/6/2016)
+
+* <kbd>Shift</kbd> + Click now toggles all same level items.
+* Don't show TOC when less than 3 listings.
+* Code cleanup.
 
 #### Version 1.0.1 (5/25/2016)
 
