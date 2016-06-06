@@ -26,6 +26,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+#### Version 1.1.1 (6/6/2016)
+
+* Only clicking on an arrow will toggle the sub-group.
+
 #### Version 1.1.0 (6/6/2016)
 
 * <kbd>Shift</kbd> + Click now toggles all same level items.
