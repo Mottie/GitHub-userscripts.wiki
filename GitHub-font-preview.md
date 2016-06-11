@@ -1,0 +1,21 @@
+[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-font-preview | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+
+# GitHub Font Preview
+
+A userscript that adds a font file preview
+
+* This script adds the ability to preview fonts & glyphs.
+* Currently ony OpenType (otf), TrueType (ttf) and Web Open (woff; not woff2) font formats are supported.
+* [opentype.js](http://opentype.js.org/) is used for font rendering and the preview code has been blantantly copied from the [font inspector](http://opentype.js.org/font-inspector.html) and [glyph inspector](http://opentype.js.org/glyph-inspector.html) demos (Copyright © 2015 Frederik De Bleser; MIT license).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-font-preview.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20479-github-font-preview).
+* After installing, try the userscript on this page: [Font-Awesome](https://github.com/FortAwesome/Font-Awesome/tree/master/fonts).
+
+## Screenshot
+
+![github-font-preview](https://cloud.githubusercontent.com/assets/136959/15985700/1f328b04-2fbc-11e6-9c11-ce3aa9e47e31.gif)
+
+## Change Log
+
+#### Version 1.0.0 (6/11/2016)
+
+* Initial commit

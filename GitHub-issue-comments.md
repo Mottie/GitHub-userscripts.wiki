@@ -1,4 +1,4 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-image-preview]] | GitHub-issue-comments | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
+[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | GitHub-issue-comments | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
 
 # GitHub Issue Comments
 
