@@ -150,7 +150,7 @@ The following placeholders can be used within the hotkey scope &amp; URL.
 | `{page+#}` or `{page-#}` | Gets replaces the page search parameter with the page plus or minus a number.<br>Here are some examples:<ul><li>`{page+1}` points to the current page plus one</li><li>`{page+10}` points to the current page number plus ten.</li><li>`{page-1}` points to the current page minus one.</li></ul> |
 
 * If the placeholder data doesn't exist, then the URL is considered invalid and associated hotkeys will not be applied.
-* For example, if a hotkey is in the "All of GitHub..." scope and can not be defined, then the hotkey will not work; i.e. when the browser is set to `http://github.com`, then the `{repo}` placeholder will not be valid and any associated hotkeys will not be active.
+* For example, if a hotkey is in the "All of GitHub..." scope and can not be defined, then the hotkey will not work; e.g. when the browser is set to `http://github.com`, then the `{repo}` placeholder will not be valid and any associated hotkeys will not be active.
 * Hotkey URLs can also contain hash tags. This userscript opens the settings panel when a `#hotkey-settings` hash exists in the URL.
 
 ## Closing the settings panel

@@ -16,6 +16,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+#### Version 1.0.1 (6/11/2016)
+
+* Show "Undefined" for empty font tables; usually the Font Variations (`fvar`) table.
+
 #### Version 1.0.0 (6/11/2016)
 
 * Initial commit

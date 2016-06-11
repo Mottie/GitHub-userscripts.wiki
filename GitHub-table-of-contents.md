@@ -4,10 +4,10 @@
 
 A userscript that adds a table of contents to both readme and wiki pages.
 
-* A draggable popup window is automatically added when rendered markdown is detected; there must be at least one anchor.
+* A draggable popup window is automatically added when rendered markdown is detected; there must be at least three anchors.
 * The TOC will refresh while switching between pages, and previewing markdown changes.
-* Click and hold on the header to move the TOC window. If it gets moved and you can't get it back, use the keyboard shortcut.
-* Click on the header icon to toggle the window between the upper right corner and its last position. Or use the keyboard shortcut.
+* Click and hold on the header to move the TOC window. If it gets moved and you can't get it back, use the keyboard shortcut to reset the position.
+* Click on the header icon to toggle the window between the upper right corner and its last position. Or use the keyboard shortcut to toggle the view.
 * Each anchor within the rendered markdown will be included in the TOC window.
 * Some anchor link text may be truncated, hover over the link to see the full title.
 * Click on the arrow next to the anchor link to toggle the sub-group.
