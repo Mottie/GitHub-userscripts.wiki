@@ -6,7 +6,7 @@ A userscript that adds a font file preview
 
 * This script adds the ability to preview fonts & glyphs.
 * Currently ony OpenType (otf), TrueType (ttf) and Web Open (woff; not woff2) font formats are supported.
-* [opentype.js](http://opentype.js.org/) is used for font rendering and the preview code has been blantantly copied from the [font inspector](http://opentype.js.org/font-inspector.html) and [glyph inspector](http://opentype.js.org/glyph-inspector.html) demos (Copyright © 2015 Frederik De Bleser; MIT license).
+* [opentype.js](http://opentype.js.org/) is used for font rendering and the preview code has been blatantly copied from the [font inspector](http://opentype.js.org/font-inspector.html) and [glyph inspector](http://opentype.js.org/glyph-inspector.html) demos (Copyright © 2015 Frederik De Bleser; MIT license).
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-font-preview.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20479-github-font-preview).
 * After installing, try the userscript on this page: [Font-Awesome](https://github.com/FortAwesome/Font-Awesome/tree/master/fonts).
 
