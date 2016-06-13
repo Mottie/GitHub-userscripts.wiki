@@ -12,7 +12,7 @@ A userscript that adds a font file preview
 
 ## Screenshot
 
-![github-font-preview](https://cloud.githubusercontent.com/assets/136959/15985700/1f328b04-2fbc-11e6-9c11-ce3aa9e47e31.gif)
+![github-font-preview](https://cloud.githubusercontent.com/assets/136959/15997539/fac278ca-30fa-11e6-8ecf-7e95f5ff9694.gif)
 
 ## Change Log
 
