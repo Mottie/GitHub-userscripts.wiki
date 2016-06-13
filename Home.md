@@ -8,6 +8,7 @@ Go to the specific userscript page:
 * [[GitHub issue counts]]
 * [[GitHub issue highlighter]]
 * [[GitHub remove diff signs]]
+* [[GitHub rtl comments]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
 * [[GitHub toggle wiki sidebar]]
