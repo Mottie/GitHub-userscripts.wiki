@@ -1,7 +1,3 @@
-GitHub-code-colors | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Code Colors
-
 A userscript that adds a color swatch next to the code color definition
 
 * It works in comment previews and code pages.

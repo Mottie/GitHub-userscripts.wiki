@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | GitHub-table-of-contents | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Table of Contents
-
 A userscript that adds a table of contents to both readme and wiki pages.
 
 * A draggable popup window is automatically added when rendered markdown is detected; there must be at least three anchors.

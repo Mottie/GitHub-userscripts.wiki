@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | GitHub-font-preview | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Font Preview
-
 A userscript that adds a font file preview
 
 * This script adds the ability to preview fonts & glyphs.

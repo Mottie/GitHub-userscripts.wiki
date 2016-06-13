@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | Gist-to-dabblet
-
-# Gist to Dabblet
-
 A userscript that adds link buttons to a gist to open it on [dabblet.com](http://dabblet.com/)
 
 * These gists must have first been created on dabblet for them to work with this script.

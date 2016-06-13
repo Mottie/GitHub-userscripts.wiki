@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | GitHub-issue-highlighter | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Issue Highlighter
-
 A userscript that highlights the linked-to comment.
 
 * It works on issue comment pages only.

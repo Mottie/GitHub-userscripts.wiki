@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | GitHub-image-preview | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Image Preview
-
 A userscript that allows the previewing of repository images.
 
 * This script adds the ability to preview images (png, jpg, jpeg, gif, tif, tiff, bmp, webp and svg).

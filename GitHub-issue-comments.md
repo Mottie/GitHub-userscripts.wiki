@@ -1,10 +1,6 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | GitHub-issue-comments | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Issue Comments
-
 A userscript that adds a popup menu that allows toggling comments
 
-* It works on issue comment pages only.
+* It only works on issue comment pages.
 * Items include just about all timeline entries including title, label, milestone and other changes.
 * There is also an option to toggle reactions and "+1" comments; it does include emojis and "+1!!!!!!" type entries as well.
 * Toggle comments from specific users by clicking on their avatar in the popup menu.
@@ -26,6 +22,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 ![github-issue-comments-reaction-text](https://cloud.githubusercontent.com/assets/136959/15557225/8758c518-2297-11e6-9c46-f859d4578177.png)
 
 ## Change Log
+
+#### Version 1.0.11 (6/13/2016)
+
+* Add check to prevent javascript errors.
 
 #### Version 1.0.10 (6/6/2016)
 

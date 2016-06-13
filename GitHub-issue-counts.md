@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | [[GitHub-custom-hotkeys]] | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | GitHub-issue-counts | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Issue Counts
-
 A userscript that adds a repo issues count to the repository tab & organization page (`https://github.com/:user`)
 
 * This script makes it easy to see the total number of open issues & pull requests for each repository.
