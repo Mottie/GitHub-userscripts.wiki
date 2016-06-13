@@ -16,6 +16,17 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+#### Version 1.0.2 (6/12/2016)
+
+* Add UI improvements
+  * Add loading indicator.
+  * Toggle arrows & points in glyph preview.
+  * Toggle glyph index/unicode.
+  * Increase font size of glyph index/unicode.
+  * Add color to pagination.
+  * Increase size of glyph blocks.
+  * Prevent glyph data from displaying "undefined" values.
+
 #### Version 1.0.1 (6/11/2016)
 
 * Show "Undefined" for empty font tables; usually the Font Variations (`fvar`) table.
