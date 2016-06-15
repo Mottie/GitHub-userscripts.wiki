@@ -5,10 +5,18 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Screenshot
 
-![github-rtl-comments](https://cloud.githubusercontent.com/assets/136959/16017191/46947cbc-3164-11e6-9e85-ad50e94f1aec.gif)
+![github-rtl-comments](https://cloud.githubusercontent.com/assets/136959/16100976/ce7d1070-3327-11e6-91bd-403e75e679bd.gif)
 
 ## Change Log
 
-#### Version 1.0.0 (4/5/2016)
+### Version 1.1.0 (6/15/2016)
+
+* Replace `&rlm;` and `&lrm;` within markdown with a div.
+* Include `unicode-bidi:isolate;`
+* Force LTR inside code blocks.
+* Start using some ES6 code.
+* See https://github.com/dear-github/dear-github/issues/147 for details.
+
+### Version 1.0.0 (6/13/2016)
 
 * Initial commit
