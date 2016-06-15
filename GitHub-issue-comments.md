@@ -2,8 +2,9 @@ A userscript that adds a popup menu that allows toggling comments
 
 * It only works on issue comment pages.
 * Items include just about all timeline entries including title, label, milestone and other changes.
-* There is also an option to toggle reactions and "+1" comments; it does include emojis and "+1!!!!!!" type entries as well.
+* There is also an option to toggle reactions and "+1" comments; it does include (any) emoji only comments and comments like "+1!!!!!!".
 * Toggle comments from specific users by clicking on their avatar in the popup menu.
+* Menu items that do not have content to hide will appear darker, except for the "Hide +1s" menu item (added v1.0.12).
 * All menu settings are saved except for specific user that have their comments hidden.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-comments.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18503-github-toggle-issue-comments).
 
@@ -11,11 +12,11 @@ A userscript that adds a popup menu that allows toggling comments
 
 ![github-issue-comments](https://cloud.githubusercontent.com/assets/136959/14270698/465e0108-fab6-11e5-9932-b7de2cbdc36d.gif)
 
-#### Menu (with ZenHub installed)
+### Menu (with ZenHub installed)
 
 ![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/15455157/8429a26e-2011-11e6-980e-33ace4d3c786.png)
 
-#### Reaction text
+### Reaction text
 
 Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
@@ -23,51 +24,59 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
-#### Version 1.0.11 (6/13/2016)
+### Version 1.0.12 (6/14/2016)
+
+* Update menu UI.
+  * Show bold menu text only when an item is checked.
+  * Fade out menu items when no related elements are detected (except hide +1).
+  * Requested by darkred ([ref](https://greasyfork.org/en/forum/discussion/10021/)).
+* Code clean up, using more ES6.
+
+### Version 1.0.11 (6/13/2016)
 
 * Add check to prevent javascript errors.
 
-#### Version 1.0.10 (6/6/2016)
+### Version 1.0.10 (6/6/2016)
 
 * Use native element matches.
 
-#### Version 1.0.9 (5/25/2016)
+### Version 1.0.9 (5/25/2016)
 
 * Remove parentheses from reaction count.
 
-#### Version 1.0.8 (5/24/2016)
+### Version 1.0.8 (5/24/2016)
 
 * Hide more comments, but don't count authors twice.
 
-#### Version 1.0.7 (5/23/2016)
+### Version 1.0.7 (5/23/2016)
 
 * Do not remove link only comments (see [these comments](https://github.com/isaacs/github/issues/618#issuecomment-200869630)).
 * Add hidden +1 count to top post. Requested [here](https://github.com/isaacs/github/issues/64).
 * Auto update after "View more" comments is used (see [a link here](https://github.com/isaacs/github/issues/215#issuecomment-110343438)).
 
-#### Version 1.0.5 & 1.0.6 (5/22/2016)
+### Version 1.0.5 & 1.0.6 (5/22/2016)
 
 * Include a count of hidden items in the menu.
 * Only run script on issue pages.
 
-#### Version 1.0.4 (5/19/2016)
+### Version 1.0.4 (5/19/2016)
 
 * Remove regex test, use replace instead. Hide plus 1 was including "Fixes gh-123" comments.
 
-#### Version 1.0.3 (5/17/2016)
+### Version 1.0.3 (5/17/2016)
 
 * Fix checkmark wrap in Firefox ([ref](https://greasyfork.org/en/forum/discussion/9166/x)).
 
-#### Version 1.0.2 (4/10/2016)
+### Version 1.0.2 (4/10/2016)
 
 * Include "pleeeassseee" comments when removing +1s.
 
-#### Version 1.0.1 (4/7/2016)
+### Version 1.0.1 (4/7/2016)
 
 * Consider any emoji as a +1 (e.g. cake, tada, etc)
 * Update selections after (ajax) page change.
 * Prevent JS error with a solitary empty comment.
 
-#### Version 1.0.0 (4/4/2016)
+### Version 1.0.0 (4/4/2016)
 
 * Initial commit
