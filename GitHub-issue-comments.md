@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.13 (6/16/2016)
+
+* Prevent JS error when no items exist.
+
 ### Version 1.0.12 (6/14/2016)
 
 * Update menu UI.
