@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+#### Version 1.0.3 (6/20/2016)
+
+* Limit height of font data blocks.
+
 #### Version 1.0.2 (6/12/2016)
 
 * Add UI improvements

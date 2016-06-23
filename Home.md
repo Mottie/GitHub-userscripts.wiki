@@ -2,6 +2,7 @@ Go to the specific userscript page:
 
 * [[GitHub code colors]]
 * [[GitHub custom hotkeys]]
+* [[GitHub custom navigation]]
 * [[GitHub font preview]]
 * [[GitHub image preview]]
 * [[GitHub issue comments]]

@@ -9,6 +9,11 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.1.1 (6/16/2016)
+
+* Remove `unicode-bidi` setting on RTL content.
+* Apply formatting after comment edit.
+
 ### Version 1.1.0 (6/15/2016)
 
 * Replace `&rlm;` and `&lrm;` within markdown with a div.

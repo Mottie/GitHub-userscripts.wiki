@@ -1,7 +1,3 @@
-[[GitHub-code-colors]] | GitHub custom hotkeys | [[GitHub-font-preview]] | [[GitHub-image-preview]] | [[GitHub-issue-comments]] | [[GitHub-issue-counts]] | [[GitHub-issue-highlighter]] | [[GitHub-remove-diff-signs]] | [[GitHub-table-of-contents]] | [[GitHub-title-notification]] | [[GitHub-toggle-wiki-sidebar]] | [[Gist-to-dabblet]]
-
-# GitHub Custom Hotkeys
-
 A userscript that allows you to add custom GitHub keyboard hotkeys
 
 * Keyboard shortcuts are added using GitHub's "hotkey" method.
@@ -198,6 +194,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
   * `{page+#}` and `{page-#}` - these placeholders only work when a search query (`?q=`) is active in the current URL. It increments or decrements the result page number.
 
 ## Change Log
+
+#### Version 0.2.2 (6/21/2016)
+
+* Add missing comma!
 
 #### Version 0.2.1 (5/25/2016)
 
