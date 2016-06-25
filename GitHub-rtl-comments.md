@@ -9,6 +9,11 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.2.0 (6/24/2016)
+
+* Include in Gists comments.
+* Reduce update calls on preview.
+
 ### Version 1.1.1 (6/16/2016)
 
 * Remove `unicode-bidi` setting on RTL content.
