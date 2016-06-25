@@ -1,6 +1,6 @@
 A userscript that adds a button to insert RTL text blocks in comments
 
-* It only works on issue comment pages.
+* It only works on issue & gist comment pages.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-rtl-comments.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20542-github-rtl-comment-blocks).
 
 ## Screenshot
