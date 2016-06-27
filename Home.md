@@ -1,6 +1,8 @@
 Go to the specific userscript page:
 
 * [[GitHub code colors]]
+* [[GitHub collapse in comment]]
+* [[GitHub collapse markdown]]
 * [[GitHub custom hotkeys]]
 * [[GitHub custom navigation]]
 * [[GitHub font preview]]
