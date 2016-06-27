@@ -17,7 +17,7 @@ A userscript that collapses markdown headers
      ["#6778d0", "#ac9c3d", "#b94a73", "#56ae6c", "#9750a1", "#ba543d"]
      ```
    These six colors apply to the H1 through H6 header arrows respectively.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-collapse-markdown.user.js) to install from GitHub, or install from [GreasyFork]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-collapse-markdown.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20974-github-collapse-markdown).
 
 ## Screenshot
 

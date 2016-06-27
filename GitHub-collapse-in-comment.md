@@ -10,7 +10,7 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 * Use the userscript addon to change these settings (see screenshot below):
   * **"Set GitHub Collapse in Comment Max Lines"** to the number of lines within a block needed to add a header (set to `10` by default).
   * **"Set GitHub Collapse in Comment Initial State"** to `false` to not have the blocks initially collapsed (`true` by default).
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-collapse-in-comment.user.js) to install from GitHub, or install from [GreasyFork]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-collapse-in-comment.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20973-github-collapse-in-comment).
 
 ## Screenshot
 
