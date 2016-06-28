@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.15 (6/28/2016)
+
+* Fix JS error that pops up when you toggle selections that have content.
+
 ### Version 1.0.13 & 1.0.14 (6/16/2016)
 
 * Prevent JS error when no items exist.
