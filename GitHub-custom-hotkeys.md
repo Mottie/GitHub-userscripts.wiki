@@ -195,6 +195,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+#### Version 0.2.3 (7/5/2016)
+
+* Add more non-user pages.
+
 #### Version 0.2.2 (6/21/2016)
 
 * Add missing comma!

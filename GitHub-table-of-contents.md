@@ -22,20 +22,24 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-#### Version 1.1.1 (6/6/2016)
+### Version 1.1.2 (7/5/2016)
+
+* Arrows will again collapse content.
+
+### Version 1.1.1 (6/6/2016)
 
 * Only clicking on an arrow will toggle the sub-group.
 
-#### Version 1.1.0 (6/6/2016)
+### Version 1.1.0 (6/6/2016)
 
 * <kbd>Shift</kbd> + Click now toggles all same level items.
 * Don't show TOC when less than 3 listings.
 * Code cleanup.
 
-#### Version 1.0.1 (5/25/2016)
+### Version 1.0.1 (5/25/2016)
 
 * Prevent JS errors on pages with no ".header".
 
-#### Version 1.0.0 (3/28/2016)
+### Version 1.0.0 (3/28/2016)
 
 * Initial commit

@@ -90,6 +90,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+#### Version 1.0.1 (7/5/2016)
+
+* Don't toggle on link & image clicks.
+
 #### Version 1.0.0 (6/27/2016)
 
 * Initial commit.
