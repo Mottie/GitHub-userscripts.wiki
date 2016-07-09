@@ -24,6 +24,11 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.16 (7/9/2016)
+
+* Add unicode thumbs up which later get replaced by an image in Windows.
+* Always show first comment reactions.
+
 ### Version 1.0.15 (6/28/2016)
 
 * Fix JS error that pops up when you toggle selections that have content.
