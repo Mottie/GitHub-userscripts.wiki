@@ -195,22 +195,26 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
-#### Version 0.2.3 (7/5/2016)
+### Version 0.2.4 (7/11/2016)
+
+* Add another non-user page.
+
+### Version 0.2.3 (7/5/2016)
 
 * Add more non-user pages.
 
-#### Version 0.2.2 (6/21/2016)
+### Version 0.2.2 (6/21/2016)
 
 * Add missing comma!
 
-#### Version 0.2.1 (5/25/2016)
+### Version 0.2.1 (5/25/2016)
 
 * Add more non-user pages.
 
-#### Version 0.2.0 (5/25/2016)
+### Version 0.2.0 (5/25/2016)
 
 * Add more to the list of non-user pages (e.g. "github.com/contact").
 
-#### Version 0.1.0 (4/10/2016)
+### Version 0.1.0 (4/10/2016)
 
 * Initial commit
