@@ -16,9 +16,11 @@ A userscript that makes some lists & markdown tables sortable
 ## Screenshots
 
 Markdown table
+
 ![github-sort-content-table](https://cloud.githubusercontent.com/assets/136959/16826529/99bc8b4a-4943-11e6-8c29-b53b2a02a461.gif)
 
 Organization repos/people (only the first page)
+
 ![github-sort-content-organization](https://cloud.githubusercontent.com/assets/136959/16826910/11b08b44-4947-11e6-9fcd-2942df889c27.gif)
 
 ## Change Log
