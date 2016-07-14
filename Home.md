@@ -12,6 +12,7 @@ Go to the specific userscript page:
 * [[GitHub issue highlighter]]
 * [[GitHub remove diff signs]]
 * [[GitHub rtl comments]]
+* [[GitHub sort content]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
 * [[GitHub toggle wiki sidebar]]

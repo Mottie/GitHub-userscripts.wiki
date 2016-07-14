@@ -1,0 +1,28 @@
+A userscript that makes some lists & markdown tables sortable
+
+* This userscript makes the following content sortable, and examples
+  * Any tables inside of markdown - https://github.com/Mottie/GitHub-userscripts
+  * The repos you contribute to & your repos list - https://github.com/
+  * Organization repos - https://github.com/jquery
+  * Organization members - https://github.com/orgs/jquery/people
+  * Pinned repos - https://github.com/addyosmani
+  * User repos - https://github.com/addyosmani?tab=repositories
+  * Stars list - https://github.com/stars
+* The script uses tinysort, so only a ascending or descending sort of the list can be applied.
+* The only way to reset the sort is to reload the page.
+* The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content).
+
+## Screenshots
+
+Markdown table
+![github-sort-content-table](https://cloud.githubusercontent.com/assets/136959/16826529/99bc8b4a-4943-11e6-8c29-b53b2a02a461.gif)
+
+Organization repos/people (only the first page)
+![github-sort-content-organization](https://cloud.githubusercontent.com/assets/136959/16826910/11b08b44-4947-11e6-9fcd-2942df889c27.gif)
+
+## Change Log
+
+#### Version 1.0.0 (7/13/2016)
+
+* Initial commit
