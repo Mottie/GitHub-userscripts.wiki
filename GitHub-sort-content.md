@@ -25,6 +25,10 @@ Organization repos/people (only the first page)
 
 ## Change Log
 
-#### Version 1.0.0 (7/13/2016)
+### Version 1.0.1 (7/17/2016)
 
-* Initial commit
+* Add missing !important flag & screenshot.
+
+### Version 1.0.0 (7/13/2016)
+
+* Initial commit.

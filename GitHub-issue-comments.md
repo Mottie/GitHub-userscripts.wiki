@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.18 (7/17/2016)
+
+* Add "cmon" & "come on" to list of words to ignore.
+
 ### Version 1.0.17 (7/11/2016)
 
 * Fix JS error when first comment doesn't have a reaction.
