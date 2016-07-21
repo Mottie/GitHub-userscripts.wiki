@@ -12,11 +12,15 @@ A userscript that adds a font file preview
 
 ## Change Log
 
-#### Version 1.0.3 (6/20/2016)
+### Version 1.0.4 (7/21/2016)
+
+* Catch javascript error on diff pages.
+
+### Version 1.0.3 (6/20/2016)
 
 * Limit height of font data blocks.
 
-#### Version 1.0.2 (6/12/2016)
+### Version 1.0.2 (6/12/2016)
 
 * Add UI improvements
   * Add loading indicator.
@@ -27,10 +31,10 @@ A userscript that adds a font file preview
   * Increase size of glyph blocks.
   * Prevent glyph data from displaying "undefined" values.
 
-#### Version 1.0.1 (6/11/2016)
+### Version 1.0.1 (6/11/2016)
 
 * Show "Undefined" for empty font tables; usually the Font Variations (`fvar`) table.
 
-#### Version 1.0.0 (6/11/2016)
+### Version 1.0.0 (6/11/2016)
 
 * Initial commit
