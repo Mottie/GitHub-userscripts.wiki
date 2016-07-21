@@ -7,7 +7,8 @@ A userscript that makes some lists & markdown tables sortable
   * Organization members - https://github.com/orgs/jquery/people
   * Pinned repos - https://github.com/addyosmani
   * User repos - https://github.com/addyosmani?tab=repositories
-  * Stars list - https://github.com/stars
+  * Stars list - https://github.com/stars & https://github.com/stars/sindresorhus
+  * Followers, Following and "You Know" pages - https://github.com/sindresorhus/followers & https://github.com/sindresorhus/following
 * The script uses tinysort, so only a ascending or descending sort of the list can be applied.
 * The only way to reset the sort is to reload the page.
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
@@ -23,7 +24,15 @@ Organization repos/people (only the first page)
 
 ![github-sort-content-organization](https://cloud.githubusercontent.com/assets/136959/16826910/11b08b44-4947-11e6-9fcd-2942df889c27.gif)
 
+Following/You Know
+
+![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
+
 ## Change Log
+
+### Version 1.0.2 (7/21/2016)
+
+* Add following/follower list sort.
 
 ### Version 1.0.1 (7/17/2016)
 
