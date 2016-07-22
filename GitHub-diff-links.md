@@ -1,0 +1,16 @@
+A userscript that adds links to diff headers to jump back & forth between files
+
+* A "Prev" and/or "Next" button is added to each diff file header.
+* Clicking on the link will jumps to the previous, or next file respectively.
+* A tooltip will show the name of the file that is the target of the link.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-links.user.js) to install from GitHub, or install from [GreasyFork]().
+
+## Screenshot
+
+![github-diff-links](https://cloud.githubusercontent.com/assets/136959/17044228/cb7a4fd2-4f83-11e6-850a-d80829bcc676.gif)
+
+## Change Log
+
+### Version 1.0.0 (7/21/2016)
+
+* Initial commit

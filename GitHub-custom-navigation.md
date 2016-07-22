@@ -304,14 +304,18 @@ Gist - After
 
 ## Change Log
 
-#### Version 1.0.2 (6/25/2016)
+### Version 1.0.3 (7/21/2016)
+
+* Fix css to limit image & svg size.
+
+### Version 1.0.2 (6/25/2016)
 
 * Fix behavior on wiki pages (especially this documentation page).
 
-#### Version 1.0.1 (6/24/2016)
+### Version 1.0.1 (6/24/2016)
 
 * Fix overly tall inputs.
 
-#### Version 1.0.0 (6/22/2016)
+### Version 1.0.0 (6/22/2016)
 
 * Initial commit
