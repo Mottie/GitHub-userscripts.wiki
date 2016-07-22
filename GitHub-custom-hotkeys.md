@@ -20,6 +20,8 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 * Open the settings panel by pressing "F1" (default setting). Feel free to change this hotkey as desired.
 * Or, click on your avatar and select "GitHub Hotkey Settings".
 
+   ![2016-07-22 07_05_01-github custom hotkeys mottie_github-userscripts wiki](https://cloud.githubusercontent.com/assets/136959/17056714/c61b1902-4fda-11e6-9136-d8cd5ef22ead.png)
+
 ### Panel Elements
 
 ![hotkey-panel-elements](https://cloud.githubusercontent.com/assets/136959/14413480/1be69c48-ff41-11e5-9757-2b55d057095e.png)
@@ -194,6 +196,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
   * `{page+#}` and `{page-#}` - these placeholders only work when a search query (`?q=`) is active in the current URL. It increments or decrements the result page number.
 
 ## Change Log
+
+### Version 0.2.5 (7/22/2016)
+
+* Correct default settings. Fixes [issue #3](https://github.com/Mottie/GitHub-userscripts/issues/3).
 
 ### Version 0.2.4 (7/11/2016)
 
