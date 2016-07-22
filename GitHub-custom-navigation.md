@@ -129,6 +129,20 @@ Gist - After
   * Find and download the octicon [from here](https://github.com/primer/octicons/tree/master/build/svg).
   * Optimize the SVG using [SVGOMG](https://jakearchibald.github.io/svgomg/).
   * Open the Optimized SVG in a text editor and copy & paste the content into the input.
+* When adding an `<img>`:
+  * First enter `<img src="">` into the content input.
+  * Link to the image:
+    * GitHub has a content security policy preventing you from linking to outside sources, so uploaded the image into a GitHub comment.
+    * Copy the URL from inside the parenthesis (e.g. `![](https://cloud.githubusercontent.com/assets/...)`).
+    * Then paste it into the `src` attribute (e.g. `<img src="https://cloud.githubusercontent.com/assets/...">`).
+  * Alternatively, you can use a data URI, if the file isn't too big/complex:
+    * Go to https://www.base64-image.de/
+    * Use the "Image Optimization" selector and enable optimization.
+    * Drag your JPG, PNG, GIF or BMP file into the target
+    * Once the progress bar has filled, click on the "copy image" button to copy the data URL to your clipboard.
+    * Now paste the data URI into the `src` attribute in the input.
+    * Example: `<img src="data:image/png;base64,...">`
+
 
 #### JSON block
 
