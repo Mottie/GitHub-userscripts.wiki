@@ -135,15 +135,14 @@ Gist - After
     * GitHub has a content security policy preventing you from linking to outside sources, so upload the image into a GitHub comment.
     * Copy the URL from inside the parenthesis (e.g. `![](https://cloud.githubusercontent.com/assets/...)`).
     * Then paste it into the `src` attribute.
-    * Example: `<img src="https://cloud.githubusercontent.com/assets/...">`
+    * Example: `<img src="https://cloud.githubusercontent.com/assets/...">`.
   * Alternatively, you can add a data URI, if the file isn't too big/complex:
     * Go to https://www.base64-image.de/
     * Use the "Image Optimization" selector and enable optimization.
-    * Drag your JPG, PNG, GIF or BMP file into the target
+    * Drag your JPG, PNG, GIF or BMP file into the target.
     * Once the progress bar has filled, click on the "copy image" button to copy the data URL to your clipboard.
     * Now paste the data URI into the `src` attribute in the input.
-    * Example: `<img src="data:image/png;base64,...">`
-
+    * Example: `<img src="data:image/png;base64,...">`.
 
 #### JSON block
 
