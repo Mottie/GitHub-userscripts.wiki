@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.0.8 (7/28/2016)
+
+* Style tweaks.
+
 #### Version 1.0.7 (6/7/2016)
 
 * Ignore case on image types.
