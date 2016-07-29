@@ -30,6 +30,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.0.3 (7/29/2016)
+
+* Prevent JS error when clicking on the TOC userscript arrows.
+
 ### Version 1.0.2 (7/21/2016)
 
 * Add following/follower list sort.

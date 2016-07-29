@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.0 (7/29/2016)
+
+* Add z-index to icon ([fixed header style](https://github.com/StylishThemes/GitHub-FixedHeader)) & convert to ES6
+
 ### Version 1.1.2 (7/5/2016)
 
 * Arrows will again collapse content.
