@@ -18,6 +18,11 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
-#### Version 1.0.0 (6/27/2016)
+### Version 1.0.1 (7/30/2016)
+
+* Improve accessibility of header.
+* Fix squished collapsed arrow.
+
+### Version 1.0.0 (6/27/2016)
 
 * Initial commit.
