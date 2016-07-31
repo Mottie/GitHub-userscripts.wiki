@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.5 (7/30/2016)
+
+* Fix HR css breaking page layouts.
+
 ### Version 1.0.4 (7/21/2016)
 
 * Catch javascript error on diff pages.
