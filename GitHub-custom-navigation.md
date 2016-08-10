@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.4 (8/10/2016)
+
+* Set overflow visible. See [issue #4](https://github.com/Mottie/GitHub-userscripts/issues/4).
+
 ### Version 1.0.3 (7/21/2016)
 
 * Fix css to limit image & svg size.
