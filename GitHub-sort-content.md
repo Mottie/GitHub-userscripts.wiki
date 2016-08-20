@@ -30,9 +30,10 @@ Following/You Know
 
 ## Change Log
 
-### Version 1.0.4 (8/20/2016)
+### Version 1.0.4 & 1.0.5 (8/20/2016)
 
 * Include background no-repeat with sorted arrows. Fixes [issue #5](https://github.com/Mottie/GitHub-userscripts/issues/5).
+* Update user repo tab class name. See [issue #5](https://github.com/Mottie/GitHub-userscripts/issues/5).
 
 ### Version 1.0.3 (7/29/2016)
 
