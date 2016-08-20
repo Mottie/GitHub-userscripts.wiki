@@ -14,7 +14,7 @@ A userscript that adds a color swatch next to the code color definition
 
 Test these examples once the userscript is installed
 
-#### CSS
+### CSS
 
 ```css
 .style {
@@ -27,7 +27,7 @@ Test these examples once the userscript is installed
 }
 ```
 
-#### Javascript (Canvas)
+### Javascript (Canvas)
 
 ```js
 // code slightly modified from the source:
@@ -59,25 +59,29 @@ draw();
 
 ## Change Log
 
-#### Version 1.0.1 (3/25/2016)
+### Version 1.0.2 (8/20/2016)
+
+* General cleanup & update to es6.
+
+### Version 1.0.1 (3/25/2016)
 
 * Support unix style hex colors (e.g. `0x9988aa`).
 * Support colors inside strings.
 * Cache regex in loop.
 
-#### Version 1.0.0 (3/24/2016)
+### Version 1.0.0 (3/24/2016)
 
 * Moved code to [GitHub-userscripts](https://github.com/Mottie/GitHub-userscripts)
 
-#### Version 0.1.2 (3/20/2016)
+### Version 0.1.2 (3/20/2016)
 
 * Remove flag preventing updates after ajax load.
 * Include named colors.
 
-#### Version 0.1.1 (3/20/2016)
+### Version 0.1.1 (3/20/2016)
 
 * Add userscript meta data
 
-#### Version 0.1.0 (3/20/2016)
+### Version 0.1.0 (3/20/2016)
 
 * Initial commit

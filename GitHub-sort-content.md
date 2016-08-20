@@ -30,6 +30,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.0.4 (8/20/2016)
+
+* Include background no-repeat with sorted arrows. Fixes [issue #5](https://github.com/Mottie/GitHub-userscripts/issues/5).
+
 ### Version 1.0.3 (7/29/2016)
 
 * Prevent JS error when clicking on the TOC userscript arrows.
