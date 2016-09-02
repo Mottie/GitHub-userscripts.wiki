@@ -30,6 +30,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.0.6 (9/2/2016)
+
+* Clean up code & Fix sorting issue on main page repo boxes.
+
 ### Version 1.0.4 & 1.0.5 (8/20/2016)
 
 * Include background no-repeat with sorted arrows. Fixes [issue #5](https://github.com/Mottie/GitHub-userscripts/issues/5).
