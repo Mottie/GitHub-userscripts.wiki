@@ -9,6 +9,7 @@ A userscript that makes some lists & markdown tables sortable
   * User repos - https://github.com/addyosmani?tab=repositories
   * Stars list - https://github.com/stars & https://github.com/stars/sindresorhus
   * Followers, Following and "You Know" pages - https://github.com/sindresorhus/followers & https://github.com/sindresorhus/following
+  * Watching list - https://github.com/watching
 * The script uses tinysort, so only a ascending or descending sort of the list can be applied.
 * The only way to reset the sort is to reload the page.
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
@@ -29,6 +30,10 @@ Following/You Know
 ![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
 
 ## Change Log
+
+### Version 1.0.7 (9/3/2016)
+
+* Add sort to [watching list](https://github.com/watching).
 
 ### Version 1.0.6 (9/2/2016)
 
