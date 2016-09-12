@@ -59,6 +59,11 @@ draw();
 
 ## Change Log
 
+### Version 1.1.0 (9/12/2016)
+
+* Add "grey" color names.
+* Beautified.
+
 ### Version 1.0.2 (8/20/2016)
 
 * General cleanup & update to es6.

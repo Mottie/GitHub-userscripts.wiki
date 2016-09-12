@@ -5,7 +5,7 @@ A userscript that makes some lists & markdown tables sortable
   * The repos you contribute to & your repos list - https://github.com/
   * Organization repos - https://github.com/jquery
   * Organization members - https://github.com/orgs/jquery/people
-  * Pinned repos - https://github.com/addyosmani
+  * Pinned & no pinned repos - https://github.com/addyosmani
   * User repos - https://github.com/addyosmani?tab=repositories
   * Stars list - https://github.com/stars & https://github.com/stars/sindresorhus
   * Followers, Following and "You Know" pages - https://github.com/sindresorhus/followers & https://github.com/sindresorhus/following
@@ -30,6 +30,10 @@ Following/You Know
 ![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
 
 ## Change Log
+
+### Version 1.0.8 (9/12/2016)
+
+* Beautified.
 
 ### Version 1.0.7 (9/3/2016)
 

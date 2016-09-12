@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.5 (9/12/2016)
+
+* Update for new header styling. See [issue #4](https://github.com/Mottie/GitHub-userscripts/issues/4).
+
 ### Version 1.0.4 (8/10/2016)
 
 * Set overflow visible. See [issue #4](https://github.com/Mottie/GitHub-userscripts/issues/4).

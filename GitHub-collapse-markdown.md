@@ -91,6 +91,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.1 (9/12/2016)
+
+* Beautify.
+
 ### Version 1.1.0 (7/30/2016)
 
 * Add support for [GitHub-FixedHeader](https://github.com/StylishThemes/GitHub-FixedHeader) style.

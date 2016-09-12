@@ -127,6 +127,10 @@ background: linear-gradient(
 
 ## Change Log
 
+### Version 1.0.1 (9/12/2016)
+
+* Beautify.
+
 ### Version 1.0.0 (8/27/2016)
 
 * Initial commit
