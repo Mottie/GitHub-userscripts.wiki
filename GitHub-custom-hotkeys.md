@@ -197,9 +197,11 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
-### Version 1.0.0 (9/12/2016)
+### Version 1.0.0 & 1.0.1 (9/12/2016)
 
 * Convert to ES6 & beautify.
+* More ES6 cleanup.
+* Fix JS error on pages with no header.
 
 ### Version 0.2.5 (7/22/2016)
 
