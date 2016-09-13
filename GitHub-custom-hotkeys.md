@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.0 (9/12/2016)
+
+* Convert to ES6 & beautify.
+
 ### Version 0.2.5 (7/22/2016)
 
 * Correct default settings. Fixes [issue #3](https://github.com/Mottie/GitHub-userscripts/issues/3).
