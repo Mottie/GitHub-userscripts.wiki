@@ -5,10 +5,20 @@ A userscript that makes some lists & markdown tables sortable
   * The repos you contribute to & your repos list - https://github.com/
   * Organization repos - https://github.com/jquery
   * Organization members - https://github.com/orgs/jquery/people
-  * Pinned & no pinned repos - https://github.com/addyosmani
+  * Overview pinned & popular repos - https://github.com/addyosmani
   * User repos - https://github.com/addyosmani?tab=repositories
-  * Stars list - https://github.com/stars & https://github.com/stars/sindresorhus
-  * Followers, Following and "You Know" pages - https://github.com/sindresorhus/followers & https://github.com/sindresorhus/following
+  * User Stars
+    * https://github.com/addyosmani?tab=stars
+    * https://github.com/stars/sindresorhus
+  * User Followers
+    * https://github.com/addyosmani?tab=followers
+    * https://github.com/sindresorhus/followers
+    * https://github.com/sindresorhus/followers/you_know
+  * User Following
+    * https://github.com/addyosmani?tab=following
+    * https://github.com/sindresorhus/following
+    * https://github.com/sindresorhus/following/you_know
+  * Stars list - https://github.com/stars
   * Watching list - https://github.com/watching
 * The script uses tinysort, so only a ascending or descending sort of the list can be applied.
 * The only way to reset the sort is to reload the page.
@@ -30,6 +40,10 @@ Following/You Know
 ![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
 
 ## Change Log
+
+### Version 1.1.0 (9/15/2016)
+
+* Add sort to user navigation bar (Overview, Repositories, Stars, Followers & Following).
 
 ### Version 1.0.8 (9/12/2016)
 
