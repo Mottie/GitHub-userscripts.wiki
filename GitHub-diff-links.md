@@ -11,11 +11,12 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
-### Version 1.1.0 (9/14/2016)
+### Version 1.1.0 & 1.1.1 (9/14/2016)
 
 * Code cleanup (beautify).
 * Add support to PR pages.
 * Add disabled prev & next buttons to first & last files, respectively.
+* Update userscript description.
 
 ### Version 1.0.0 (7/21/2016)
 
