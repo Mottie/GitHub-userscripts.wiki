@@ -12,6 +12,12 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.0 - 1.1.1 (9/16/2016)
+
+* Change "btn-group" to "BtnGroup" (GitHub update).
+* Beautify.
+* One more button class tweak.
+
 ### Version 1.0.9 (7/28/2016)
 
 * Fixed a selector, then went crazy (converted to ES6).
