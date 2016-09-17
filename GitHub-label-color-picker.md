@@ -1,0 +1,39 @@
+A userscript that adds a color picker to the label color input
+
+* This script only works on the `github.com/:user/:repo/labels` page.
+* [ColorPicker](http://www.dematte.at/colorPicker/) is the plugin applied to the label color inputs.
+* RGB, HSV, HSL, Hex, CMYK, CMY, XYZ and Lab color entry are all supported.
+* The alpha channel is disabled because labels can only be set as a solid color.
+* Save up to 8 color swatches.
+* Please read the [ColorPicker documentation](https://github.com/PitPik/colorPicker) for additional details.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-label-color-picker.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/23270-github-label-color-picker).
+
+## Screenshot
+
+![github-label-color-picker](https://cloud.githubusercontent.com/assets/136959/18604929/07306c6c-7c4a-11e6-8bb7-39f93f5bbb30.gif)
+
+## Editing Swatch Colors
+
+### Notes:
+
+* The ColorPicker plugin allows the saving a maximum of 8 swatches. If you want to add more, please discuss it with the author of the [ColorPicker plugin](https://github.com/PitPik/colorPicker/issues).
+* Internally, the swatches are saved in a strict `"rgba(255,255,255,1)"` format, but because I like you I made this userscript accept hex values as well as rgba colors. Please be aware that after saving, all hex colors are coverted into their rgba equivalent - the alpha channel is always set to `1` - and therefore the next time you edit the settings, they will be in that format.
+* To save a color swatch in the popup, click on the far right swatch with a circle. This will remove the eighth swatch!
+
+### Editing:
+
+* Click on the GreaseMonkey/Tampermonkey icon in the browser to open the popup.
+* Select the "Set label ColorPicker swatch colors" setting.
+* A prompt will open with and input containing the currently set swatch values. Acceptable formats include:
+  * `#123456`.
+  * `#123`.
+  * `rgba(255, 255, 255, 1)`.
+  * All single and double quotes will be ignored.
+* Edit and click "OK".
+* Reload the page to update the swatch colors.
+
+## Change Log
+
+### Version 1.0.0 (9/16/2016)
+
+* Initial commit

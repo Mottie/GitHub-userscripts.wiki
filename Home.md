@@ -11,6 +11,7 @@ Go to the specific userscript page:
 * [[GitHub issue comments]]
 * [[GitHub issue counts]]
 * [[GitHub issue highlighter]]
+* [[GitHub label color picker]]
 * [[GitHub remove diff signs]]
 * [[GitHub rtl comments]]
 * [[GitHub sort content]]
