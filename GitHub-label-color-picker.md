@@ -29,6 +29,7 @@ A userscript that adds a color picker to the label color input
   * `#123`.
   * `rgba(255, 255, 255, 1)`.
   * All single and double quotes will be ignored.
+* Each entry must be separated by a comma, any spaces are ignored.
 * Edit and click "OK".
 * Reload the page to update the swatch colors.
 
