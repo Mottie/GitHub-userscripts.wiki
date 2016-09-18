@@ -6,6 +6,7 @@ Go to the specific userscript page:
 * [[GitHub collapse markdown]]
 * [[GitHub custom hotkeys]]
 * [[GitHub custom navigation]]
+* [[GitHub diff links]]
 * [[GitHub font preview]]
 * [[GitHub image preview]]
 * [[GitHub issue comments]]
