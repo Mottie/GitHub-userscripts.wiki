@@ -17,5 +17,6 @@ Go to the specific userscript page:
 * [[GitHub sort content]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
+* [[GitHub toggle expanders]]
 * [[GitHub toggle wiki sidebar]]
 * [[Gist to dabblet]]
