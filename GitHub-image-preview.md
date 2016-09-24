@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.2 (9/24/2016)
+
+* Adjust preview card size after GitHub changes.
+
 ### Version 1.1.0 - 1.1.1 (9/16/2016)
 
 * Change "btn-group" to "BtnGroup" (GitHub update).
