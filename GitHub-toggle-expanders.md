@@ -1,6 +1,6 @@
 A userscript that toggles all expanders when one expander is shift-clicked
 
-* This userscript works on repository commit and release pages.
+* This userscript works on repository commit, release and pull request pages.
 * Using <kbd>Shift</kbd> + Click on an expander toggle all visible expanders on the page.
 * The script was inspired by this thread: https://github.com/dear-github/dear-github/issues/193.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders).
