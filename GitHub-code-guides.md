@@ -1,17 +1,18 @@
 A userscript that allows you to add one or more vertical guidelines to the code
 
-* The userscript adds CSS to use a monospace font in all comment textareas.
-* Code will also include these guidelines.
+* The userscript adds guideline(s) to code blocks.
 * Customize the guideline position, color and width.
 * Add as many guidelines as you desire.
 * By default, one guide is set at 80 characters.
 * Guidelines are added as a background linear gradient with multiple stops.
 * It will not interfere if you copy & paste the code.
+* The script was inspired by this thread: https://github.com/isaacs/github/issues/738.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-guides.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/22674-github-code-guides).
+* <del>The userscript adds CSS to use a monospace font in all comment textareas</del>. Removed in v1.1.0. Use the [toggle](https://greasyfork.org/en/scripts/18787-github-monospace-font-toggle) instead.
 
 ## Screenshot
 
-![github-code-guides](https://cloud.githubusercontent.com/assets/136959/18025052/78a5ef3e-6be2-11e6-89cd-c35b922daed6.png)
+![github-code-guides](https://cloud.githubusercontent.com/assets/136959/18964990/e6e5f408-8640-11e6-9c68-80a73db45d04.gif)
 
 ## Customization
 
@@ -126,6 +127,11 @@ background: linear-gradient(
 * For all other problems, check the development console for errors.
 
 ## Change Log
+
+### Version 1.1.0 (9/29/2016)
+
+* Remove guides &amp; monospace font from textarea. Fixes [issue #9](https://github.com/Mottie/GitHub-userscripts/issues/9).
+* No guides on non-code lines. Fixes [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).
 
 ### Version 1.0.1 (9/12/2016)
 
