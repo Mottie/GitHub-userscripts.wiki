@@ -92,9 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
-### Version 1.1.3 (10/3/2016)
+### Version 1.1.3 & 1.1.4 (10/3/2016)
 
 * Show current state when changing option.
+* Make code work on Firefox. Fixes [issue #13](https://github.com/Mottie/GitHub-userscripts/issues/13).
 
 ### Version 1.1.2 (10/2/2016)
 
