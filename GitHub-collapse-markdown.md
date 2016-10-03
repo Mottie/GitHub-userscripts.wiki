@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.3 (10/3/2016)
+
+* Show current state when changing option.
+
 ### Version 1.1.2 (10/2/2016)
 
 * Change collapse markdown state choices to "collapsed" or "expanded".
