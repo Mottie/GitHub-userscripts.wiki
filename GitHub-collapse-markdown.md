@@ -8,7 +8,7 @@ A userscript that collapses markdown headers
 * Links within the header are still clickable.
 * Can be used along with the [[GitHub-table-of-contents]] & the [[GitHub-collapse-in-comment]] userscripts.
 * Use the userscript addon to change these settings (see screenshot below):
-  * **"Set collapse markdown state"** to `true` (`false` by default) which collapses all header content initially.
+  * **"Set collapse markdown state"** to `collapsed` (`expanded` by default) which collapses all header content initially.
   * **"Set collapse markdown colors"** to an JSON array with six color values (accepts named, hex, rgb, hsl, etc). For example:
 
      ```js
@@ -17,6 +17,7 @@ A userscript that collapses markdown headers
      ["#6778d0", "#ac9c3d", "#b94a73", "#56ae6c", "#9750a1", "#ba543d"]
      ```
    These six colors apply to the H1 through H6 header arrows respectively.
+   * After changing either option, make sure to reload the page (<kbd>Shift</kbd> + <kbd>F5</kbd>) to have the updated setting take effect.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-collapse-markdown.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20974-github-collapse-markdown).
 * Or, you can install it as a browser addon. Check out [Octopatcher](https://github.com/Mottie/Octopatcher)!
 
@@ -90,6 +91,10 @@ A userscript that collapses markdown headers
 > * Inside header 4
 
 ## Change Log
+
+### Version 1.1.2 (10/2/2016)
+
+* Change collapse markdown state choices to "collapsed" or "expanded".
 
 ### Version 1.1.1 (9/12/2016)
 
