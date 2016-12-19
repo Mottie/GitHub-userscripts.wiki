@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.5 (12/18/2016)
+
+* Make user set options case-insensitive
+
 ### Version 1.1.3 & 1.1.4 (10/3/2016)
 
 * Show current state when changing option.
