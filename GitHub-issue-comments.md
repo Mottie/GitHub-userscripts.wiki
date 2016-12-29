@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.19 (12/28/2016)
+
+* Clean up linting issues.
+
 ### Version 1.0.18 (7/17/2016)
 
 * Add "cmon" & "come on" to list of words to ignore.

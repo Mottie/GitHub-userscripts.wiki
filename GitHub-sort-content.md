@@ -41,6 +41,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.1.1 (12/28/2016)
+
+* Clean up linting issues.
+
 ### Version 1.1.0 (9/15/2016)
 
 * Add sort to user navigation bar (Overview, Repositories, Stars, Followers & Following).

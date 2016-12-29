@@ -10,10 +10,14 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
-#### Version 1.0.1 (7/28/2016)
+### Version 1.0.2 (12/28/2016)
+
+* Clean up linting issues.
+
+### Version 1.0.1 (7/28/2016)
 
 * Fix css to override GitHub Dark styles.
 
-#### Version 1.0.0 (5/21/2016)
+### Version 1.0.0 (5/21/2016)
 
 * Initial commit

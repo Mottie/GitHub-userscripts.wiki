@@ -14,6 +14,11 @@ A userscript that changes the document title if there are unread messages
 
 ## Change Log
 
-#### Version 1.0.0 (3/24/2016)
+### Version 1.0.1 (12/28/2016)
+
+* Clean up linting issues.
+
+
+### Version 1.0.0 (3/24/2016)
 
 * Initial commit

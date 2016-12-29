@@ -35,6 +35,11 @@ A userscript that adds a color picker to the label color input
 
 ## Change Log
 
+### Version 1.0.1 (12/28/2016)
+
+* Clean up linting issues.
+* Fix `renderCallback` to update the input color value.
+
 ### Version 1.0.0 (9/16/2016)
 
 * Initial commit

@@ -1,0 +1,19 @@
+A userscript that adds code folding to GitHub files
+
+* This code only works on GitHub files (with line numbers), not in markdown code.
+* Works for both space and tab indentation.
+* This code was modified from the [GitHub Code Folding](https://github.com/noam3127/github-code-folding) Chrome extension by [@noam3127](https://github.com/noam3127) (MIT license).
+* Clicking on an arrow will collapse a section of code with the same indentation level.
+* Using <kbd>Shift</kbd> click on an arrow will collapse *all* sections of the same code indentation level.
+* After collapsing a code block, click on either the arrow (left side) or on the ellipsis (right side), to re-expand the code block.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-folding.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/26109-github-code-folding).
+
+## Screenshot
+
+![github-code-folding](https://cloud.githubusercontent.com/assets/136959/21536006/91af71b4-cd42-11e6-97a5-df8228c2efe1.gif)
+
+## Change Log
+
+### Version 0.1.0 (12/28/2016)
+
+* Initial commit

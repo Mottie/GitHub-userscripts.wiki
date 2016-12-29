@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.7 (12/28/2016)
+
+* Clean up linting issues.
+
 ### Version 1.0.6 (12/27/2016)
 
 * Fix GitHub font preview mini glyph fill. See [pull #14](https://github.com/Mottie/GitHub-userscripts/pull/14); thanks [@emabrey](https://github.com/emabrey)!
