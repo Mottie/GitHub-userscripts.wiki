@@ -1,0 +1,19 @@
+A userscript that adds filters that toggle diff & PR files by extension
+
+* A group of buttons are added above diff & pull request files with file name extensions.
+* Files with no extension will be labeled as "&laquo;no-ext&raquo;".
+* Click on one more more buttons to toggle the view of the files.
+* Use the "&laquo;all&raquo;" filter button to toggle the view of all files.
+* Original idea from the [Github Pr Filter](https://github.com/danielhusar/github-pr-filter) extension.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-files-filter.user.js) to install from GitHub, or install from [GreasyFork]().
+* After installing, try the userscript on this page: [repo inital commit](https://github.com/Mottie/GitHub-userscripts/commit/eaefd49fcc5fad1c97f6c86ad2dfb39b99f87a50).
+
+## Screenshot
+
+![github-diff-files-filter](https://cloud.githubusercontent.com/assets/136959/21579359/b9f47c5c-cf70-11e6-9b06-1960ec8949d1.gif)
+
+## Change Log
+
+### Version 0.1.0 (12/31/2016)
+
+* Initial commit
