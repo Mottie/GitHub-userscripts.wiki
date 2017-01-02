@@ -25,6 +25,8 @@ A userscript that makes some lists & markdown tables sortable
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content).
 
+\* NOTE \* Columns containing dates will not sort as expected because the [tinysort](https://github.com/Sjeiti/TinySort/issues/68) library does not support it natively.
+
 ## Screenshots
 
 Markdown table
