@@ -20,6 +20,11 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.5 (1/11/2017)
+
+* Clean up "closest" function.
+* Use `classList` toggle.
+
 ### Version 1.0.4 (10/3/2016)
 
 * Show current state when changing option. See [issue #12](https://github.com/Mottie/GitHub-userscripts/issues/12).

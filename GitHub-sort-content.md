@@ -43,6 +43,11 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.1.3 (1/11/2017)
+
+* Clean up "closest" function.
+* Update to match layout changes.
+
 ### Version 1.1.2 (12/31/2016)
 
 * Remove unnecessary log.

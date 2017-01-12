@@ -14,6 +14,11 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 0.1.1 (1/11/2017)
+
+* Clean up "closest" function.
+* Use `classList` toggle.
+
 ### Version 0.1.0 (12/28/2016)
 
 * Initial commit

@@ -92,6 +92,11 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.6 (1/11/2017)
+
+* Clean up "closest" function.
+* Use `classList` toggle.
+
 ### Version 1.1.5 (12/18/2016)
 
 * Make user set options case-insensitive

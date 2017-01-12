@@ -16,9 +16,13 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ## Change Log
 
+### Version 2.1.1 (1/11/2017)
+
+* Clean up "closest" function.
+
 ### Version 2.1.0 (9/12/2016)
 
-* Convert ES6 & cleanup.
+* Convert ES6 & clean up.
 
 ### Version 2.0.1 (4/7/2016)
 
@@ -30,7 +34,7 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ### Version 1.4.1 (5/30/2013)
 
-* Style tweaks to get the dabblet icon back.
+* Style tweaks to get the Dabblet icon back.
 
 ### Version 1.4 (5/30/2013)
 

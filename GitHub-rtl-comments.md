@@ -9,6 +9,10 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.2.2 (1/11/2017)
+
+* Clean up "closest" function.
+
 ### Version 1.2.1 (12/28/2016)
 
 * Clean up linting issues.

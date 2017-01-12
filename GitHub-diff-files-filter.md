@@ -17,6 +17,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 0.1.2 (1/11/2017)
+
+* Clean up "closest" function.
+
 ### Version 0.1.1 (01/02/2016)
 
 * Check for empty arrays, then check type length.

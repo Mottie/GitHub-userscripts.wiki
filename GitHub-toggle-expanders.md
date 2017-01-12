@@ -11,6 +11,11 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 1.0.3 (1/11/2017)
+
+* Clean up "closest" function.
+* Use `classList` toggle.
+
 ### Version 1.0.2 (9/29/2016)
 
 * Target selectors inside of commit lists. Fixes [issue #8](https://github.com/Mottie/GitHub-userscripts/issues/8).

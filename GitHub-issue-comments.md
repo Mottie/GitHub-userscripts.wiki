@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.20 (1/11/2017)
+
+* Clean up "closest" function.
+
 ### Version 1.0.19 (12/28/2016)
 
 * Clean up linting issues.
