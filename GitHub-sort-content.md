@@ -20,7 +20,9 @@ A userscript that makes some lists & markdown tables sortable
     * https://github.com/sindresorhus/following/you_know
   * Stars list - https://github.com/stars
   * Watching list - https://github.com/watching
-* The script uses tinysort, so only a ascending or descending sort of the list can be applied.
+* The script uses tinysort:
+  * So only a ascending or descending sort of the list can be applied.
+  * Sorting of dates will work if all dates are within the same year; dates that span years will not sort properly - this is a limitation of the tinysort plugin.
 * The only way to reset the sort is to reload the page.
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content).
@@ -42,6 +44,10 @@ Following/You Know
 ![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
 
 ## Change Log
+
+### Version 1.1.4 (1/13/2017)
+
+* Remove extra css definitiion.
 
 ### Version 1.1.3 (1/11/2017)
 
