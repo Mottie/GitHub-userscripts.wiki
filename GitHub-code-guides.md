@@ -128,6 +128,10 @@ background: linear-gradient(
 
 ## Change Log
 
+### Version 1.1.1 (1/31/2017)
+
+* Fix overflow of content on blame pages.
+
 ### Version 1.1.0 (9/29/2016)
 
 * Remove guides &amp; monospace font from textarea. Fixes [issue #9](https://github.com/Mottie/GitHub-userscripts/issues/9).
