@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.2 (3/12/2017)
+
+* Add additional non-user page.
+
 ### Version 1.0.0 & 1.0.1 (9/12/2016)
 
 * Convert to ES6 & beautify.
