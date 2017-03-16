@@ -11,6 +11,7 @@ Go to the specific userscript page:
 * [[GitHub diff links]]
 * [[GitHub font preview]]
 * [[GitHub image preview]]
+* [[GitHub indent comments]]
 * [[GitHub issue comments]]
 * [[GitHub issue counts]]
 * [[GitHub issue highlighter]]
