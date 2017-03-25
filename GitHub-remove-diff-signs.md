@@ -9,9 +9,10 @@ A userscript that removes the "+" and "-" from code diffs
 
 ## Change Log
 
-### Version 1.1.0 (3/25/2017)
+### Version 1.1.0 - 1.1.1 (3/25/2017)
 
-* Optimize observers &amp; fix [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).
+* Optimize observers &amp; fixes [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).
+* Fix class name checking. See [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).
 
 ### Version 1.0.2 (12/28/2016)
 
