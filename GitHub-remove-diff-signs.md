@@ -1,7 +1,7 @@
 A userscript that removes the "+" and "-" from code diffs
 
 * This userscript only removes the "+" and "-" signs from the diff code.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-wiki-sidebar.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18520-github-remove-diff-signs).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-remove-diff-signs.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18520-github-remove-diff-signs).
 
 ## Screenshot
 
