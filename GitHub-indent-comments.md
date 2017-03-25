@@ -20,6 +20,11 @@ A userscript that allows you to indent & outdent blocks in the comment editor
 
 ## Change Log
 
+### Version 1.0.1 (3/25/2017)
+
+* Use pjax event & move caret code.
+* Set textarea tab size.
+
 ### Version 1.0.0 (3/15/2017)
 
 * Initial commit

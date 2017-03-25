@@ -11,6 +11,10 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 
 ## Change Log
 
+### Version 3.0.2 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 3.0.1 (3/12/2017)
 
 * Add issue icon to correct position in pinned cards.

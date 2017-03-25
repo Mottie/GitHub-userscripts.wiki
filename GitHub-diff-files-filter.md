@@ -17,6 +17,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 0.1.3 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 0.1.2 (1/11/2017)
 
 * Clean up "closest" function.

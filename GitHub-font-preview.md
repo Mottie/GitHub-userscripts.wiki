@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.8 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 1.0.7 (12/28/2016)
 
 * Clean up linting issues.

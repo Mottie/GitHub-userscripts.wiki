@@ -33,64 +33,68 @@ A userscript that collapses markdown headers
 * **Note**: <kbd>Shift</kbd> + clicking on an H2 header below will also collapse this example block.
 
 > # Header 1
-
+>
 > * Inside header 1
-
+>
 > ## Header 2
-
+>
 > * Inside header 2
 > * Inside header 2
-
+>
 > ### Header 3
-
+>
 > * Inside header 3
-
+>
 > ### Header 3
-
+>
 > * Inside header 3
-
+>
 > #### Header 4
-
+>
 > * Inside header 4
-
+>
 > ##### Header 5
-
+>
 > * Inside header 5
 > * Inside header 5
-
+>
 > ##### Header 5
-
+>
 > * Inside header 5
-
+>
 > ###### Header 6
-
+>
 > * Inside header 6
-
+>
 > #### Header 4
-
+>
 > * Inside header 4
 > * Inside header 4
-
+>
 > ### Header 3
-
+>
 > * Inside header 3
-
+>
 > ### Header 3
-
+>
 > * Inside header 3
-
+>
 > ## Header 2
-
+>
 > * Inside header 2
-
+>
 > ### Header 3
-
+>
 > #### Header 4
-
+>
 > * Inside header 4
 > * Inside header 4
 
 ## Change Log
+
+### Version 1.1.7 (3/25/2017)
+
+* Fix linting.
 
 ### Version 1.1.6 (1/11/2017)
 

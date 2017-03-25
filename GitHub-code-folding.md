@@ -14,6 +14,10 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.0 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 0.1.1 (1/11/2017)
 
 * Clean up "closest" function.

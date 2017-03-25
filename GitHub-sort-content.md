@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.1.5 (3/25/2017)
+
+* Fix linting.
+
 ### Version 1.1.4 (1/13/2017)
 
 * Remove extra css definitiion.

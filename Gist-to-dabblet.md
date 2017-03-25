@@ -16,6 +16,10 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ## Change Log
 
+### Version 2.1.2 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 2.1.1 (1/11/2017)
 
 * Clean up "closest" function.

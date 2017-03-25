@@ -59,6 +59,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.1 (3/25/2017)
+
+* Use pjax & preview events.
+
 ### Version 1.1.0 (9/12/2016)
 
 * Add "grey" color names.

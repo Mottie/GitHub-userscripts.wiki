@@ -128,6 +128,10 @@ background: linear-gradient(
 
 ## Change Log
 
+### Version 1.1.2 (3/25/2017)
+
+* Fix linting.
+
 ### Version 1.1.1 (1/31/2017)
 
 * Fix overflow of content on blame pages.

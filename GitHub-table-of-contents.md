@@ -22,6 +22,11 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.2 (3/25/2017)
+
+* Use pjax event & fix linting.
+* Add link to docs.
+
 ### Version 1.2.1 (12/28/2016)
 
 * Clean up linting issues.

@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.4 (3/25/2017)
+
+* Use pjax event & fix linting.
+
 ### Version 1.1.3 (12/21/2016)
 
 * Reduce image tile margin.
@@ -34,37 +38,37 @@ A userscript that allows the previewing of repository images.
 
 * Style tweaks.
 
-#### Version 1.0.7 (6/7/2016)
+### Version 1.0.7 (6/7/2016)
 
 * Ignore case on image types.
 
-#### Version 1.0.6 (5/22/2016)
+### Version 1.0.6 (5/22/2016)
 
 * Support submodules & non-links.
 * Add link colors to non-image files.
 
-#### Version 1.0.5 (5/21/2016)
+### Version 1.0.5 (5/21/2016)
 
 * Move file extension text over the file icon.
 
-#### Version 1.0.4 (5/19/2016)
+### Version 1.0.4 (5/19/2016)
 
 * Fix file extension display:
   * Ignore extensionless files (e.g. "LICENSE").
   * Ignore files starting with a period (e.g. ".gitignore").
 
-#### Version 1.0.3 (5/18/2016)
+### Version 1.0.3 (5/18/2016)
 
 * Add `@connect` setting to prevent popup warnings.
 
-#### Version 1.0.2 (5/18/2016)
+### Version 1.0.2 (5/18/2016)
 
 * Show file extension for non-image files.
 
-#### Version 1.0.1 (5/18/2016)
+### Version 1.0.1 (5/18/2016)
 
 * Increase check display mode delay on init.
 
-#### Version 1.0.0 (5/17/2016)
+### Version 1.0.0 (5/17/2016)
 
 * Initial commit

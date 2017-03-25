@@ -9,6 +9,10 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.2.4 (3/25/2017)
+
+* Use pjax event & move caret code.
+
 ### Version 1.2.2 (1/11/2017)
 
 * Clean up "closest" function.

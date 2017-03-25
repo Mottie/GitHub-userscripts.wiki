@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.8 (3/25/2017)
+
+* Fix linting.
+
 ### Version 1.0.7 (12/28/2016)
 
 * Clean up linting issues.

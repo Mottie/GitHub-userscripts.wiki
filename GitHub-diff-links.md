@@ -11,6 +11,10 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
+### Version 1.2.0 (3/25/2017)
+
+* Optimize observers & fix linting.
+
 ### Version 1.1.2 (12/28/2016)
 
 * Clean up linting issues.

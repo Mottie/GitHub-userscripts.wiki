@@ -20,6 +20,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.6 (3/25/2017)
+
+* Use pjax & preview events.
+
 ### Version 1.0.5 (1/11/2017)
 
 * Clean up "closest" function.
