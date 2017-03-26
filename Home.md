@@ -3,6 +3,7 @@ Go to the specific userscript page:
 * [[GitHub code colors]]
 * [[GitHub code folding]]
 * [[GitHub code guides]]
+* [[GitHub code show whitespace]]
 * [[GitHub collapse in comment]]
 * [[GitHub collapse markdown]]
 * [[GitHub custom hotkeys]]
