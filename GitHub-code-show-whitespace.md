@@ -1,7 +1,7 @@
 A userscript that shows whitespace (space, tabs and carriage returns) in code blocks
 
 * Only *leading* spaces & tabs are shown.
-* It works on file and diff-view pages.
+* It works on repo file and diff-view pages, and gist pages.
 * A toggle button is added to each file block and allows you to enable or disable the whitespace view.
 * A CSS tab-size of `2` is set by this script. This will be overridden by GitHub-Dark tab settings.
 * It does not interfere with the selection, copying & pasting of the code.
@@ -20,6 +20,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 &dagger; A leading space, + or - on is added to every line by GitHub.
 
 ## Change Log
+
+### Version 0.1.1 (3/27/2017)
+
+* Add to gist pages.
 
 ### Version 0.1.0 (3/26/2017)
 
