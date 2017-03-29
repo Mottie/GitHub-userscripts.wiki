@@ -59,6 +59,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.2 (3/29/2017)
+
+* Fix misspelled color name.
+
 ### Version 1.1.1 (3/25/2017)
 
 * Use pjax & preview events.
