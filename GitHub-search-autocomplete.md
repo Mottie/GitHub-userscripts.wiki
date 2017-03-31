@@ -23,6 +23,8 @@ A userscript that adds autocomplete search filters to GitHub
 ![](https://cloud.githubusercontent.com/assets/136959/24570197/e02272e8-162f-11e7-9ec5-9f70f1820112.gif)
 
 ## Change Log
-### Version 0.1.0 (3/31/2017)
+
+### Version 0.1.0 & 0.1.1 (3/31/2017)
 
 * Initial commit.
+* Fix linting issues
