@@ -1,4 +1,4 @@
-A userscript that adds GitHubsearch filter autocompletes to GitHub
+A userscript that adds autocomplete search filters to GitHub
 
 * Searching on GitHub is complicated, and there are over 50 filters to choose from. This userscript makes them a little easier to use.
 * Search filter information obtained from the pages listed on https://help.github.com/categories/search/.
