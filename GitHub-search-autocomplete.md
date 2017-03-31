@@ -1,0 +1,28 @@
+A userscript that adds GitHubsearch filter autocompletes to GitHub
+
+* Searching on GitHub is complicated, and there are over 50 filters to choose from. This userscript makes them a little easier to use.
+* Search filter information obtained from the pages listed on https://help.github.com/categories/search/.
+* If something isn't working, please review GitHub's search documentation linked above.
+* Autocomplete searchs are applied to the following search inputs:
+  * All pages on in the github domain with a search bar in the header.
+  * https://github.com/search/
+  * https://github.com/search/advanced
+  * https://github.com/:user/:repo/issues
+  * https://github.com/:user/:repo/pulls
+* To use:
+  * Enter `?` to get a full list of filters.
+  * Press <kbd>Enter</kbd>, or click on the filter to choose it.
+  * Enter the search term, or press <kbd>&rarr;</kbd> (right arrow) to open up a secondary list of terms &amp; examples.
+* NOTE: Issues do occur when using this userscript along with the [Awesome Autocomplete for GitHub](https://chrome.google.com/webstore/detail/awesome-autocomplete-for/djkfdjpoelphhdclfjhnffmnlnoknfnd) browser addon/extension:
+  * The popup for this userscript overlaps the Awesome Autocomplete's popup.
+  * Pressing <kbd>Tab</kbd> or <kbd>Enter</kbd> to select a dropdown item in this userscript's dropdown will also select Awesome Autocomplete's current selection and jump to that page. To bypass this problem, click on the selection using your mouse.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-search-autocomplete.user.js) to install from GitHub, or install from [GreasyFork]().
+
+## Screen shot
+
+![](https://cloud.githubusercontent.com/assets/136959/24570197/e02272e8-162f-11e7-9ec5-9f70f1820112.gif)
+
+## Change Log
+### Version 0.1.0 (3/31/2017)
+
+* Initial commit.

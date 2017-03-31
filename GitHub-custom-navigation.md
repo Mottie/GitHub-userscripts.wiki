@@ -318,6 +318,11 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.9 (3/31/2017)
+
+* Fix setting's panel dark header icons.
+* Add advanced search default item.
+
 ### Version 1.0.8 (3/25/2017)
 
 * Fix linting.
@@ -353,4 +358,4 @@ Gist - After
 
 ### Version 1.0.0 (6/22/2016)
 
-* Initial commit
+* Initial commit.
