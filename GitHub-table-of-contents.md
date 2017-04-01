@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.3 (3/31/2017)
+
+* Collapse arrow now correctly groups sub-headers.
+
 ### Version 1.2.2 (3/25/2017)
 
 * Use pjax event & fix linting.
