@@ -3,7 +3,7 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 * Only *leading* spaces & tabs are shown.
 * It works on repo file and diff-view pages, and gist pages.
 * A toggle button is added to each file block and allows you to enable or disable the whitespace view.
-* A CSS tab-size of `2` is set by this script. This will be overridden by GitHub-Dark tab settings.
+* A CSS tab-size of `2` is set by this script. This will be overridden by [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) tab settings.
 * It does not interfere with the selection, copying & pasting of the code.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-show-whitespace.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/28454-github-code-show-whitespace).
 
