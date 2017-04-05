@@ -59,6 +59,11 @@ draw();
 
 ## Change Log
 
+### Version 1.1.3 (4/5/2017)
+
+* Rgb(a) colors show again.
+* Support [hex with alpha channel](http://caniuse.com/#feat=css-rrggbbaa).
+
 ### Version 1.1.2 (3/29/2017)
 
 * Fix misspelled color name.
