@@ -22,9 +22,9 @@ A userscript that allows you to add one or more vertical guidelines to the code
 * Guidelines are set using a background linear gradient set using the [`ch` unit](https://www.w3.org/TR/css3-values/#ch), the width of the font's zero glyph ([see browser support](http://caniuse.com/#feat=ch-unit)).
 * Because the `ch` unit is used, the font *must* be monospace or the guidelines will not be accurately set.
 * The specific values used are adjusted as follows:
-  * To align the guides *after* the setting, we need to add `1ch` and then another `0.1ch` to give the guide a tiny bit of white space to the left.
+  * To align the guides *after* the setting, we need to add `13px` (for padding).
   * The minimum width of the guideline is `0.2ch` because if any less, the guideline is not visible.
-  * See the example section below to see that a guideline set to `80ch` with a `0.2ch` width is converted into a background linear gradient definition with stops at `81.1ch` and `83.1ch`.
+  * See the example section below to see that a guideline set to `80ch` with a `0.2ch` width is converted into a background linear gradient definition with stops at `80ch` and `80.2ch`.
 * I know the following method of adding guides isn't great, but it's a quick and dirty method to
 
 To change the setting in Greasymonkey:
@@ -84,9 +84,12 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 ```css
 background: linear-gradient(
   to right,
-  transparent 0%,
-  transparent 81.1ch, rgba(0, 0, 0, .3) 81.1ch, rgba(0, 0, 0, .3) 81.3ch, transparent 81.3ch,
-  transparent 100%
+  transparent         0%,
+  transparent         calc(13px + 80.0ch),
+  rgba(255, 0, 0, .3) calc(13px + 80.0ch),
+  rgba(255, 0, 0, .3) calc(13px + 80.2ch),
+  transparent         calc(13px + 80.2ch),
+  transparent         100%
 ) !important;
 ```
 
@@ -111,11 +114,18 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 ```css
 background: linear-gradient(
   to right,
-  transparent 0%,
-  transparent 81.1ch, rgba(255, 130, 0, .3) 81.1ch, rgba(255, 130, 0, .3) 81.3ch, transparent 81.3ch,
-  transparent 85.1ch, rgba(255, 0,   0, .3) 85.1ch, rgba(255, 0,   0, .3) 85.3ch, transparent 85.3ch,
-  transparent 100%
-) !important;
+  transparent           0%,
+  transparent           calc(13px + 80.0ch),
+  rgba(255, 0, 130, .3) calc(13px + 80.0ch),
+  rgba(255, 0, 130, .3) calc(13px + 80.2ch),
+  transparent           calc(13px + 80.2ch),
+
+  transparent           calc(13px + 84.0ch),
+  rgba(255, 0, 0, .3)   calc(13px + 84.0ch),
+  rgba(255, 0, 0, .3)   calc(13px + 84.2ch),
+  transparent           calc(13px + 84.2ch),
+  transparent           100%
+) !important
 ```
 
 ## Troubleshooting
@@ -128,6 +138,10 @@ background: linear-gradient(
 * For all other problems, check the development console for errors.
 
 ## Change Log
+
+### Version 1.1.3 (4/11/2017)
+
+* Fix position accuracy; alignment is still slightly off. See [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).
 
 ### Version 1.1.2 (3/25/2017)
 
