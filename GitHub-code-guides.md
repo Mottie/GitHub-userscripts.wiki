@@ -13,7 +13,15 @@ A userscript that allows you to add one or more vertical guidelines to the code
 
 ## Screenshot
 
-![github-code-guides](https://cloud.githubusercontent.com/assets/136959/18964990/e6e5f408-8640-11e6-9c68-80a73db45d04.gif)
+### Repo file
+
+![github-code-guides](https://cloud.githubusercontent.com/assets/136959/24922326/88c3b778-1eb3-11e7-902a-afa73ad52b42.png)
+
+### Diff
+
+![github-code-guides-diff](https://cloud.githubusercontent.com/assets/136959/24922280/66f78c14-1eb3-11e7-863b-1cc29ae76ac8.gif)
+
+\* The misaligned guides inside the expanded content still align with the set position.
 
 ## Customization
 
@@ -66,6 +74,12 @@ In Tampermonkey:
 * Choose "Set code guideline default font".
   * A prompt will open asking you to enter a font name.
   * Do it.
+
+### TabSize
+
+* Tab size option added in v1.1.4.
+* A default tab size of `2` is set. Use the Greasemonkey/Tampermonkey settings panel to modify it.
+* If you are using GitHub Dark, this setting will be overwritten by the GitHub Dark tab setting.
 
 ## Examples
 
@@ -139,9 +153,10 @@ background: linear-gradient(
 
 ## Change Log
 
-### Version 1.1.3 (4/11/2017)
+### Version 1.1.3 - 1.1.4 (4/11/2017)
 
 * Fix position accuracy; alignment is still slightly off. See [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).
+* Add tab size option & fix paddings.
 
 ### Version 1.1.2 (3/25/2017)
 
