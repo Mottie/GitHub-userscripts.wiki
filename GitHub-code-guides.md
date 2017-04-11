@@ -7,7 +7,7 @@ A userscript that allows you to add one or more vertical guidelines to the code
 * Guidelines are added as a background linear gradient with multiple stops.
 * It will not interfere if you copy & paste the code.
 * The script was inspired by this thread: https://github.com/isaacs/github/issues/738.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-guides.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/22674-github-code-guides).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-guides.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/22674-github-code-guides) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Code_Guides).
 * See [this issue](https://github.com/Mottie/GitHub-userscripts/issues/10) as to why the guidelines don't always line up (in diff files).
 * <del>The userscript adds CSS to use a monospace font in all comment textareas</del>. Removed in v1.1.0. Use the [toggle](https://greasyfork.org/en/scripts/18787-github-monospace-font-toggle) instead.
 
@@ -96,15 +96,17 @@ In Tampermonkey:
 Resulting CSS (see the Guidelines section above to see why these values are used)
 
 ```css
-background: linear-gradient(
-  to right,
-  transparent         0%,
-  transparent         calc(13px + 80.0ch),
-  rgba(255, 0, 0, .3) calc(13px + 80.0ch),
-  rgba(255, 0, 0, .3) calc(13px + 80.2ch),
-  transparent         calc(13px + 80.2ch),
-  transparent         100%
-) !important;
+.blob-code {
+  background: linear-gradient(
+    to right,
+    transparent          0%,
+    transparent          calc(13px + 80.0ch),
+    rgba(255, 0, 0, 0.3) calc(13px + 80.0ch),
+    rgba(255, 0, 0, 0.3) calc(13px + 80.2ch),
+    transparent          calc(13px + 80.2ch),
+    transparent          100%
+  ) !important;
+}
 ```
 
 ### Two guidelines
@@ -126,20 +128,22 @@ background: linear-gradient(
 Resulting CSS (see the Guidelines section above to see why these values are used)
 
 ```css
-background: linear-gradient(
-  to right,
-  transparent           0%,
-  transparent           calc(13px + 80.0ch),
-  rgba(255, 0, 130, .3) calc(13px + 80.0ch),
-  rgba(255, 0, 130, .3) calc(13px + 80.2ch),
-  transparent           calc(13px + 80.2ch),
+.blob-code {
+  background: linear-gradient(
+    to right,
+    transparent            0%,
+    transparent            calc(13px + 80.0ch),
+    rgba(255, 0, 130, 0.3) calc(13px + 80.0ch),
+    rgba(255, 0, 130, 0.3) calc(13px + 80.2ch),
+    transparent            calc(13px + 80.2ch),
 
-  transparent           calc(13px + 84.0ch),
-  rgba(255, 0, 0, .3)   calc(13px + 84.0ch),
-  rgba(255, 0, 0, .3)   calc(13px + 84.2ch),
-  transparent           calc(13px + 84.2ch),
-  transparent           100%
-) !important
+    transparent            calc(13px + 84.0ch),
+    rgba(255, 0, 0, 0.3)   calc(13px + 84.0ch),
+    rgba(255, 0, 0, 0.3)   calc(13px + 84.2ch),
+    transparent            calc(13px + 84.2ch),
+    transparent            100%
+  ) !important
+}
 ```
 
 ## Troubleshooting
