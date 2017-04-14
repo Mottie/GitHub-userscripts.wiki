@@ -59,6 +59,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.4 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.1.3 (4/5/2017)
 
 * Rgb(a) colors show again.

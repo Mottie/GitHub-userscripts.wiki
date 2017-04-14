@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.4 (4/13/2017)
+
+* Add additional non-user pages.
+
 ### Version 1.0.3 (3/25/2017)
 
 * Fix linting.

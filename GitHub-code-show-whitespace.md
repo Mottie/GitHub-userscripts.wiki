@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 0.1.2 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 0.1.1 (3/27/2017)
 
 * Add to gist pages.

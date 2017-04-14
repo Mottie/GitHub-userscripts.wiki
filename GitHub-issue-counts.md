@@ -11,6 +11,10 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 
 ## Change Log
 
+### Version 3.0.4 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 3.0.3 (4/9/2017)
 
 * Target the last div in repo list. A 4th div was added when topics were introduced.

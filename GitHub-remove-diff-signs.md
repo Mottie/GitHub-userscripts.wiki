@@ -9,6 +9,10 @@ A userscript that removes the "+" and "-" from code diffs
 
 ## Change Log
 
+### Version 1.1.2 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.1.0 - 1.1.1 (3/25/2017)
 
 * Optimize observers &amp; fixes [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).

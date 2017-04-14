@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.5 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.1.4 (3/25/2017)
 
 * Use pjax event & fix linting.

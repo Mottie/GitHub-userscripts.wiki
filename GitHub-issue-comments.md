@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.22 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.0.21 (3/25/2017)
 
 * Use pjax event & optimize observers.

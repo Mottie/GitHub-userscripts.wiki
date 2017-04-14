@@ -9,6 +9,10 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.2.5 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.2.4 (3/25/2017)
 
 * Use pjax event & move caret code.

@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.5 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.2.4 (4/4/2017)
 
 * Include Gist pages.

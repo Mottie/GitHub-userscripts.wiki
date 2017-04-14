@@ -20,6 +20,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.7 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.0.6 (3/25/2017)
 
 * Use pjax & preview events.

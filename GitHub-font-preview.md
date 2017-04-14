@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.9 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.0.8 (3/25/2017)
 
 * Use pjax event & fix linting.

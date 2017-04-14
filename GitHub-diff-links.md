@@ -11,6 +11,10 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
+### Version 1.2.1 (4/13/2017)
+
+* Use mutations.js & fix links after progressive load.
+
 ### Version 1.2.0 (3/25/2017)
 
 * Optimize observers & fix linting.

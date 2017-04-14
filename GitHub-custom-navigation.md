@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.10 (4/13/2017)
+
+* Update dragula to v3.7.2.
+
 ### Version 1.0.9 (3/31/2017)
 
 * Fix setting's panel dark header icons.

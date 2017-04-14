@@ -20,6 +20,10 @@ A userscript that allows you to indent & outdent blocks in the comment editor
 
 ## Change Log
 
+### Version 1.0.2 (4/13/2017)
+
+* Switch to using mutations.js.
+
 ### Version 1.0.1 (3/25/2017)
 
 * Use pjax event & move caret code.

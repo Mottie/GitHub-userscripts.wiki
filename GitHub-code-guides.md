@@ -157,6 +157,11 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.5 (4/13/2017)
+
+* Clarify option name in menu.
+* Meta: update screenshots.
+
 ### Version 1.1.3 - 1.1.4 (4/11/2017)
 
 * Fix position accuracy; alignment is still slightly off. See [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).

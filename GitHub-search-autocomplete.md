@@ -24,6 +24,10 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
+### Version 0.1.2 (4/13/2017)
+
+* Update jQuery v3.2.1.
+
 ### Version 0.1.0 & 0.1.1 (3/31/2017)
 
 * Initial commit.
