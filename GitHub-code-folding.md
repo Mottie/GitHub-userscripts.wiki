@@ -14,7 +14,7 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
-### Version 1.0.1 (4/13/2017)
+### Version 1.0.1 - 1.0.3 (4/13/2017)
 
 * Switch to using mutations.js.
 

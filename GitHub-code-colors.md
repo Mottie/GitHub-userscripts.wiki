@@ -59,7 +59,7 @@ draw();
 
 ## Change Log
 
-### Version 1.1.4 (4/13/2017)
+### Version 1.1.4 - 1.1.6 (4/13/2017)
 
 * Switch to using mutations.js.
 

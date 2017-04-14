@@ -17,7 +17,7 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
-### Version 0.1.4 (4/13/2017)
+### Version 0.1.4 - 0.1.6 (4/13/2017)
 
 * Allow updating of filters.
 * Switch to using mutations.js.
