@@ -11,6 +11,10 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
+### Version 1.2.4 (4/15/2017)
+
+* Adjust anchors under sticky diff header.
+
 ### Version 1.2.1 - 1.2.3 (4/13/2017)
 
 * Use mutations.js & fix links after progressive load.
