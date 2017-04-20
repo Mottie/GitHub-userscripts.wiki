@@ -26,3 +26,4 @@ Go to the specific userscript page:
 * [[GitHub toggle expanders]]
 * [[GitHub toggle wiki sidebar]]
 * [[Gist to dabblet]]
+* [[How to work with dynamically loaded content on GitHub|How to]]
