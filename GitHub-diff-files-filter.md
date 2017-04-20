@@ -3,6 +3,7 @@ A userscript that adds filters that toggle diff & PR files by extension
 * A group of buttons are added above diff & pull request files with file name extensions.
 * Files with no extension will be labeled as "&laquo;no-ext&raquo;".
 * Click on one more more buttons to toggle the view of the files.
+* Hovering over the filter will show the number of files of that type.
 * Special Filters:
   * The "&laquo;all&raquo;" filter button toggles the view of all files.
   * The "&laquo;no-ext&raquo;" filter button toggles all files that do not have an extension. It is only added if such files exist.
@@ -21,6 +22,7 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 * Allow updating of filters.
 * Switch to using mutations.js.
+* Added tooltip showing the number of files for each filter.
 
 ### Version 0.1.3 (3/25/2017)
 
