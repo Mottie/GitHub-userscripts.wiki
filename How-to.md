@@ -2,6 +2,18 @@
 
 > originally posted in [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15#issuecomment-289214684).
 
+## Table of Contents
+
+* [Individual solutions](#individual-solutions)
+  * [Main content (pjax) containers](#main-content-pjax-containers)
+  * [Progressive containers](#progressive-containers)
+    * [Diff files](#diff-files)
+    * [Discussion blocks](#discussion-blocks)
+    * [Previews](#previews)
+* [Global solution](#global-solution)
+  * [Events](#events)
+  * [Usage](#usage)
+
 ## Individual solutions
 
 ### Main content (`pjax`) containers
@@ -198,6 +210,8 @@ At one point, many of the userscripts in this repository were using a combinatio
 
 To make maintenance of all the code easier, a single ["mutations.js" file](https://github.com/Mottie/GitHub-userscripts/blob/master/mutations.js) file was created. In it, the "pjax:end" event is ignored, and a generalized mutation observer is attached to the `document`. The observer watches for specific changes on the page and triggers a unique event on the `document` for each specific event. Take a look at the most up-to-date version of this code by clicking on the provided link.
 
+### Events
+
 The script triggers the following `document` events:
 
 | Event | Description |
@@ -206,3 +220,41 @@ The script triggers the following `document` events:
 | `ghmo:preview`   | Triggered after an issue or pull request comment preview tab has completed rendering |
 | `ghmo:comments`  | Triggered after progressively loaded comments have completed rendering |
 | `ghmo:diff`      | Triggered after progressively loaded diff files have completed rendering |
+
+### Usage
+
+When using this script, make sure to ignore any events that fire after you manipulate the DOM directly inside of the targeted element:
+
+* Any `[data-pjax-container]`
+* Preview wrapper `.js-preview-body`
+* Progressively loaded comment wrapper `.js-discussion`
+* Progressively loaded diff content wrappers
+  * `.js-diff-progressive-container`
+  * `.data.blob-wrapper`
+  * `.js-diff-load-container`
+
+This can be done using a flag:
+
+```js
+// set this flag outside of the script
+let busy = false;
+
+function updateMyScript() {
+  if (busy) {
+    return;
+  }
+  busy = true;
+  const label = document.createElement("span");
+  label.textContent = "preview mode";
+  label.className = "position-and-style-me";
+  // appending elements directly to the preview will trigger a mutation event;
+  // we are using the busy flag to prevent calling this script repeatedly during
+  // this process
+  Array.from(document.querySelectorAll(".js-preview-body")).forEach(el => {
+    el.appendChild(label);
+  });
+  busy = false;
+}
+
+document.addEventListener("ghmo:preview", updateMyScript);
+```

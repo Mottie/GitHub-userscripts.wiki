@@ -59,6 +59,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.7 (4/21/2017)
+
+* Update mutation url.
+
 ### Version 1.1.4 - 1.1.6 (4/13/2017)
 
 * Switch to using mutations.js.

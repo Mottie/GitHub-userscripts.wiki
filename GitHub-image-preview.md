@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.8 (4/21/2017)
+
+* Update mutation url.
+
 ### Version 1.1.5 - 1.1.7 (4/13/2017)
 
 * Switch to using mutations.js.

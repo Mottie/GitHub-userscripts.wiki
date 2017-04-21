@@ -12,6 +12,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.12  (4/21/2017)
+
+* Update mutation url.
+
 ### Version 1.0.9 - 1.0.11 (4/13/2017)
 
 * Switch to using mutations.js.

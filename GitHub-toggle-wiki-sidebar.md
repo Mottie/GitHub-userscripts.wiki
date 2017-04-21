@@ -10,6 +10,10 @@ A userscript that adds a button to toggle the GitHub Wiki sidebar
 
 ## Change Log
 
+### Version 1.0.7 (4/21/2017)
+
+* Update mutation url.
+
 ### Version 1.0.4 - 1.0.6 (4/13/2017)
 
 * Switch to using mutations.js.
