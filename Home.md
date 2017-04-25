@@ -21,6 +21,7 @@ Go to the specific userscript page:
 * [[GitHub rtl comments]]
 * [[GitHub search autocomplete]]
 * [[GitHub sort content]]
+* [[GitHub static time]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
 * [[GitHub toggle expanders]]

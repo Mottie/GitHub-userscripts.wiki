@@ -1,0 +1,25 @@
+A userscript that replaces relative times with a static time formatted as you like it
+
+* The userscript replaces all of GitHub's relative time text with a static date and time.
+* Change the settings by opening the userscript menu and look for a "Set GitHub static time format" option.
+* The date format is customizable using:
+  * Date format using Moment.js' [display formating](https://momentjs.com/docs/#/displaying/format/).
+  * Moment.js supported locales ([ref](http://momentjs.com/#multiple-locale-support)).
+* Changes to the settings will automatically apply to all dates on the page.
+* Closing the settings panel:
+  * If the panel is closed using the <kbd>Esc</kbd> key, clicking outside the panel, or clicking the Cancel button, all changes will revert to use the settings prior to the panel opening.
+  * Changes will only be saved after pressing the Save button.
+* By default, the locale is set to `en` and date format is set to `LLL`.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-static-time.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/29239-github-static-time) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Static_Time).
+
+## Screenshot
+
+![](https://cloud.githubusercontent.com/assets/136959/25360578/5a2a6626-290f-11e7-8743-2e8f2578f1f4.gif)
+
+\* Note: the menu setting is "Set GitHub static time format"
+
+## Change Log
+
+### Version 0.1.0 (4/24/2017)
+
+* Initial commit
