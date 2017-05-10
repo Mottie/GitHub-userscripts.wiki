@@ -16,7 +16,7 @@ A userscript that adds autocomplete search filters to GitHub
 * NOTE: Issues do occur when using this userscript along with the [Awesome Autocomplete for GitHub](https://chrome.google.com/webstore/detail/awesome-autocomplete-for/djkfdjpoelphhdclfjhnffmnlnoknfnd) browser addon/extension:
   * The popup for this userscript overlaps the Awesome Autocomplete's popup.
   * Pressing <kbd>Tab</kbd> or <kbd>Enter</kbd> to select a dropdown item in this userscript's dropdown will also select Awesome Autocomplete's current selection and jump to that page. To bypass this problem, click on the selection using your mouse.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-search-autocomplete.user.js) to install from GitHub, or install from [GreasyFork]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-search-autocomplete.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/28592-github-search-autocomplete).
 
 ## Screen shot
 
