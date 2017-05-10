@@ -24,6 +24,11 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
+### Version 0.1.3 (5/10/2017)
+
+* Remove initialization flag.
+* Remove trailing colon from logical operators (AND, OR, NOT).
+
 ### Version 0.1.2 (4/13/2017)
 
 * Update jQuery v3.2.1.

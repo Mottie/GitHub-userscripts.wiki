@@ -8,6 +8,7 @@ A userscript that adds a font file preview
   * [Font-Awesome](https://github.com/FortAwesome/Font-Awesome/tree/master/fonts)
   * [material-design-iconic-font](https://github.com/zavoloklom/material-design-iconic-font/tree/master/dist/fonts)
   * [Google fonts](https://github.com/google/fonts)
+  * [FontSquirrel fonts](https://github.com/Jolg42/FontSquirrel-Fonts)
   * [Hack](https://github.com/chrissimpkins/Hack/tree/master/build)
   * Adobe [source-code-pro](https://github.com/adobe-fonts/source-code-pro)
   * [ionicons](https://github.com/driftyco/ionicons/tree/master/fonts)
