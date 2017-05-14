@@ -12,6 +12,10 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 1.0.5 (5/14/2017)
+
+* Update to work in releases pages; thanks [@darkred]https://github.com/darkred)!
+
 ### Version 1.0.4 (3/25/2017)
 
 * Fix linting.
