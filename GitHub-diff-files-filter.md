@@ -18,6 +18,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 0.1.8 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 0.1.7 (4/21/2017)
 
 * Update mutation url.

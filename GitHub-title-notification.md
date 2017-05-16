@@ -14,6 +14,10 @@ A userscript that changes the document title if there are unread messages
 
 ## Change Log
 
+### Version 1.0.3 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.2 (3/25/2017)
 
 * Use ES2015 & fix linting.
@@ -21,7 +25,6 @@ A userscript that changes the document title if there are unread messages
 ### Version 1.0.1 (12/28/2016)
 
 * Clean up linting issues.
-
 
 ### Version 1.0.0 (3/24/2016)
 

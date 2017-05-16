@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.11 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.10 (4/13/2017)
 
 * Update dragula to v3.7.2.

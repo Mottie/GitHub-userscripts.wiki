@@ -20,6 +20,10 @@ A userscript that allows you to indent & outdent blocks in the comment editor
 
 ## Change Log
 
+### Version 1.0.6 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.5 (4/21/2017)
 
 * Update mutation url.

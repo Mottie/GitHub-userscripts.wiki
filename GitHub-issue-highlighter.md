@@ -10,6 +10,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.0.4 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.3 (3/25/2017)
 
 * Fix linting.

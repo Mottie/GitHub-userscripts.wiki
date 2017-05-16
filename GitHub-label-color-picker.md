@@ -35,6 +35,10 @@ A userscript that adds a color picker to the label color input
 
 ## Change Log
 
+### Version 1.0.3 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.2 (3/25/2017)
 
 * Fix linting.

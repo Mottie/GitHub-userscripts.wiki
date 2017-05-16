@@ -20,6 +20,11 @@ A userscript that replaces relative times with a static time formatted as you li
 
 ## Change Log
 
+### Version 0.1.1 (5/16/2017)
+
+* Change license to MIT.
+* Fix linting.
+
 ### Version 0.1.0 (4/24/2017)
 
 * Initial commit

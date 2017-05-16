@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.1.6 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.1.5 (3/25/2017)
 
 * Fix linting.

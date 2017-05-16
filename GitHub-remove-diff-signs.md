@@ -9,6 +9,10 @@ A userscript that removes the "+" and "-" from code diffs
 
 ## Change Log
 
+### Version 1.1.6 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.1.5 (4/21/2017)
 
 * Update mutation url.

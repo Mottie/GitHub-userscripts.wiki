@@ -24,6 +24,10 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
+### Version 0.1.4 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 0.1.3 (5/10/2017)
 
 * Remove initialization flag.

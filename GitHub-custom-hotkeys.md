@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.5 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.0.4 (4/13/2017)
 
 * Add additional non-user pages.

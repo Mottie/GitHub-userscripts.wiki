@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.9 (5/16/2017)
+
+* Change license to MIT.
+
 ### Version 1.1.8 (4/21/2017)
 
 * Update mutation url.
