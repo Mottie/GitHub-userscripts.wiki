@@ -9,6 +9,8 @@ A userscript that adds autocomplete search filters to GitHub
   * https://github.com/search/advanced
   * https://github.com/:user/:repo/issues
   * https://github.com/:user/:repo/pulls
+  * https://gist.github.com/search
+  * https://gist.github.com/search?q=css (added v0.1.5)
 * To use:
   * Enter `?` to get a full list of filters.
   * Press <kbd>Enter</kbd>, or click on the filter to choose it.
@@ -23,6 +25,10 @@ A userscript that adds autocomplete search filters to GitHub
 ![](https://cloud.githubusercontent.com/assets/136959/24570197/e02272e8-162f-11e7-9ec5-9f70f1820112.gif)
 
 ## Change Log
+
+### Version 0.1.5 (5/17/2017)
+
+* Add gist search results page.
 
 ### Version 0.1.4 (5/16/2017)
 
