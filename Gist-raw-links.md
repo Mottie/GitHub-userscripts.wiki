@@ -3,7 +3,7 @@ Add a button that contains a list of gist raw file links
 * This userscript works on pages that show gist snippets.
 * Clicking on the "Raw urls" link will open a dropdown that will load in a list of raw file urls.
 * Use the raw file link to open the url in a new tab or save it.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/gist-raw-links.user.js) to install from GitHub, or install from [GreasyFork]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/gist-raw-links.user.js) to install from GitHub, [GreasyFork](https://greasyfork.org/en/scripts/29888-gist-raw-links) or install from [OpenUserJS](https://openuserjs.org/scripts/Mottie/Gist_Raw_Links).
 
 ## Screenshot
 
