@@ -11,6 +11,7 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
-### Version 0.1.0 (5/19/2017)
+### Version 0.1.0 - 0.1.1 (5/19/2017)
 
 * Initial commit.
+* Fix clicking on raw urls. See [issue #17](https://github.com/Mottie/GitHub-userscripts/issues/17).
