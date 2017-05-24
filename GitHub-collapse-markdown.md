@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.9 (5/24/2017)
+
+* Fix javascript error.
+
 ### Version 1.1.8 (5/16/2017)
 
 * Change license to MIT.
