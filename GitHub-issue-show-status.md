@@ -3,7 +3,7 @@ A userscript that adds an obvious indicator showing if an issue or pull request 
 * The userscript adds a label to the top of the issue and pull request side bar indicating the status of the issue: open, closed or merged.
 * A `position:sticky` style is applied to the issue and pull request side bar to keep the information in view.
 * A class name of "github-issue-status-open", "github-issue-status-closed" or "github-issue-status-merged" is also added to the `body` to allow custom styling via a userstyle.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-show-status.user.js) to install from GitHub, or install from [GreasyFork]() or [OpenUserJS]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-show-status.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/30268-github-issue-show-status) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Issue_Show_Status).
 
 ## Screenshot
 
