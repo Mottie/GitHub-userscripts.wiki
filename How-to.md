@@ -160,6 +160,8 @@ Array.from(document.querySelectorAll(".js-discussion")).forEach(target => {
 
 This code includes a debounce method to prevent multiple calls to your script in rapid succession.
 
+\* The code was updated in v0.2.1 to add a `.discussion-item` class. When an issue/PR is closed, reopened or merged, a new discussion item is added but the outer `.js-discussion` is not altered directly. This change will likely (not tested) cause the "ghmo:comments" event to trigger when a comment is edited.
+
 #### Previews
 
 Comment previews fire off a "preview:setup" event on the `document` when a "Preview" tab is either **hovered** or **clicked**. You could check if the preview tab is active before calling the update code, but either way, a delay would be necessary to allow time for processing of syntax highlighting and other rendering of the preview content.

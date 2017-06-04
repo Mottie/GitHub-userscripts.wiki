@@ -17,6 +17,10 @@ A userscript that adds an obvious indicator showing if an issue or pull request 
 
 ## Change Log
 
+### Version 0.1.1 (6/3/2017)
+
+* Use updated mutations.js version; the newer version will indicate when a new item (e.g. an issue status change) has been added to the discussion.
+
 ### Version 0.1.0 (6/2/2017)
 
 * Initial commit

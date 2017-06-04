@@ -19,6 +19,7 @@ Go to the specific userscript page:
 * [[GitHub issue show status]]
 * [[GitHub label color picker]]
 * [[GitHub remove diff signs]]
+* [[GitHub reveal header]]
 * [[GitHub rtl comments]]
 * [[GitHub search autocomplete]]
 * [[GitHub sort content]]
