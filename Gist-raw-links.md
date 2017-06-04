@@ -11,6 +11,10 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.1.4 (6/3/2017)
+
+* Fix linting issues.
+
 ### Version 0.1.3 (5/20/2017)
 
 * Always provide newest version url. Fixes [issue #18](https://github.com/Mottie/GitHub-userscripts/issues/18).
