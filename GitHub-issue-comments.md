@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.0.27 (6/5/2017)
+
+* Update avatar logo class name. Fixes [issue #20](https://github.com/Mottie/GitHub-userscripts/issues/20).
+
 ### Version 1.0.26 (5/16/2017)
 
 * Change license to MIT.
