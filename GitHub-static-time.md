@@ -20,11 +20,16 @@ A userscript that replaces relative times with a static time formatted as you li
 
 ## Change Log
 
-### Version 0.1.1 (5/16/2017)
+### Version 0.1.2 (2017-06-10)
+
+* Prevent JS error after browser back arrow.
+* Add container update delay. Needed to allow rendering of repo file list.
+
+### Version 0.1.1 (2017-05-16)
 
 * Change license to MIT.
 * Fix linting.
 
-### Version 0.1.0 (4/24/2017)
+### Version 0.1.0 (2017-04-24)
 
 * Initial commit
