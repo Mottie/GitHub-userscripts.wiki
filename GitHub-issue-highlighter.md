@@ -10,6 +10,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.0.5 (6/11/2017)
+
+* Prevent JS error from invalid hash.
+
 ### Version 1.0.4 (5/16/2017)
 
 * Change license to MIT.
