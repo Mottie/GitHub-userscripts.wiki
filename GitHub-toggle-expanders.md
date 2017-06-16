@@ -1,39 +1,55 @@
 A userscript that toggles all expanders when one expander is shift-clicked
 
 * This userscript works on repository commit, release and pull request pages.
-* Using <kbd>Shift</kbd> + Click on an expander toggle all visible expanders on the page.
-* The script was inspired by this thread: https://github.com/dear-github/dear-github/issues/193.
-* Example page: https://github.com/torvalds/linux/commits/master (<kbd>Shift</kbd> + click on the commit title ellipsis).
+* Toggle expanders (`…`)
+  * Click to toggle a single expander as normally.
+  * Use <kbd>Shift</kbd> + Click on an expander to toggle *all visible* expanders on the page.
+  * Example page: https://github.com/torvalds/linux/commits/master (<kbd>Shift</kbd> + click on a commit title ellipsis).
+* Outdated reviews
+  * Click to toggle the outdated review as normally.
+  * Use <kbd>Shift</kbd> + Click to toggle all outdated blocks *within* a single review.
+  * Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + Click to toggle all outdated blocks on the page.
+* The script was inspired by this thread: https://github.com/dear-github/dear-github/issues/193 and [pull #22](https://github.com/Mottie/GitHub-userscripts/pull/22).
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders).
 
 ## Screenshot
 
+### Expanders
+
 ![github-toggle-expanders](https://cloud.githubusercontent.com/assets/136959/18611934/23386722-7d10-11e6-81b2-60db18079849.gif)
+
+### Outdated Reviews
+
+![github-toggle-expanders-outdated](https://user-images.githubusercontent.com/136959/27198292-2f2436b4-51d7-11e7-8bfa-03d7a184ae8e.gif)
 
 ## Change Log
 
-### Version 1.0.6 (5/16/2017)
+### Version 1.1.0 (2017-06-15)
+
+* Add support for toggling outdated pull request reviews. See [pull #22](https://github.com/Mottie/GitHub-userscripts/pull/22); thanks [@cmalard](https://github.com/cmalard)!
+
+### Version 1.0.6 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.5 (5/14/2017)
+### Version 1.0.5 (2017-05-14)
 
 * Update to work in releases pages; thanks [@darkred](https://github.com/darkred)!
 
-### Version 1.0.4 (3/25/2017)
+### Version 1.0.4 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.0.3 (1/11/2017)
+### Version 1.0.3 (2017-01-11)
 
-* Clean up "closest" function.
+* Clean up `closest` function.
 * Use `classList` toggle.
 
-### Version 1.0.2 (9/29/2016)
+### Version 1.0.2 (2016-09-29)
 
 * Target selectors inside of commit lists. Fixes [issue #8](https://github.com/Mottie/GitHub-userscripts/issues/8).
 
-### Version 1.0.0 - 1.0.1 (9/17/2016)
+### Version 1.0.0 - 1.0.1 (2016-09-17)
 
 * Initial commit.
 * Fix URL.
