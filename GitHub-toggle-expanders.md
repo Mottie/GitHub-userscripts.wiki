@@ -5,7 +5,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
   * Click to toggle a single expander as normally.
   * Use <kbd>Shift</kbd> + Click on an expander to toggle *all visible* expanders on the page.
   * Example page: https://github.com/torvalds/linux/commits/master (<kbd>Shift</kbd> + click on a commit title ellipsis).
-* Outdated reviews
+* Outdated reviews (added v1.1.0)
   * Click to toggle the outdated review as normally.
   * Use <kbd>Shift</kbd> + Click to toggle all outdated blocks *within* a single review.
   * Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + Click to toggle all outdated blocks on the page.
