@@ -318,52 +318,57 @@ Gist - After
 
 ## Change Log
 
-### Version 1.0.11 (5/16/2017)
+### Version 1.0.12 (2017-06-24)
+
+* Minor cleanup.
+* Prevent JS error on 404 page.
+
+### Version 1.0.11 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.10 (4/13/2017)
+### Version 1.0.10 (2017-04-13)
 
 * Update dragula to v3.7.2.
 
-### Version 1.0.9 (3/31/2017)
+### Version 1.0.9 (2017-03-31)
 
 * Fix setting's panel dark header icons.
 * Add advanced search default item.
 
-### Version 1.0.8 (3/25/2017)
+### Version 1.0.8 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.0.7 (12/28/2016)
+### Version 1.0.7 (2016-12-28)
 
 * Clean up linting issues.
 
-### Version 1.0.6 (9/16/2016)
+### Version 1.0.6 (2016-09-16)
 
 * Use new GitHub class names.
 * Change to leading tabs.
 
-### Version 1.0.5 (9/12/2016)
+### Version 1.0.5 (2016-09-12)
 
 * Update for new header styling. See [issue #4](https://github.com/Mottie/GitHub-userscripts/issues/4).
 
-### Version 1.0.4 (8/10/2016)
+### Version 1.0.4 (2016-08-10)
 
 * Set overflow visible. See [issue #4](https://github.com/Mottie/GitHub-userscripts/issues/4).
 
-### Version 1.0.3 (7/21/2016)
+### Version 1.0.3 (2016-07-21)
 
 * Fix css to limit image & svg size.
 
-### Version 1.0.2 (6/25/2016)
+### Version 1.0.2 (2016-06-25)
 
 * Fix behavior on wiki pages (especially this documentation page).
 
-### Version 1.0.1 (6/24/2016)
+### Version 1.0.1 (2016-06-24)
 
 * Fix overly tall inputs.
 
-### Version 1.0.0 (6/22/2016)
+### Version 1.0.0 (2016-06-22)
 
 * Initial commit.

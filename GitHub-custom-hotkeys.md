@@ -197,52 +197,56 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
-### Version 1.0.5 (5/16/2017)
+### Verison 1.0.6 (2017-06-24)
+
+* Update list of reserved (non-user) pages
+
+### Version 1.0.5 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.4 (4/13/2017)
+### Version 1.0.4 (2017-04-13)
 
 * Add additional non-user pages.
 
-### Version 1.0.3 (3/25/2017)
+### Version 1.0.3 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.0.2 (3/12/2017)
+### Version 1.0.2 (2017-03-12)
 
 * Add additional non-user page.
 
-### Version 1.0.0 & 1.0.1 (9/12/2016)
+### Version 1.0.0 & 1.0.1 (2016-09-12)
 
 * Convert to ES6 & beautify.
 * More ES6 cleanup.
 * Fix JS error on pages with no header.
 
-### Version 0.2.5 (7/22/2016)
+### Version 0.2.5 (2016-07-22)
 
 * Correct default settings. Fixes [issue #3](https://github.com/Mottie/GitHub-userscripts/issues/3).
 
-### Version 0.2.4 (7/11/2016)
+### Version 0.2.4 (2016-07-11)
 
 * Add another non-user page.
 
-### Version 0.2.3 (7/5/2016)
+### Version 0.2.3 (2016-07-05)
 
 * Add more non-user pages.
 
-### Version 0.2.2 (6/21/2016)
+### Version 0.2.2 (2016-06-21)
 
 * Add missing comma!
 
-### Version 0.2.1 (5/25/2016)
+### Version 0.2.1 (2016-05-25)
 
 * Add more non-user pages.
 
-### Version 0.2.0 (5/25/2016)
+### Version 0.2.0 (2016-05-25)
 
 * Add more to the list of non-user pages (e.g. "github.com/contact").
 
-### Version 0.1.0 (4/10/2016)
+### Version 0.1.0 (2016-04-10)
 
 * Initial commit
