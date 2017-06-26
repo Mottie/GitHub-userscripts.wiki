@@ -10,6 +10,7 @@ Go to the specific userscript page:
 * [[GitHub custom navigation]]
 * [[GitHub diff files filter]]
 * [[GitHub diff links]]
+* [[GitHub files filter]]
 * [[GitHub font preview]]
 * [[GitHub image preview]]
 * [[GitHub indent comments]]

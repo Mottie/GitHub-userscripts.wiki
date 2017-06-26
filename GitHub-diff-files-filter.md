@@ -1,8 +1,9 @@
 A userscript that adds filters that toggle diff & PR files by extension
 
-* A group of buttons are added above diff & pull request files with file name extensions.
+* A group of buttons are added above diff & pull request files, each one is set to filter a file name extension.
+* The filters are *only visible* when there is more than one type of file extension present in the folder.
 * Files with no extension will be labeled as "&laquo;no-ext&raquo;".
-* Click on one more more buttons to toggle the view of the files.
+* Click on one or more buttons to toggle the view of the files.
 * Hovering over the filter will show the number of files of that type.
 * Special Filters:
   * The "&laquo;all&raquo;" filter button toggles the view of all files.

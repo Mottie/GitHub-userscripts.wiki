@@ -1,0 +1,30 @@
+A userscript that adds filters that toggle the view of repo files by extension
+
+* A group of buttons are added above the repository files, each one is set to filter a file name extension.
+* The filters are *only visible* when there is more than one type of file extension present in the folder.
+* Files with no extension will be labeled as "&laquo;no-ext&raquo;".
+* Click on one or more filters to toggle the view of the files.
+* Hovering over the filter will show the number of files found for that extension.
+* Filter selections will be saved between sessions.
+* Special Filters:
+  * The "&laquo;all&raquo;" filter button toggles the view of all files.
+  * The "&laquo;no-ext&raquo;" filter button toggles all files that do not have an extension. It is only added if such files exist.
+  * The "&laquo;dot-files&raquo;" filter button toggles all dot-files (e.g. `.gitignore`, `.gitattributes`, etc). It is only added if such files exist.
+  * The "&laquo;min&raquo;" filter button toggles all files with a `.min.` in the name. It is only added if such files exist.
+* Made to work along with the [[GitHub image preview]] userscript; requires image-preview version 1.1.10+ for the best experience.
+* Inspired by [hide-files-on-github](https://github.com/sindresorhus/hide-files-on-github) extension &amp; a bunch of code copied from the github-diff-files-filter userscript.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-files-filter.user.js) to install from GitHub, [GreasyFork](https://greasyfork.org/en/scripts/30940-github-files-filter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Files_Filter).
+* To do:
+  * Add toggle for submodule and dot-folders.
+
+## Screenshots
+
+![github-file-filter-basic](https://user-images.githubusercontent.com/136959/27523289-df5c68e0-59f1-11e7-91e1-1f9f8edbeaa8.gif)
+
+![github-file-filter-min](https://user-images.githubusercontent.com/136959/27523303-f2b72de4-59f1-11e7-9ce8-6e0224855755.gif)
+
+## Change Log
+
+### Version 0.1.0 (2017-06-26)
+
+* Initial commit.
