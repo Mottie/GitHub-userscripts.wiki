@@ -11,49 +11,54 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 
 ## Change Log
 
-### Version 3.0.8 (5/16/2017)
+### Version 3.0.9 (2017-06-27)
+
+* Fix relative URLs. Fixes a problem encountered on https://github.com/zenhubio/ where the issue links would duplicate the user and become https://github.com/zenhubio/ZenHubIO/issues.
+* Add issue links to all repos on page. Include pinned & complete repo list when both are visible on a page.
+
+### Version 3.0.8 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 3.0.7 (4/21/2017)
+### Version 3.0.7 (2017-04-21)
 
 * Update mutation url.
 
-### Version 3.0.4 - 3.0.6 (4/13/2017)
+### Version 3.0.4 - 3.0.6 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 3.0.3 (4/9/2017)
+### Version 3.0.3 (2017-04-09)
 
 * Target the last div in repo list. A 4th div was added when topics were introduced.
 
-### Version 3.0.2 (3/25/2017)
+### Version 3.0.2 (2017-03-25)
 
 * Use pjax event & fix linting.
 
-### Version 3.0.1 (3/12/2017)
+### Version 3.0.1 (2017-03-12)
 
 * Add issue icon to correct position in pinned cards.
 
-### Version 3.0.0 (12/18/2016)
+### Version 3.0.0 (2016-12-18)
 
 * Update to support new (not that new) repo page layout.
 * Add support for "own" pinned repos.
 * Rewritten in javascript ES2015.
 
-### Version 2.3.2 (5/25/2016)
+### Version 2.3.2 (2016-05-25)
 
 * Prevent JS error on "github.com/stars" page.
 
-### Version 2.3.1 (4/11/2016)
+### Version 2.3.1 (2016-04-11)
 
 * Add `@connect` setting ([ref](https://greasyfork.org/en/forum/discussion/7853/devs-tampermonkeys-upcoming-support-of-connect-may-break-scripts-with-gm-xmlhttprequest#latest)).
 
-### Version 2.3.0 (3/24/2016)
+### Version 2.3.0 (2016-03-24)
 
 * Moved code to [GitHub-userscripts](https://github.com/Mottie/GitHub-userscripts)
 
-### Version 2.2.0 (12/27/2015)
+### Version 2.2.0 (2015-12-27)
 
 * Fix link to issues.
 * Add mutation observer. Fixes [issue #2](https://github.com/Mottie/Github-show-repo-issues/issues/2).
@@ -62,53 +67,53 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 * Add busy flag & comparisons in mutation observer to reduce function calls.
 * Removed entry limitation since only one call to the API is needed.
 
-### Version 2.1.1 (12/26/2015)
+### Version 2.1.1 (2015-12-26)
 
 * Update screenshot.
 * Use base64 encoded icon for Firefox. Fixes [issue #1](https://github.com/Mottie/Github-show-repo-issues/issues/1).
 
-### Version 2.1.0 (12/25/2015)
+### Version 2.1.0 (2015-12-25)
 
 * Use user repos list to get issue count.
 * Now works without page reload.
 * Add package.json.
 
-### Version 2.0.1 (12/25/2015)
+### Version 2.0.1 (2015-12-25)
 
 * Include organization page.
 
-### Version 2.0 (12/25/2015)
+### Version 2.0 (2015-12-25)
 
 * Rewritten for new layout.
 * Changed icon to svg.
 
-### Version 1.2 (1/8/2013)
+### Version 1.2 (2013-01-08)
 
 * Modified script to work with ajax tabs.
 
-### Version 1.1 (11/23/2012)
+### Version 1.1 (2012-11-23)
 
 * Added a location check, otherwise Chrome injects the script into every page.
 
-### Version 1.0 (10/15/2012)
+### Version 1.0 (2012-10-15)
 
 * Updated script to match the new profile page.
 
-### Version 1.0.2 beta (5/9/2012)
+### Version 1.0.2 beta (2012-05-09)
 
 * Updated script to use Github API v3, as v2 is supposed to be terminated 5/2012 ([ref](https://github.com/blog/1090-github-api-moving-on)).
 
-### Version 1.0.1 beta (5/9/2012)
+### Version 1.0.1 beta (2012-05-09)
 
 * Modified icon positioning to fit the github changes made by replacing images with font icons.
 
-### Version 1.0 beta (1/17/2012)
+### Version 1.0 beta (2012-01-17)
 
 * Working in Chrome now, YAY!
 * Renamed script to "github-issue-counts.user.js" to make it automatically install per the instructions.
 * Copied the installation instructions from [skratchdot](https://github.com/skratchdot/github-repo-counts.user.js).
 
-### Version 0.9 alpha (1/16/2012)
+### Version 0.9 alpha (2012-01-16)
 
 * Initial post.
 * Not working in Chrome for some reason =/
