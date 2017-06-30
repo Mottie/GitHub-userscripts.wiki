@@ -126,7 +126,7 @@ Gist - After
 * Images and SVG will only be limited in height; a max height of 16 pixels is enforced.
 * To use GitHub Octicons:
   * View the [full list here](https://octicons.github.com/); remember the name.
-  * Find and download the octicon [from here](https://github.com/primer/octicons/tree/master/build/svg).
+  * Find and download the octicon [from here](https://github.com/primer/octicons/tree/master/lib/svg).
   * Optimize the SVG using [SVGOMG](https://jakearchibald.github.io/svgomg/).
   * Open the Optimized SVG in a text editor and copy & paste the content into the input.
 * When adding an `<img>`:
