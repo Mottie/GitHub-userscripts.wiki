@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.0 (7/3/2017)
+
+* Make repo file list sortable. Fixes [issue #24](https://github.com/Mottie/GitHub-userscripts/issues/24).
+
 ### Version 1.1.6 (5/16/2017)
 
 * Change license to MIT.
