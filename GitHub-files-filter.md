@@ -25,6 +25,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 0.1.1 (2017-07-10)
+
+* Sort extensions with special filters first. Test on https://github.com/rbsec/sslscan, where the ".1" extension *was* appearing between the ":" filters.
+
 ### Version 0.1.0 (2017-06-26)
 
 * Initial commit.
