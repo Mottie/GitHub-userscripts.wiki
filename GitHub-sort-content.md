@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.1 (7/14/2017)
+
+* Prevent duplicate header on browser back (Chrome).
+
 ### Version 1.2.0 (7/3/2017)
 
 * Make repo file list sortable. Fixes [issue #24](https://github.com/Mottie/GitHub-userscripts/issues/24).
