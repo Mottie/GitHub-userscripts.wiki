@@ -14,6 +14,9 @@ A userscript that adds a color swatch next to the code color definition
 
 Test these examples once the userscript is installed
 
+* [named-colors](https://github.com/Mottie/GitHub-userscripts/blob/master/github-code-colors.user.js#L24)
+* [brand-colors](https://github.com/reimertz/brand-colors/blob/master/data/brandColors.js)
+
 ### CSS
 
 ```css
