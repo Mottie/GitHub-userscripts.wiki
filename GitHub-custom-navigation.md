@@ -7,7 +7,7 @@ A userscript that allows you to customize GitHub's main navigation bar
 * Add new custom links as desired.
 * JSON code can be copied from or pasted into this userscript settings panel to make it easy to transfer your custom navigation bar to and from other computers.
 * By default, only the icons are shown in the main navigation bar, but text can be included.
-* The search bar will shrink to a minimum of 200 pixels to allow as many links as possible in the main navigation bar. Beyond that, the right-side menu (notifications, new dropdown and avatar dropdown) will shift down.
+* <del>The search bar will shrink to a minimum of 200 pixels to allow as many links as possible in the main navigation bar. Beyond that, the right-side menu (notifications, new dropdown and avatar dropdown) will shift down</del>.
 * GitHub specific pages (about, blog, business, explore, open-source, personal, and subdomains like `help.github.com`) use a different header navigation layout, and are not currently modified by this userscript.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-custom-navigation.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/20830-github-custom-navigation).
 
@@ -317,6 +317,10 @@ Gist - After
 * GitHub's main navigation will be returned to the its initial state.
 
 ## Change Log
+
+### Version 1.0.13 (2017-07-21)
+
+* Remove input width adjustment.
 
 ### Version 1.0.13 (2017-07-20)
 
