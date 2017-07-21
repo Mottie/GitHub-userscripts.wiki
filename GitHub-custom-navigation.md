@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.13 (2017-07-20)
+
+* Use new GitHub classnames.
+
 ### Version 1.0.12 (2017-06-24)
 
 * Minor cleanup.
