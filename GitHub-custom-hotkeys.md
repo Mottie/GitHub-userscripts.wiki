@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.7 (8/22/2017)
+
+* Update to use new header class.
+
 ### Verison 1.0.6 (2017-06-24)
 
 * Update list of reserved (non-user) pages

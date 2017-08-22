@@ -318,7 +318,11 @@ Gist - After
 
 ## Change Log
 
-### Version 1.0.13 (2017-07-21)
+### Version 1.0.15 (8/22/2017)
+
+* Update to use new header classes.
+
+### Version 1.0.14 (2017-07-21)
 
 * Remove input width adjustment.
 
