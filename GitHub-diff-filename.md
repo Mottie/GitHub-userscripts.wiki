@@ -1,0 +1,15 @@
+A userscript that highlights filename & permission alterations
+
+* When altering a filename, path or permission, an "old → new" format is used, but is not highlighted as a diff.
+* This userscript visibly alters the colors of the "old" portion to red and the "new" portion to green.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-filename.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/32634-github-diff-filename) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Diff_Filename).
+
+## Screenshot
+
+![github-diff-filename](https://user-images.githubusercontent.com/136959/29750400-b71e7d0c-8b04-11e7-865e-d95de752cb33.gif)
+
+## Change Log
+
+### Version 0.1.0 (8/27/2017)
+
+* Initial commit

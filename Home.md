@@ -9,6 +9,7 @@ Go to the specific userscript page:
 * [[GitHub custom hotkeys]]
 * [[GitHub custom navigation]]
 * [[GitHub diff files filter]]
+* [[GitHub diff filename]]
 * [[GitHub diff links]]
 * [[GitHub files filter]]
 * [[GitHub font preview]]
