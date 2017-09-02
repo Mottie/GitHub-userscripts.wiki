@@ -14,6 +14,11 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.6 (9/2/2017)
+
+* Position ellipsis above code guides.
+* Append collapse arrow (prevent interference with whitespace userscript).
+
 ### Version 1.0.5 (5/16/2017)
 
 * Change license to MIT.

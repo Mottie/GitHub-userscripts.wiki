@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.8 (9/2/2017)
+
+* Include reserved names version.
+
 ### Version 1.0.7 (8/22/2017)
 
 * Update to use new header class.

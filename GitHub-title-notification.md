@@ -14,6 +14,10 @@ A userscript that changes the document title if there are unread messages
 
 ## Change Log
 
+### Version 1.0.4 (9/2/2017)
+
+* Prevent config set to null.
+
 ### Version 1.0.3 (5/16/2017)
 
 * Change license to MIT.

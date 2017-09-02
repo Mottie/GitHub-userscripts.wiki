@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 0.1.7 (9/2/2017)
+
+* Properly add whitespace to all lines.
+
 ### Version 0.1.6 (5/16/2017)
 
 * Change license to MIT.

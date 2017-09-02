@@ -157,6 +157,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.7 (9/2/2017)
+
+* Fix alignment issues.
+
 ### Version 1.1.6 (5/16/2017)
 
 * Change license to MIT.
