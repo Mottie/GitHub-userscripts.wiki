@@ -31,10 +31,11 @@ A userscript that allows you to add one or more vertical guidelines to the code
 * Guidelines are set using a background linear gradient set using the [`ch` unit](https://www.w3.org/TR/css3-values/#ch), the width of the font's zero glyph ([see browser support](http://caniuse.com/#feat=ch-unit)).
 * Because the `ch` unit is used, the font *must* be monospace or the guidelines will not be accurately set.
 * The specific values used are adjusted as follows:
-  * To align the guides *after* the setting, we need to add `13px` (for padding).
+  * <del>To align the guides *after* the setting, we need to add `13px` (for padding)</del> Removed in v1.1.7.
   * The minimum width of the guideline is `0.2ch` because if any less, the guideline is not visible.
-  * See the example section below to see that a guideline set to `80ch` with a `0.2ch` width is converted into a background linear gradient definition with stops at `80ch` and `80.2ch`.
-* I know the following method of adding guides isn't great, but it's a quick and dirty method to
+  * See the example section below to see that a guideline set to `80ch` with a `0.2ch` width is converted into a background linear gradient definition with stops at `81ch` and `81.2ch`.
+  * The extra `1ch` is added to move the guides *after* the character column which indicates the maximum line length.
+* I know the following method of adding guides isn't great, but it's a quick and dirty method to add guides.
 
 To change the setting in Greasymonkey:
 
@@ -101,10 +102,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
   background: linear-gradient(
     to right,
     transparent          0%,
-    transparent          calc(13px + 80.0ch),
-    rgba(255, 0, 0, 0.3) calc(13px + 80.0ch),
-    rgba(255, 0, 0, 0.3) calc(13px + 80.2ch),
-    transparent          calc(13px + 80.2ch),
+    transparent          calc(81.0ch),
+    rgba(255, 0, 0, 0.3) calc(81.0ch),
+    rgba(255, 0, 0, 0.3) calc(81.2ch),
+    transparent          calc(81.2ch),
     transparent          100%
   ) !important;
 }
@@ -133,15 +134,15 @@ Resulting CSS (see the Guidelines section above to see why these values are used
   background: linear-gradient(
     to right,
     transparent            0%,
-    transparent            calc(13px + 80.0ch),
-    rgba(255, 0, 130, 0.3) calc(13px + 80.0ch),
-    rgba(255, 0, 130, 0.3) calc(13px + 80.2ch),
-    transparent            calc(13px + 80.2ch),
+    transparent            calc(81.0ch),
+    rgba(255, 0, 130, 0.3) calc(81.0ch),
+    rgba(255, 0, 130, 0.3) calc(81.2ch),
+    transparent            calc(81.2ch),
 
-    transparent            calc(13px + 84.0ch),
-    rgba(255, 0, 0, 0.3)   calc(13px + 84.0ch),
-    rgba(255, 0, 0, 0.3)   calc(13px + 84.2ch),
-    transparent            calc(13px + 84.2ch),
+    transparent            calc(85.0ch),
+    rgba(255, 0, 0, 0.3)   calc(85.0ch),
+    rgba(255, 0, 0, 0.3)   calc(85.2ch),
+    transparent            calc(85.2ch),
     transparent            100%
   ) !important
 }
@@ -150,7 +151,7 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 ## Troubleshooting
 
 * If after updating the guideline position & color value, no guidelines appear, then
-  * Check the "chars" value. It will be ignored if set to zero, or if it is within character width of the previous guideline (e.g. "80" and "80.2").
+  * Check the "chars" value. It will be ignored if set to zero, or if it is within character width of the previous guideline (e.g. "81" and "81.2").
   * Re-check the color values. No color validation is done, so any error in this setting will cause the browser to ignore the entire guideline definition.
   * Width's less than 0.2 character width are not visible. The script does attempt to prevent values less than this setting.
 
@@ -158,9 +159,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
-### Version 1.1.7 (9/2/2017)
+### Version 1.1.7 &ndash; 1.1.8 (9/2/2017)
 
 * Fix alignment issues.
+* Set guide after indicated character.
 
 ### Version 1.1.6 (5/16/2017)
 
