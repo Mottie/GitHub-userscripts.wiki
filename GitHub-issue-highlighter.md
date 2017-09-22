@@ -2,7 +2,7 @@ A userscript that highlights the linked-to comment.
 
 * It works on issue comment pages only.
 * A highlight is only applied when a `#issue` or `#issuecomment` hash is visible.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-highlighter.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/19867-github-issue-highlighter).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-highlighter.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/19867-github-issue-highlighter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Issue_Highlighter).
 
 ## Screenshot
 

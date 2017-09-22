@@ -6,7 +6,7 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 * A CSS tab-size of `2` is set by this script. This will be overridden by [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) tab settings.
 * It does not interfere with the selection, copying & pasting of the code.
 * <del>This script is not fully compatible with the [[GitHub code folding]] userscript as they interfere with each other</del>.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-show-whitespace.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/28454-github-code-show-whitespace).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-show-whitespace.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/28454-github-code-show-whitespace) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Code_Show_Whitespace).
 
 ## Screenshots
 

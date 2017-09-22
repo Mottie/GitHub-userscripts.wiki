@@ -2,7 +2,7 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 * These gists must have first been created on dabblet for them to work with this script.
 * A button is added to both the (specific) gist and gist snippet list pages.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/gist-to-dabblet.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/18254-gist-to-dabblet).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/gist-to-dabblet.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18254-gist-to-dabblet) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/Gist_to_dabblet).
 
 ## Screenshots
 

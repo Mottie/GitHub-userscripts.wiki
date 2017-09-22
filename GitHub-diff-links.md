@@ -3,7 +3,7 @@ A userscript that adds links to diff and pull request headers to jump back & for
 * A "Prev" and/or "Next" button is added to each diff & pull request file header.
 * Clicking on the link will jumps to the previous, or next file respectively.
 * A tooltip will show the name of the file that is the target of the link.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-links.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/21559-github-diff-links).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-links.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/21559-github-diff-links) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Diff_Links).
 
 ## Screenshot
 

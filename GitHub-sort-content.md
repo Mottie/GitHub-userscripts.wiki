@@ -25,7 +25,7 @@ A userscript that makes some lists & markdown tables sortable
   * The only way to reset the sort is to reload the page.
   * Sorting of dates will work if all dates are within the same year; *dates that span years will not sort properly* - this is a limitation of the tinysort plugin.
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Sort_Content).
 
 \* NOTE \* Columns containing dates will not sort as expected because the [tinysort](https://github.com/Sjeiti/TinySort/issues/68) library does not support it natively.
 

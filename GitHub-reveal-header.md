@@ -3,7 +3,7 @@ A userscript that reveals the header when hovering near the top of the screen
 * When the mouse is near the top of the viewport, the header will slide down and allow interaction.
 * Once the mouse is moved away from the top or out of the viewport, the header will slide up out of view.
 * This userscript was created to replace the [GitHub-FixedHeader](https://github.com/StylishThemes/GitHub-FixedHeader) userstyle (requires [Stylus](http://add0n.com/stylus.html)) in which the header is always visible and fixed at the top of the viewport - it fulfills this [feature request](https://github.com/StylishThemes/GitHub-FixedHeader/issues/8).
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-reveal-header.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/30308-github-reveal-header) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Reveal_Header).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-reveal-header.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/30308-github-reveal-header) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Reveal_Header).
 
 ## Screenshot
 

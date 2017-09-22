@@ -10,7 +10,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
   * Use <kbd>Shift</kbd> + Click to toggle all outdated blocks *within* a single review.
   * Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + Click to toggle all outdated blocks on the page.
 * The script was inspired by this thread: https://github.com/dear-github/dear-github/issues/193 and [pull #22](https://github.com/Mottie/GitHub-userscripts/pull/22).
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Toggle_Expanders).
 
 ## Screenshot
 

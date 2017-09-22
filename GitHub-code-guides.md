@@ -8,8 +8,8 @@ A userscript that allows you to add one or more vertical guidelines to the code
 * Guidelines are added as a background linear gradient with multiple stops.
 * It will not interfere if you copy & paste the code.
 * The script was inspired by this thread: https://github.com/isaacs/github/issues/738.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-guides.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/22674-github-code-guides) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Code_Guides).
-* See [this issue](https://github.com/Mottie/GitHub-userscripts/issues/10) as to why the guidelines don't always line up (in diff files).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-guides.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/22674-github-code-guides) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Code_Guides).
+* <del>See [this issue](https://github.com/Mottie/GitHub-userscripts/issues/10) as to why the guidelines don't always line up (in diff files)</del>.
 * <del>The userscript adds CSS to use a monospace font in all comment textareas</del>. Removed in v1.1.0. Use the [toggle](https://greasyfork.org/en/scripts/18787-github-monospace-font-toggle) instead.
 
 ## Screenshot

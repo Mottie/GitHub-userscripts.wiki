@@ -10,7 +10,7 @@ A userscript that replaces relative times with a static time formatted as you li
   * If the panel is closed using the <kbd>Esc</kbd> key, clicking outside the panel, or clicking the Cancel button, all changes will revert to use the settings prior to the panel opening.
   * Changes will only be saved after pressing the Save button.
 * By default, the locale is set to `en` and date format is set to `LLL`.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-static-time.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/29239-github-static-time) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Static_Time).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-static-time.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/29239-github-static-time) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Static_Time).
 
 ## Screenshot
 

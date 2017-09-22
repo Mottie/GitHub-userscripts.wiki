@@ -4,7 +4,7 @@ A userscript that allows the previewing of repository images.
 * There are two preview modes:
   * Mini preview where the image maximum size is around 180 pixels x 130 pixels in size.
   * Full height image preview (870 pixels maximum width with proportional height).
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-image-preview.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/19773-github-image-preview).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-image-preview.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/19773-github-image-preview) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Image_Preview).
 
 ## Screenshot
 

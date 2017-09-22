@@ -5,7 +5,7 @@ A userscript that allows you to indent & outdent blocks in the comment editor
 * Click on the "Outdent" button or <kbd>Shift</kbd>+<kbd>Tab</kbd> to remove zero to the set number of spaces to the left of the selected text.
 * If no text is selected, the set number of spaces is added or removed to the right of the cursor.
 * Use the userscript addon to change the set number of spaces (see screenshot below). It is set to `2` spaces by default.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-indent-comments.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/28176).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-indent-comments.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/28176) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Indent_Comment_Blocks).
 
 ## Screenshot
 

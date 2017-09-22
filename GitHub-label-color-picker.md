@@ -6,7 +6,7 @@ A userscript that adds a color picker to the label color input
 * The alpha channel is disabled because labels can only be set as a solid color.
 * Save up to 8 color swatches.
 * Please read the [ColorPicker documentation](https://github.com/PitPik/colorPicker) for additional details.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-label-color-picker.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/23270-github-label-color-picker).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-label-color-picker.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/23270-github-label-color-picker) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Label_Color_Picker).
 
 ## Screenshot
 

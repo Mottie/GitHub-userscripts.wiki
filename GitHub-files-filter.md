@@ -13,7 +13,7 @@ A userscript that adds filters that toggle the view of repo files by extension
   * The "&laquo;min&raquo;" filter button toggles all files with a `.min.` in the name. It is only added if such files exist.
 * Made to work along with the [[GitHub image preview]] userscript; requires image-preview version 1.1.10+ for the best experience.
 * Inspired by [hide-files-on-github](https://github.com/sindresorhus/hide-files-on-github) extension &amp; a bunch of code copied from the github-diff-files-filter userscript.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-files-filter.user.js) to install from GitHub, [GreasyFork](https://greasyfork.org/en/scripts/30940-github-files-filter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Files_Filter).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-files-filter.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/30940-github-files-filter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Files_Filter).
 * To do:
   * Add toggle for submodule and dot-folders.
 

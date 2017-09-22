@@ -6,7 +6,7 @@ A userscript that adds code folding to GitHub files
 * Clicking on an arrow will collapse a section of code with the same indentation level.
 * Using <kbd>Shift</kbd> click on an arrow will collapse *all* sections of the same code indentation level.
 * After collapsing a code block, click on either the arrow (left side) or on the ellipsis (right side), to re-expand the code block.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-folding.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/26109-github-code-folding).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-code-folding.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/26109-github-code-folding) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Code_Folding).
 
 ## Screenshot
 
