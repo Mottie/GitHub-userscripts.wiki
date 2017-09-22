@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.9 (9/22/2017)
+
+* Prevent JS error on invalid css colors.
+
 ### Version 1.1.8 (5/16/2017)
 
 * Change license to MIT.
