@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.16 (10/01/2017)
+
+* Set link minimum width.
+
 ### Version 1.0.15 (8/22/2017)
 
 * Update to use new header classes.
