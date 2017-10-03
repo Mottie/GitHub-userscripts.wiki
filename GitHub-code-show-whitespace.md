@@ -18,7 +18,7 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ![](https://cloud.githubusercontent.com/assets/136959/24334599/9868280e-1232-11e7-875a-1c3caa23db7c.gif)
 
-&dagger; A leading space, + or - on is added to every line by GitHub.
+&dagger; A leading space, + or - is added to every line by GitHub. Use the [[GitHub-remove-diff-sign]] script to remove them.
 
 ## Change Log
 
