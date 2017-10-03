@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.1.11 (10/03/2017)
+
+* Fix undefined variable.
+
 ### Version 1.1.10 (10/01/2017)
 
 * Code cleanup. Update to match Octopatcher code.

@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.17 (10/03/2017)
+
+* Fix linting issue.
+
 ### Version 1.0.16 (10/01/2017)
 
 * Set link minimum width.
