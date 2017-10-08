@@ -11,6 +11,10 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 
 ## Change Log
 
+### Version 3.0.10 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 3.0.9 (2017-06-27)
 
 * Fix relative URLs. Fixes a problem encountered on https://github.com/zenhubio/ where the issue links would duplicate the user and become https://github.com/zenhubio/ZenHubIO/issues.

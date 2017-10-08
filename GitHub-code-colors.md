@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.10 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 1.1.9 (9/22/2017)
 
 * Prevent JS error on invalid css colors.

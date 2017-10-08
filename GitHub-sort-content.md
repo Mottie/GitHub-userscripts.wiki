@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.2 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 1.2.1 (7/14/2017)
 
 * Prevent duplicate header on browser back (Chrome).

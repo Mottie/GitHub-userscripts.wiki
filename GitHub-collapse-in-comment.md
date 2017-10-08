@@ -20,6 +20,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.12 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 1.0.11 (5/16/2017)
 
 * Change license to MIT.

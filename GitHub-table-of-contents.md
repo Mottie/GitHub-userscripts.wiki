@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.11 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 1.2.10 (8/22/2017)
 
 * Update to use new header class.

@@ -24,6 +24,12 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.1.0 (10/8/2017)
+
+* Add Reviews (all &amp; outdated) toggle.
+* Show active button while content is hidden.
+* Update mutation script url.
+
 ### Version 1.0.27 (6/5/2017)
 
 * Update avatar logo class name. Fixes [issue #20](https://github.com/Mottie/GitHub-userscripts/issues/20).

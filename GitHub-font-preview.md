@@ -20,6 +20,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.14 (10/8/2017)
+
+* Update mutation script url.
+
 ### Version 1.0.13 (5/16/2017)
 
 * Change license to MIT.
