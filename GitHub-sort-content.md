@@ -48,6 +48,7 @@ Following/You Know
 ### Version 1.2.2 (10/8/2017)
 
 * Update mutation script url.
+* Fix linting issues.
 
 ### Version 1.2.1 (7/14/2017)
 

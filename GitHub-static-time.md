@@ -23,6 +23,7 @@ A userscript that replaces relative times with a static time formatted as you li
 ### Version 0.1.3 (10/8/2017)
 
 * Update mutation script url.
+* Fix linting issues.
 
 ### Version 0.1.2 (2017-06-10)
 
