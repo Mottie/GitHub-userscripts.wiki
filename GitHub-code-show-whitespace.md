@@ -25,6 +25,7 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 ### Version 1.1.1 &ndash; 1.1.2 (10/11/2017)
 
 * Hide leading space in diff. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
+* Fix expanded &amp; diff rows.
 
 ### Version 1.1.0 (10/03/2017)
 
