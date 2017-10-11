@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.3 (10/11/2017)
+
+* Fix sort container selectors.
+
 ### Version 1.2.2 (10/8/2017)
 
 * Update mutation script url.
