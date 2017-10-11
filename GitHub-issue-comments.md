@@ -24,9 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
-### Version 1.1.1 (10/10/2017)
+### Version 1.1.1 &ndash; 1.1.2 (10/10/2017)
 
 * Fix js error & replace header.
+* Fix another js error.
 
 ### Version 1.1.0 (10/8/2017)
 
