@@ -62,67 +62,65 @@ draw();
 
 ## Change Log
 
-### Version 1.1.10 (10/8/2017)
+### Version 1.1.11 (2017-11-23)
+
+* Ignore nested color blocks
+
+### Version 1.1.10 (2017-10-08)
 
 * Update mutation script url.
 
-### Version 1.1.9 (9/22/2017)
+### Version 1.1.9 (2017-09-22)
 
 * Prevent JS error on invalid css colors.
 
-### Version 1.1.8 (5/16/2017)
+### Version 1.1.8 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.1.7 (4/21/2017)
+### Version 1.1.7 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.1.4 - 1.1.6 (4/13/2017)
+### Version 1.1.4 &ndash; 1.1.6 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.1.3 (4/5/2017)
+### Version 1.1.3 (2017-04-05)
 
 * Rgb(a) colors show again.
 * Support [hex with alpha channel](http://caniuse.com/#feat=css-rrggbbaa).
 
-### Version 1.1.2 (3/29/2017)
+### Version 1.1.2 (2017-03-29)
 
 * Fix misspelled color name.
 
-### Version 1.1.1 (3/25/2017)
+### Version 1.1.1 (2017-03-25)
 
 * Use pjax & preview events.
 
-### Version 1.1.0 (9/12/2016)
+### Version 1.1.0 (2016-09-12)
 
 * Add "grey" color names.
 * Beautified.
 
-### Version 1.0.2 (8/20/2016)
+### Version 1.0.2 (2016-08-20)
 
 * General cleanup & update to es6.
 
-### Version 1.0.1 (3/25/2016)
+### Version 1.0.1 (2016-03-25)
 
 * Support unix style hex colors (e.g. `0x9988aa`).
 * Support colors inside strings.
 * Cache regex in loop.
 
-### Version 1.0.0 (3/24/2016)
+### Version 1.0.0 (2016-03-24)
 
 * Moved code to [GitHub-userscripts](https://github.com/Mottie/GitHub-userscripts)
 
-### Version 0.1.2 (3/20/2016)
+### Version 0.1.0 &ndash; 0.1.2 (2016-03-20)
 
+* Initial commit.
+* Add userscript meta data.
 * Remove flag preventing updates after ajax load.
 * Include named colors.
-
-### Version 0.1.1 (3/20/2016)
-
-* Add userscript meta data
-
-### Version 0.1.0 (3/20/2016)
-
-* Initial commit
