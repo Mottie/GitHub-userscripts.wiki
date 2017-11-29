@@ -1,6 +1,6 @@
 A userscript that adds a popup menu that allows toggling comments
 
-* It only works on issue comment pages.
+* It only works on issue and pull request comment pages.
 * Items include just about all timeline entries including title, label, milestone and other changes.
 * There is also an option to toggle reactions and "+1" comments; it does include (any) emoji only comments and comments like "+1!!!!!!".
 * Toggle comments from specific users by clicking on their avatar in the popup menu.
