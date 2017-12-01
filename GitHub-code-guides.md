@@ -159,6 +159,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.9 (12/1/2017)
+
+* Guides no longer prevent text selection. Fixes [issue #32](https://github.com/Mottie/GitHub-userscripts/issues/32).
+
 ### Version 1.1.7 &ndash; 1.1.8 (9/2/2017)
 
 * Fix alignment issues.
