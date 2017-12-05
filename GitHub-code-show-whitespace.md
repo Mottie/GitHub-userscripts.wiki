@@ -22,6 +22,11 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.1.3 &ndash; 1.1.4 (12/05/2017)
+
+* Use updated mutations script. Fixes [issue #33](https://github.com/Mottie/GitHub-userscripts/issues/33).
+* Use smaller icon.
+
 ### Version 1.1.1 &ndash; 1.1.2 (10/11/2017)
 
 * Hide leading space in diff. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
