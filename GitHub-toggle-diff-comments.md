@@ -1,0 +1,33 @@
+A userscript that toggles diff/PR comments
+
+* Comment block:
+  * Each comment block now has a clickable toggle arrow in the upper right corner.
+  * Click to collapse or expand the comment block.
+  * Use <kbd>Shift</kbd> + click to collapse or expand all comment blocks in the file.
+* File block:
+  * Show/Hide:
+    * The ugly checkbox with a "Show comments" label is replaced with a "Show or hide all comments in this file" button.
+    * Click to show or completely hide all the comment blocks in the file.
+    * Use <kbd>Shift</kbd> + click to show or completely hide all the comment blocks in the file.
+  * Expand/Collapse:
+    * An "Expand or collapse all comments in this file" button was added next to the show/hide button.
+    * Click to expand or collapse all the comments blocks in the file.
+    * Use <kbd>Shift</kbd> + click to collapse or expand all comment blocks on the page.
+* Pull Request Toolbar/Sticky Header
+  * Show/Hide:
+    * A "Show or hide all comments" button was added next to the "Unified/Split" button.
+    * Click to show or completely hide all the comment blocks on the page.
+  * Expand/Collapse:
+    * A "Expand or collapse all comments" button was added next to the "Unified/Split" button.
+    * Click to expand or collapse all the comment blocks on the page.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-diff-comments.user.js) to install from GitHub; or, install from [GreasyFork]() or [OpenUserJS]().
+
+## Screenshot
+
+![](https://user-images.githubusercontent.com/136959/33812149-89f21b48-dde0-11e7-8f7a-be3821988fc1.gif)
+
+## Change Log
+
+### Version 0.1.0 (12/10/2017)
+
+* Initial commit

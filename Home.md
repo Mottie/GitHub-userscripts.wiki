@@ -28,6 +28,7 @@ Go to the specific userscript page:
 * [[GitHub static time]]
 * [[GitHub table of contents]]
 * [[GitHub title notification]]
+* [[GitHub toggle diff comments]]
 * [[GitHub toggle expanders]]
 * [[GitHub toggle wiki sidebar]]
 * [[Gist to dabblet]]
