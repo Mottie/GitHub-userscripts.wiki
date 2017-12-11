@@ -20,7 +20,7 @@ A userscript that toggles diff/PR comments
   * Expand/Collapse:
     * A "Expand or collapse all comments" button was added next to the "Unified/Split" button.
     * Click to expand or collapse all the comment blocks on the page.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-diff-comments.user.js) to install from GitHub; or, install from [GreasyFork]() or [OpenUserJS]().
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-diff-comments.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/36237-github-toggle-diff-comments) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Toggle_Diff_Comments).
 
 ## Screenshot
 
