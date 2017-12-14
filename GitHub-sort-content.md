@@ -45,6 +45,11 @@ Following/You Know
 
 ## Change Log
 
+### Verison 1.2.4 (12/13/2017)
+
+* Add GM4 polyfill & update assets.
+* Add sort to Your Teams.
+
 ### Version 1.2.3 (10/11/2017)
 
 * Fix sort container selectors.
