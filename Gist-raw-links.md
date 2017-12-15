@@ -11,6 +11,11 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.1.5 (12/14/2017)
+
+* Add GM4 polyfill & update assets.
+* Switch to select menu. Now using a modifier + click works as expected
+
 ### Version 0.1.4 (6/3/2017)
 
 * Fix linting issues.

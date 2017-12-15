@@ -14,6 +14,10 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.9 (12/14/2017)
+
+* Add GM4 polyfill & update assets.
+
 ### Version 1.0.8 (10/8/2017)
 
 * Remove incorrect code padding.

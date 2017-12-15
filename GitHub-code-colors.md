@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.12 (2017-12-14)
+
+* Add GM4 polyfill & update assets.
+
 ### Version 1.1.11 (2017-11-23)
 
 * Ignore nested color blocks

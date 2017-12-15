@@ -16,6 +16,10 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ## Change Log
 
+### Version 2.1.4 (12/14/2017)
+
+* Update assets.
+
 ### Version 2.1.3 (5/16/2017)
 
 * Change license to MIT.

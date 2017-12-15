@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.1.5 (12/14/2017)
+
+* Add GM4 polyfill & update assets.
+
 ### Version 1.1.3 &ndash; 1.1.4 (12/05/2017)
 
 * Use updated mutations script. Fixes [issue #33](https://github.com/Mottie/GitHub-userscripts/issues/33).
