@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.1.6 (12/17/2017)
+
+* Tooltips show below sticky header.
+
 ### Version 1.1.5 (12/14/2017)
 
 * Add GM4 polyfill & update assets.

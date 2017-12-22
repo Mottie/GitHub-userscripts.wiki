@@ -1,0 +1,20 @@
+A userscript that hides your own repo metadata in the GitHub feed
+
+* Since you *should* already know the description, language, stars and last update of your own repositories, this userscript hides that extra data, but *not* the feed entry itself.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-hide-own-feed-meta.user.js) to install from GitHub; or install from [GreasyFork](https://greasyfork.org/en/scripts/36598-github-hide-own-feed-meta) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Hide_Own_Feed_Meta).
+
+## Screen shots
+
+### Before
+
+![](https://user-images.githubusercontent.com/136959/34283536-e78b3352-e691-11e7-8230-ee14d3e0ceb1.png)
+
+### After
+
+![](https://user-images.githubusercontent.com/136959/34283537-e79dbef0-e691-11e7-82ed-00bea995c31a.png)
+
+## Change Log
+
+### Version 0.1.0 (2017-12-21)
+
+* Initial commit.

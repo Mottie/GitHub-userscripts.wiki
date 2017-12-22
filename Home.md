@@ -13,6 +13,7 @@ Go to the specific userscript page:
 * [[GitHub diff links]]
 * [[GitHub files filter]]
 * [[GitHub font preview]]
+* [[GitHub hide-own-feed-meta]]
 * [[GitHub image preview]]
 * [[GitHub indent comments]]
 * [[GitHub issue comments]]

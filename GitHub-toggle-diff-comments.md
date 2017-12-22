@@ -1,4 +1,4 @@
-A userscript that toggles diff/PR comments
+A userscript that toggles diff/PR and commit comments
 
 * Comment block:
   * Each comment block now has a clickable toggle arrow in the upper right corner.
@@ -27,6 +27,13 @@ A userscript that toggles diff/PR comments
 ![](https://user-images.githubusercontent.com/136959/33812149-89f21b48-dde0-11e7-8f7a-be3821988fc1.gif)
 
 ## Change Log
+
+### Version 0.1.1 (12/17/2017)
+
+* Only show global toggles with comments.
+* Use tooltips.
+* Use correct `@grant` setting.
+* Include commit pages.
 
 ### Version 0.1.0 (12/10/2017)
 
