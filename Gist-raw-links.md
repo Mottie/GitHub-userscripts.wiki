@@ -11,6 +11,10 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.1.6 (12/30/2017)
+
+* Show error message if request fails.
+
 ### Version 0.1.5 (12/14/2017)
 
 * Add GM4 polyfill & update assets.
