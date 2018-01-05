@@ -16,6 +16,7 @@ Go to the specific userscript page:
 * [[GitHub hide-own-feed-meta]]
 * [[GitHub image preview]]
 * [[GitHub indent comments]]
+* [[GitHub issue add details]]
 * [[GitHub issue comments]]
 * [[GitHub issue counts]]
 * [[GitHub issue highlighter]]
