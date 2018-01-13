@@ -1,39 +1,62 @@
 Go to the specific userscript page:
 
-* [[GitHub code colors]]
-* [[GitHub code folding]]
-* [[GitHub code guides]]
-* [[GitHub code show whitespace]]
-* [[GitHub collapse in comment]]
-* [[GitHub collapse markdown]]
-* [[GitHub copy code snippet]]
-* [[GitHub custom hotkeys]]
-* [[GitHub custom navigation]]
-* [[GitHub diff files filter]]
-* [[GitHub diff filename]]
-* [[GitHub diff links]]
-* [[GitHub files filter]]
-* [[GitHub font preview]]
-* [[GitHub hide-own-feed-meta]]
-* [[GitHub image preview]]
-* [[GitHub indent comments]]
-* [[GitHub issue add details]]
-* [[GitHub issue comments]]
-* [[GitHub issue counts]]
-* [[GitHub issue highlighter]]
-* [[GitHub issue show status]]
-* [[GitHub label color picker]]
-* [[GitHub remove diff signs]]
-* [[GitHub reveal header]]
-* [[GitHub rtl comments]]
-* [[GitHub search autocomplete]]
-* [[GitHub sort content]]
-* [[GitHub static time]]
-* [[GitHub table of contents]]
-* [[GitHub title notification]]
-* [[GitHub toggle diff comments]]
-* [[GitHub toggle expanders]]
-* [[GitHub toggle wiki sidebar]]
-* [[Gist to dabblet]]
-* [[Gist raw links]]
-* [[How to work with dynamically loaded content on GitHub|How to]]
+## Overall
+
+* [[GitHub collapse markdown]] - Adds collapsible markdown headers.
+* [[GitHub custom hotkeys]] - Add custom GitHub keyboard hotkeys.
+* [[GitHub custom navigation]] - Customize GitHub's main navigation bar.
+* [[GitHub reveal header]] - Reveals the header when hovering near the top of the screen (not a sticky header).
+* [[GitHub search autocomplete]] - Adds autocomplete search filters to GitHub.
+* [[GitHub sort content]] - Makes some lists & markdown tables sortable.
+* [[GitHub static time]] - Replaces relative times with a static time formatted as you like it.
+* [[GitHub table of contents]] - Adds a table of contents to both readme and wiki pages.
+* [[GitHub title notification]] - Changes the document title if there are unread messages.
+
+## Repo
+
+* [[GitHub files filter]] - Adds filters that toggle the view of repo files by extension.
+* [[GitHub font preview]] - Adds a font file preview.
+* [[GitHub image preview]] - Preview repository images.
+* [[GitHub issue counts]] - Adds a repo issues count to the user repository & organization page.
+
+## Code
+
+* [[GitHub code colors]] - Adds a color swatch next to the code color definition.
+* [[GitHub code folding]] - Adds code folding to GitHub files.
+* [[GitHub code guides]] - Add one or more vertical guidelines to the code.
+* [[GitHub code show whitespace]] - Shows whitespace (space, tabs and carriage returns) in code blocks.
+* [[GitHub copy code snippet]] - Adds a copy to clipboard button on hover of markdown code snippets.
+
+## Issues
+
+* [[GitHub collapse in comment]] - Adds a header that can toggle long code and quote blocks in comments.
+* [[GitHub indent comments]] - Allows you to indent & outdent blocks in the comment editor.
+* [[GitHub issue add details]] - Adds a button to insert a details block into comments.
+* [[GitHub issue comments]] - Adds a popup menu that allows toggling comments &amp; events.
+* [[GitHub issue highlighter]] - Add a border highlight to the linked-to comment.
+* [[GitHub issue show status]] - Adds an obvious indicator showing if an issue or pull request is open or closed.
+* [[GitHub label color picker]] - Adds a color picker to the label color input.
+* [[GitHub rtl comments]] - Adds a button to insert RTL text blocks in comments.
+
+## Diff
+
+* [[GitHub diff filename]] - Highlight filename & permission alterations.
+* [[GitHub diff files filter]] - Adds filters that toggle diff & PR files by extension.
+* [[GitHub diff links]] - Adds links to diff and pull request headers to jump back & forth between files.
+* [[GitHub remove diff signs]] - Remove the "+" and "-" from code diffs.
+* [[GitHub toggle diff comments]] - Toggles diff/PR and commit comments.
+
+## Miscellaneous
+
+* [[GitHub hide-own-feed-meta]] - (Main feed) Hides your own repo metadata in the GitHub feed.
+* [[GitHub toggle wiki sidebar]] - (Wiki page) Adds a button to toggle the GitHub Wiki sidebar.
+* [[GitHub toggle expanders]] - (Commits page) toggles all expanders when one expander is shift-clicked.
+
+## Gist
+
+* [[Gist raw links]] - Add a button that contains a list of gist raw file links.
+* [[Gist to dabblet]] - Adds link buttons to a gist to open it on [dabblet.com](http://dabblet.com/).
+
+## Informational
+
+* [[How to work with dynamically loaded content on GitHub|How to]].
