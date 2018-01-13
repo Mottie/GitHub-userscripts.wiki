@@ -1,0 +1,16 @@
+A userscript adds a copy to clipboard button on hover of markdown code snippets
+
+* A button is added each `pre` formatted code block in markdown pages.
+* Clicking the button will copy the contents of the code block to the clipboard.
+* Buttons are not added to subdomains of GitHub, e.g. help.github.com, because the clipboard script is not loaded on those pages by default.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-copy-code-snippet.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/37307-github-copy-code-snippet) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Copy_Code_Snippet).
+
+## Screenshot
+
+![](https://user-images.githubusercontent.com/136959/34900403-59897efc-f7c5-11e7-8a38-57bec1295305.gif)
+
+## Change Log
+
+### Version 0.1.0 (2018-01-12)
+
+* Initial commit

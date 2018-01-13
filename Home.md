@@ -6,6 +6,7 @@ Go to the specific userscript page:
 * [[GitHub code show whitespace]]
 * [[GitHub collapse in comment]]
 * [[GitHub collapse markdown]]
+* [[GitHub copy code snippet]]
 * [[GitHub custom hotkeys]]
 * [[GitHub custom navigation]]
 * [[GitHub diff files filter]]
