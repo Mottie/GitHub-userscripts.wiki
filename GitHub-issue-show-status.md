@@ -17,6 +17,10 @@ A userscript that adds an obvious indicator showing if an issue or pull request 
 
 ## Change Log
 
+### Version 1.0.0 (2018-01-18)
+
+* Update assets.
+
 ### Version 0.1.2 (2017-08-22)
 
 * Prevent js error.

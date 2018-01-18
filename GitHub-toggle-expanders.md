@@ -24,6 +24,11 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 1.1.1 (2018-01-18)
+
+* Update assets.
+* Fix lint issue.
+
 ### Version 1.1.0 (2017-06-15)
 
 * Add support for toggling outdated pull request reviews. See [pull #22](https://github.com/Mottie/GitHub-userscripts/pull/22); thanks [@cmalard](https://github.com/cmalard)!

@@ -318,6 +318,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.0.18 (2018-01-18)
+
+* Update assets.
+
 ### Version 1.0.17 (2017-10-03)
 
 * Fix linting issue.

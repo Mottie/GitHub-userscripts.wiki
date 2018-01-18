@@ -11,7 +11,11 @@ A userscript that reveals the header when hovering near the top of the screen
 
 ## Change Log
 
-### Version 0.1.2 (2017-08-22)
+### Version 0.1.2 (2018-01-18)
+
+* Update assets.
+
+### Version 0.1.1 (2017-08-22)
 
 * Update to use new header class.
 

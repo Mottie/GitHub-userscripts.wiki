@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.1.4 (2018-01-18)
+
+* Update assets.
+
 ### Version 1.1.3 (2017-10-20)
 
 * Update reference selector. Fixes [issue #28](https://github.com/Mottie/GitHub-userscripts/issues/28).

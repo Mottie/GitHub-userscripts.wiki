@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.10 (2018-01-18)
+
+* Update assets.
+
 ### Version 1.0.9 (2017-09-22)
 
 * Update reserved names
