@@ -16,60 +16,60 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ## Change Log
 
-### Version 2.1.4 (12/14/2017)
+### Version 2.1.4 (2017-12-14)
 
 * Update assets.
 
-### Version 2.1.3 (5/16/2017)
+### Version 2.1.3 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 2.1.2 (3/25/2017)
+### Version 2.1.2 (2017-03-25)
 
 * Use pjax event & fix linting.
 
-### Version 2.1.1 (1/11/2017)
+### Version 2.1.1 (2017-01-11)
 
 * Clean up "closest" function.
 
-### Version 2.1.0 (9/12/2016)
+### Version 2.1.0 (2016-09-12)
 
 * Convert ES6 & clean up.
 
-### Version 2.0.1 (4/7/2016)
+### Version 2.0.1 (2016-04-07)
 
 * Fix alphanumeric match of Gist Id.
 
-### Version 2.0.0 (3/24/2016)
+### Version 2.0.0 (2016-03-24)
 
 * Updated & rewritten in plain javascript.
 
-### Version 1.4.1 (5/30/2013)
+### Version 1.4.1 (2013-05-30)
 
 * Style tweaks to get the Dabblet icon back.
 
-### Version 1.4 (5/30/2013)
+### Version 1.4 (2013-05-30)
 
 * Added gh-pages for images because github now blocks images from raw files.
 
-### Version 1.3 (3/3/2012)
+### Version 1.3 (2012-03-03)
 
 * Fixed Dabblet link url to not include the user name, since Github started namespacing gists.
 
-### Version 1.2 (12/19/2012)
+### Version 1.2 (2012-12-19)
 
 * Chrome seems to inject the script into every page, so a check was added.
 
-### Version 1.1 (12/17/2012)
+### Version 1.1 (2012-12-17)
 
 * Updated to work with new gists pages.
 * New icons created.
 
-### Version 1.0.1 (1/26/2012)
+### Version 1.0.1 (2012-01-26)
 
 * Fixed subdomain to make the script work in Firefox.
 * Added an icon.
 
-### Version 1.0 (1/26/2012)
+### Version 1.0 (2012-01-26)
 
 * Initial post.

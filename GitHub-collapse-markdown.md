@@ -92,58 +92,58 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
-### Version 1.1.11 (10/03/2017)
+### Version 1.1.11 (2017-10-03)
 
 * Fix undefined variable.
 
-### Version 1.1.10 (10/01/2017)
+### Version 1.1.10 (2017-10-01)
 
 * Code cleanup. Update to match Octopatcher code.
 
-### Version 1.1.9 (5/24/2017)
+### Version 1.1.9 (2017-05-24)
 
 * Fix javascript error.
 
-### Version 1.1.8 (5/16/2017)
+### Version 1.1.8 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.1.7 (3/25/2017)
+### Version 1.1.7 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.1.6 (1/11/2017)
+### Version 1.1.6 (2017-01-11)
 
 * Clean up "closest" function.
 * Use `classList` toggle.
 
-### Version 1.1.5 (12/18/2016)
+### Version 1.1.5 (2016-12-18)
 
 * Make user set options case-insensitive
 
-### Version 1.1.3 & 1.1.4 (10/3/2016)
+### Version 1.1.3 & 1.1.4 (2016-10-03)
 
 * Show current state when changing option.
 * Make code work on Firefox. Fixes [issue #13](https://github.com/Mottie/GitHub-userscripts/issues/13).
 
-### Version 1.1.2 (10/2/2016)
+### Version 1.1.2 (2016-10-02)
 
 * Change collapse markdown state choices to "collapsed" or "expanded".
 
-### Version 1.1.1 (9/12/2016)
+### Version 1.1.1 (2016-09-12)
 
 * Beautify.
 
-### Version 1.1.0 (7/30/2016)
+### Version 1.1.0 (2016-07-30)
 
 * Add support for [GitHub-FixedHeader](https://github.com/StylishThemes/GitHub-FixedHeader) style.
 * Include GitHub help pages.
 * Fix lint & a code tweak.
 
-### Version 1.0.1 (7/5/2016)
+### Version 1.0.1 (2016-07-05)
 
 * Don't toggle on link & image clicks.
 
-### Version 1.0.0 (6/27/2016)
+### Version 1.0.0 (2016-06-27)
 
 * Initial commit.

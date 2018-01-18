@@ -10,30 +10,30 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
-### Version 1.0.6 (12/30/2017)
+### Version 1.0.6 (2017-12-30)
 
 * Add GM4 polyfill & update assets.
 
-### Version 1.0.5 (6/11/2017)
+### Version 1.0.5 (2017-06-11)
 
 * Prevent JS error from invalid hash.
 
-### Version 1.0.4 (5/16/2017)
+### Version 1.0.4 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.3 (3/25/2017)
+### Version 1.0.3 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.0.2 (12/28/2016)
+### Version 1.0.2 (2016-12-28)
 
 * Clean up linting issues.
 
-### Version 1.0.1 (7/28/2016)
+### Version 1.0.1 (2016-07-28)
 
 * Fix css to override GitHub Dark styles.
 
-### Version 1.0.0 (5/21/2016)
+### Version 1.0.0 (2016-05-21)
 
 * Initial commit

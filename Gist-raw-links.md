@@ -11,24 +11,24 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
-### Version 0.1.6 (12/30/2017)
+### Version 0.1.6 (2017-12-30)
 
 * Show error message if request fails.
 
-### Version 0.1.5 (12/14/2017)
+### Version 0.1.5 (2017-12-14)
 
 * Add GM4 polyfill & update assets.
 * Switch to select menu. Now using a modifier + click works as expected
 
-### Version 0.1.4 (6/3/2017)
+### Version 0.1.4 (2017-06-03)
 
 * Fix linting issues.
 
-### Version 0.1.3 (5/20/2017)
+### Version 0.1.3 (2017-05-20)
 
 * Always provide newest version url. Fixes [issue #18](https://github.com/Mottie/GitHub-userscripts/issues/18).
 
-### Version 0.1.0 - 0.1.2 (5/19/2017)
+### Version 0.1.0 - 0.1.2 (2017-05-19)
 
 * Initial commit.
 * Fix clicking on raw urls. See [issue #17](https://github.com/Mottie/GitHub-userscripts/issues/17).

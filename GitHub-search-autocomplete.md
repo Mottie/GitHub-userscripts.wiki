@@ -26,24 +26,24 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
-### Version 0.1.5 (5/17/2017)
+### Version 0.1.5 (2017-05-17)
 
 * Add gist search results page.
 
-### Version 0.1.4 (5/16/2017)
+### Version 0.1.4 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 0.1.3 (5/10/2017)
+### Version 0.1.3 (2017-05-10)
 
 * Remove initialization flag.
 * Remove trailing colon from logical operators (AND, OR, NOT).
 
-### Version 0.1.2 (4/13/2017)
+### Version 0.1.2 (2017-04-13)
 
 * Update jQuery v3.2.1.
 
-### Version 0.1.0 & 0.1.1 (3/31/2017)
+### Version 0.1.0 & 0.1.1 (2017-03-31)
 
 * Initial commit.
 * Fix linting issues

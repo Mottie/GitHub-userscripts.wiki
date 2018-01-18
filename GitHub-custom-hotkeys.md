@@ -197,7 +197,7 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
-### Version 1.0.9 (9/22/2017)
+### Version 1.0.9 (2017-09-22)
 
 * Update reserved names
 * Prevent reserved name partial matches. Fixes [issue #26](https://github.com/Mottie/GitHub-userscripts/issues/26).
@@ -206,11 +206,11 @@ Here is a basic hotkey example (paste this JSON into the code window)
   * Pull requests are now treated as an issue.
   * Extract `page=#` or `p=#` from query string.
 
-### Version 1.0.8 (9/2/2017)
+### Version 1.0.8 (2017-09-02)
 
 * Include reserved names version.
 
-### Version 1.0.7 (8/22/2017)
+### Version 1.0.7 (2017-08-22)
 
 * Update to use new header class.
 

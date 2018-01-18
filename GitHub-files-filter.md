@@ -25,7 +25,7 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
-### Version 0.1.2 (10/8/2017)
+### Version 0.1.2 (2017-10-08)
 
 * Update mutation script url.
 

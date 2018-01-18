@@ -19,37 +19,37 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
-### Version 0.1.9 (10/8/2017)
+### Version 0.1.9 (2017-10-08)
 
 * Update mutation script url.
 * Fix linting issues.
 
-### Version 0.1.8 (5/16/2017)
+### Version 0.1.8 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 0.1.7 (4/21/2017)
+### Version 0.1.7 (2017-04-21)
 
 * Update mutation url.
 
-### Version 0.1.4 - 0.1.6 (4/13/2017)
+### Version 0.1.4 - 0.1.6 (2017-04-13)
 
 * Allow updating of filters.
 * Switch to using mutations.js.
 * Added tooltip showing the number of files for each filter.
 
-### Version 0.1.3 (3/25/2017)
+### Version 0.1.3 (2017-03-25)
 
 * Use pjax event & fix linting.
 
-### Version 0.1.2 (1/11/2017)
+### Version 0.1.2 (2017-01-11)
 
 * Clean up "closest" function.
 
-### Version 0.1.1 (01/02/2016)
+### Version 0.1.1 (2016-01-02)
 
 * Check for empty arrays, then check type length.
 
-### Version 0.1.0 (12/31/2016)
+### Version 0.1.0 (2016-12-31)
 
 * Initial commit.

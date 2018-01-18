@@ -11,7 +11,7 @@ A userscript that adds a repo issues count to the user repository &amp; organiza
 
 ## Change Log
 
-### Version 3.0.10 (10/8/2017)
+### Version 3.0.10 (2017-10-08)
 
 * Update mutation script url.
 

@@ -20,27 +20,27 @@ A userscript that allows you to indent & outdent blocks in the comment editor
 
 ## Change Log
 
-### Version 1.0.7 (10/8/2017)
+### Version 1.0.7 (2017-10-08)
 
 * Update mutation script url.
 
-### Version 1.0.6 (5/16/2017)
+### Version 1.0.6 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.5 (4/21/2017)
+### Version 1.0.5 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.0.2 - 1.0.4 (4/13/2017)
+### Version 1.0.2 - 1.0.4 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.0.1 (3/25/2017)
+### Version 1.0.1 (2017-03-25)
 
 * Use pjax event & move caret code.
 * Set textarea tab size.
 
-### Version 1.0.0 (3/15/2017)
+### Version 1.0.0 (2017-03-15)
 
 * Initial commit

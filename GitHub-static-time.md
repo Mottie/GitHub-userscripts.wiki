@@ -20,7 +20,7 @@ A userscript that replaces relative times with a static time formatted as you li
 
 ## Change Log
 
-### Version 0.1.3 (10/8/2017)
+### Version 0.1.3 (2017-10-08)
 
 * Update mutation script url.
 * Fix linting issues.

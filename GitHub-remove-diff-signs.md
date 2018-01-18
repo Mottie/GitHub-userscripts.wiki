@@ -9,35 +9,35 @@ A userscript that removes the "+" and "-" from code diffs
 
 ## Change Log
 
-### Version 1.2.0 (10/3/2017)
+### Version 1.2.0 (2017-10-03)
 
 * Do not replace with a space. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
 
-### Version 1.1.6 (5/16/2017)
+### Version 1.1.6 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.1.5 (4/21/2017)
+### Version 1.1.5 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.1.2 - 1.1.4 (4/13/2017)
+### Version 1.1.2 - 1.1.4 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.1.0 - 1.1.1 (3/25/2017)
+### Version 1.1.0 - 1.1.1 (2017-03-25)
 
 * Optimize observers &amp; fixes [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).
 * Fix class name checking. See [issue #15](https://github.com/Mottie/GitHub-userscripts/issues/15).
 
-### Version 1.0.2 (12/28/2016)
+### Version 1.0.2 (2016-12-28)
 
 * Clean up linting issues.
 
-### Version 1.0.1 (4/5/2016)
+### Version 1.0.1 (2016-04-05)
 
 * Add missing `@grant` parameter.
 
-### Version 1.0.0 (4/5/2016)
+### Version 1.0.0 (2016-04-05)
 
 * Initial commit

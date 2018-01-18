@@ -28,13 +28,13 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
-### Version 0.1.1 (12/17/2017)
+### Version 0.1.1 (2017-12-17)
 
 * Only show global toggles with comments.
 * Use tooltips.
 * Use correct `@grant` setting.
 * Include commit pages.
 
-### Version 0.1.0 (12/10/2017)
+### Version 0.1.0 (2017-12-10)
 
 * Initial commit

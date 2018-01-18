@@ -22,65 +22,65 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 1.2.11 (10/8/2017)
+### Version 1.2.11 (2017-10-08)
 
 * Update mutation script url.
 
-### Version 1.2.10 (8/22/2017)
+### Version 1.2.10 (2017-08-22)
 
 * Update to use new header class.
 
-### Version 1.2.9 (5/16/2017)
+### Version 1.2.9 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.2.8 (4/21/2017)
+### Version 1.2.8 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.2.5 - 1.2.7 (4/13/2017)
+### Version 1.2.5 - 1.2.7 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.2.4 (4/4/2017)
+### Version 1.2.4 (2017-04-04)
 
 * Include Gist pages.
 
-### Version 1.2.3 (3/31/2017)
+### Version 1.2.3 (2017-03-31)
 
 * Collapse arrow now correctly groups sub-headers.
 
-### Version 1.2.2 (3/25/2017)
+### Version 1.2.2 (2017-03-25)
 
 * Use pjax event & fix linting.
 * Add link to docs.
 
-### Version 1.2.1 (12/28/2016)
+### Version 1.2.1 (2016-12-28)
 
 * Clean up linting issues.
 
-### Version 1.2.0 (7/29/2016)
+### Version 1.2.0 (2016-07-29)
 
 * Add z-index to icon ([fixed header style](https://github.com/StylishThemes/GitHub-FixedHeader)) & convert to ES6
 
-### Version 1.1.2 (7/5/2016)
+### Version 1.1.2 (2016-07-05)
 
 * Arrows will again collapse content.
 
-### Version 1.1.1 (6/6/2016)
+### Version 1.1.1 (2016-06-06)
 
 * Only clicking on an arrow will toggle the sub-group.
 
-### Version 1.1.0 (6/6/2016)
+### Version 1.1.0 (2016-06-06)
 
 * <kbd>Shift</kbd> + Click now toggles all same level items.
 * Don't show TOC when less than 3 listings.
 * Code cleanup.
 
-### Version 1.0.1 (5/25/2016)
+### Version 1.0.1 (2016-05-25)
 
 * Prevent JS errors on pages with no ".header".
 
-### Version 1.0.0 (3/28/2016)
+### Version 1.0.0 (2016-03-28)
 
 * Initial commit

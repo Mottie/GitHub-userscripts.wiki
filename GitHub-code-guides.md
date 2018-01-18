@@ -159,46 +159,46 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
-### Version 1.1.9 (12/1/2017)
+### Version 1.1.9 (2017-12-01)
 
 * Guides no longer prevent text selection. Fixes [issue #32](https://github.com/Mottie/GitHub-userscripts/issues/32).
 
-### Version 1.1.7 &ndash; 1.1.8 (9/2/2017)
+### Version 1.1.7 &ndash; 1.1.8 (2017-09-02)
 
 * Fix alignment issues.
 * Set guide after indicated character.
 
-### Version 1.1.6 (5/16/2017)
+### Version 1.1.6 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.1.5 (4/13/2017)
+### Version 1.1.5 (2017-04-13)
 
 * Clarify option name in menu.
 * Meta: update screenshots.
 
-### Version 1.1.3 - 1.1.4 (4/11/2017)
+### Version 1.1.3 - 1.1.4 (2017-04-11)
 
 * Fix position accuracy; alignment is still slightly off. See [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).
 * Add tab size option & fix paddings.
 
-### Version 1.1.2 (3/25/2017)
+### Version 1.1.2 (2017-03-25)
 
 * Fix linting.
 
-### Version 1.1.1 (1/31/2017)
+### Version 1.1.1 (2017-01-31)
 
 * Fix overflow of content on blame pages.
 
-### Version 1.1.0 (9/29/2016)
+### Version 1.1.0 (2016-09-29)
 
 * Remove guides &amp; monospace font from textarea. Fixes [issue #9](https://github.com/Mottie/GitHub-userscripts/issues/9).
 * No guides on non-code lines. Fixes [issue #10](https://github.com/Mottie/GitHub-userscripts/issues/10).
 
-### Version 1.0.1 (9/12/2016)
+### Version 1.0.1 (2016-09-12)
 
 * Beautify.
 
-### Version 1.0.0 (8/27/2016)
+### Version 1.0.0 (2016-08-27)
 
 * Initial commit

@@ -22,58 +22,58 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
-### Version 1.1.6 (12/17/2017)
+### Version 1.1.6 (2017-12-17)
 
 * Tooltips show below sticky header.
 
-### Version 1.1.5 (12/14/2017)
+### Version 1.1.5 (2017-12-14)
 
 * Add GM4 polyfill & update assets.
 
-### Version 1.1.3 &ndash; 1.1.4 (12/05/2017)
+### Version 1.1.3 &ndash; 1.1.4 (2017-12-05)
 
 * Use updated mutations script. Fixes [issue #33](https://github.com/Mottie/GitHub-userscripts/issues/33).
 * Use smaller icon.
 
-### Version 1.1.1 &ndash; 1.1.2 (10/11/2017)
+### Version 1.1.1 &ndash; 1.1.2 (2017-10-11)
 
 * Hide leading space in diff. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
 * Fix expanded &amp; diff rows.
 
-### Version 1.1.0 (10/03/2017)
+### Version 1.1.0 (2017-10-03)
 
 * Fix weird alignment issues in markdown files. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
 * Fix alignment for no-extension files. See [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
 * Remove all tab-size adjustments.
 
-### Version 1.0.0 (10/01/2017)
+### Version 1.0.0 (2017-10-01)
 
 * Show all whitespace. Fixes [issue #27](https://github.com/Mottie/GitHub-userscripts/issues/27).
 
-### Version 0.1.8 (9/22/2017)
+### Version 0.1.8 (2017-09-22)
 
 * Include trailing whitespace.
 
-### Version 0.1.7 (9/2/2017)
+### Version 0.1.7 (2017-09-02)
 
 * Properly add whitespace to all lines.
 
-### Version 0.1.6 (5/16/2017)
+### Version 0.1.6 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 0.1.5 (4/21/2017)
+### Version 0.1.5 (2017-04-21)
 
 * Update mutation url.
 
-### Version 0.1.2 - 0.1.4 (4/13/2017)
+### Version 0.1.2 - 0.1.4 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 0.1.1 (3/27/2017)
+### Version 0.1.1 (2017-03-27)
 
 * Add to gist pages.
 
-### Version 0.1.0 (3/26/2017)
+### Version 0.1.0 (2017-03-26)
 
 * Initial commit

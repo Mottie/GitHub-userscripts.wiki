@@ -20,48 +20,48 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
-### Version 1.0.12 (10/8/2017)
+### Version 1.0.12 (2017-10-08)
 
 * Update mutation script url.
 
-### Version 1.0.11 (5/16/2017)
+### Version 1.0.11 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.0.10 (4/21/2017)
+### Version 1.0.10 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.0.7 - 1.0.9 (4/13/2017)
+### Version 1.0.7 - 1.0.9 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.0.6 (3/25/2017)
+### Version 1.0.6 (2017-03-25)
 
 * Use pjax & preview events.
 
-### Version 1.0.5 (1/11/2017)
+### Version 1.0.5 (2017-01-11)
 
 * Clean up "closest" function.
 * Use `classList` toggle.
 
-### Version 1.0.4 (10/3/2016)
+### Version 1.0.4 (2016-10-03)
 
 * Show current state when changing option. See [issue #12](https://github.com/Mottie/GitHub-userscripts/issues/12).
 
-### Version 1.0.3 (10/2/2016)
+### Version 1.0.3 (2016-10-02)
 
 * Change initial state choices to "collapsed" or "expanded". See [issue #12](https://github.com/Mottie/GitHub-userscripts/issues/12).
 
-### Version 1.0.2 (9/12/2016)
+### Version 1.0.2 (2016-09-12)
 
 * Beautify.
 
-### Version 1.0.1 (7/30/2016)
+### Version 1.0.1 (2016-07-30)
 
 * Improve accessibility of header.
 * Fix squished collapsed arrow.
 
-### Version 1.0.0 (6/27/2016)
+### Version 1.0.0 (2016-06-27)
 
 * Initial commit.

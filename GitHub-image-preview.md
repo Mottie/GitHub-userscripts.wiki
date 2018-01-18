@@ -12,7 +12,7 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
-### Version 1.1.11 (10/8/2017)
+### Version 1.1.11 (2017-10-08)
 
 * Update mutation script url.
 
@@ -21,75 +21,75 @@ A userscript that allows the previewing of repository images.
 * Handle symlink directories.
 * Add a class for folder tiles.
 
-### Version 1.1.9 (5/16/2017)
+### Version 1.1.9 (2017-05-16)
 
 * Change license to MIT.
 
-### Version 1.1.8 (4/21/2017)
+### Version 1.1.8 (2017-04-21)
 
 * Update mutation url.
 
-### Version 1.1.5 - 1.1.7 (4/13/2017)
+### Version 1.1.5 - 1.1.7 (2017-04-13)
 
 * Switch to using mutations.js.
 
-### Version 1.1.4 (3/25/2017)
+### Version 1.1.4 (2017-03-25)
 
 * Use pjax event & fix linting.
 
-### Version 1.1.3 (12/21/2016)
+### Version 1.1.3 (2016-12-21)
 
 * Reduce image tile margin.
 
-### Version 1.1.2 (9/24/2016)
+### Version 1.1.2 (2016-09-24)
 
 * Adjust preview card size after GitHub changes.
 
-### Version 1.1.0 - 1.1.1 (9/16/2016)
+### Version 1.1.0 - 1.1.1 (2016-09-16)
 
 * Change "btn-group" to "BtnGroup" (GitHub update).
 * Beautify.
 * One more button class tweak.
 
-### Version 1.0.9 (7/28/2016)
+### Version 1.0.9 (2016-07-28)
 
 * Fixed a selector, then went crazy (converted to ES6).
 
-### Version 1.0.8 (7/28/2016)
+### Version 1.0.8 (2016-07-28)
 
 * Style tweaks.
 
-### Version 1.0.7 (6/7/2016)
+### Version 1.0.7 (2016-06-07)
 
 * Ignore case on image types.
 
-### Version 1.0.6 (5/22/2016)
+### Version 1.0.6 (2016-05-22)
 
 * Support submodules & non-links.
 * Add link colors to non-image files.
 
-### Version 1.0.5 (5/21/2016)
+### Version 1.0.5 (2016-05-21)
 
 * Move file extension text over the file icon.
 
-### Version 1.0.4 (5/19/2016)
+### Version 1.0.4 (2016-05-19)
 
 * Fix file extension display:
   * Ignore extensionless files (e.g. "LICENSE").
   * Ignore files starting with a period (e.g. ".gitignore").
 
-### Version 1.0.3 (5/18/2016)
+### Version 1.0.3 (2016-05-18)
 
 * Add `@connect` setting to prevent popup warnings.
 
-### Version 1.0.2 (5/18/2016)
+### Version 1.0.2 (2016-05-18)
 
 * Show file extension for non-image files.
 
-### Version 1.0.1 (5/18/2016)
+### Version 1.0.1 (2016-05-18)
 
 * Increase check display mode delay on init.
 
-### Version 1.0.0 (5/17/2016)
+### Version 1.0.0 (2016-05-17)
 
 * Initial commit

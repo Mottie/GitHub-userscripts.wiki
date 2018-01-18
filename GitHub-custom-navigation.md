@@ -318,15 +318,15 @@ Gist - After
 
 ## Change Log
 
-### Version 1.0.17 (10/03/2017)
+### Version 1.0.17 (2017-10-03)
 
 * Fix linting issue.
 
-### Version 1.0.16 (10/01/2017)
+### Version 1.0.16 (2017-10-01)
 
 * Set link minimum width.
 
-### Version 1.0.15 (8/22/2017)
+### Version 1.0.15 (2017-08-22)
 
 * Update to use new header classes.
 
