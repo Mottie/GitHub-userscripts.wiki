@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.2.0 (2018-01-24)
+
+* Code blocks are no longer wrapped. Fixes [issue #35](https://github.com/Mottie/GitHub-userscripts/issues/35).
+
 ### Version 0.1.0 (2018-01-12)
 
 * Initial commit

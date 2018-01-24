@@ -197,6 +197,11 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.11 (2018-01-24)
+
+* Fix JSON selection.
+* Prevent wrapping on zoom.
+
 ### Version 1.0.10 (2018-01-18)
 
 * Update assets.
