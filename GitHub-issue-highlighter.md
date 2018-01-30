@@ -10,6 +10,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.0.7 (2018-01-30)
+
+* Update GM4 polyfill.
+
 ### Version 1.0.6 (2017-12-30)
 
 * Add GM4 polyfill & update assets.

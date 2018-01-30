@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.1.13 (2018-01-30)
+
+* Update GM4 polyfill.
+
 ### Version 1.1.12 (2017-12-14)
 
 * Add GM4 polyfill & update assets.

@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.5 (2018-01-30)
+
+* Update GM4 polyfill.
+
 ### Verison 1.2.4 (2017-12-13)
 
 * Add GM4 polyfill & update assets.

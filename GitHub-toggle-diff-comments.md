@@ -28,6 +28,10 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
+### Version 0.1.2 (2018-01-30)
+
+* Update GM4 polyfill.
+
 ### Version 0.1.1 (2017-12-17)
 
 * Only show global toggles with comments.
