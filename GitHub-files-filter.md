@@ -25,6 +25,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.0.1 (2018-02-04)
+
+* Update selector to match GitHub change.
+
 ### Version 1.0.0 (2018-01-18)
 
 * Update assets.
