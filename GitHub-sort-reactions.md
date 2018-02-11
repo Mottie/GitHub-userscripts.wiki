@@ -10,7 +10,9 @@ A userscript that sorts comments by reaction
   * New comments are supposed to be included in the sort, but you may need to resort the column anyway. I'll troubleshoot the mutations script and fix this soon.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-reactions.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/38354-github-sort-reactions) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Sort_Reactions).
 
-## Screenshot
+## Screenshots
+
+![sort-reaction-block](https://user-images.githubusercontent.com/136959/36068032-fa424a0e-0e90-11e8-8cf4-efb701bee3f9.png)
 
 ![github-sort-reactions](https://user-images.githubusercontent.com/136959/36067966-2affc1f0-0e8f-11e8-8bb7-991d3cd83827.gif)
 
