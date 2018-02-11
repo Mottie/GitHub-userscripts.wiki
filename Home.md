@@ -37,6 +37,7 @@ Go to the specific userscript page:
 * [[GitHub issue show status]] - Adds an obvious indicator showing if an issue or pull request is open or closed.
 * [[GitHub label color picker]] - Adds a color picker to the label color input.
 * [[GitHub rtl comments]] - Adds a button to insert RTL text blocks in comments.
+* [[GitHub sort reactions]] - Adds a block of reaction buttons that sorts comments by reaction count.
 
 ## Diff
 
