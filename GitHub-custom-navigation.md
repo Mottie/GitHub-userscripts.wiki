@@ -318,6 +318,15 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.0 (2018-02-11)
+
+* Tweak explore & marketplace icons.
+* Add restore links method & code cleanup.
+
+### Version 1.0.19 (2018-02-10)
+
+* Add 'Marketplace' and 'Explore' to the defaults; See [pull #37](https://github.com/Mottie/GitHub-userscripts/pull/37).
+
 ### Version 1.0.18 (2018-01-18)
 
 * Update assets.

@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.12 (2018-02-10)
+
+* Update GitHub reserved names.
+
 ### Version 1.0.11 (2018-01-24)
 
 * Fix JSON selection.
