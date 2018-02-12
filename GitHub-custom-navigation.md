@@ -316,6 +316,12 @@ Gist - After
 * All custom settings & added links will be removed. They can not be restored unless you saved a copy of the JSON code.
 * GitHub's main navigation will be returned to the its initial state.
 
+#### Restore
+
+* Using this button will restore any missing entries from the default configuration.
+* Modified entries will not be changed.
+* This is useful if the userscript has been modified to include new entries. Outdated entries will not be removed unless you use the "Reset" button.
+
 ## Change Log
 
 ### Version 1.1.0 (2018-02-11)
