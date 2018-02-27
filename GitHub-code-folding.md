@@ -14,6 +14,10 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.11 (2018-02-27)
+
+* Fix arrow position.
+
 ### Version 1.0.10 (2018-01-30)
 
 * Update GM4 polyfill.
