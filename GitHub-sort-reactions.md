@@ -2,7 +2,12 @@ A userscript that sorts comments by reaction
 
 * The userscript adds a block of buttons under the first post.
   * The sort block is not visible when an issue has less than 2 reactions.
-  * Clicking on a sort reaction button will sort the comments by the selected reaction: "+1", "-1", "laugh", "hooray", "confused" and "heart".
+  * Block Avatar:
+    * The initial avatar shows an up & down arrow to indicate no default reaction or sort is applied.
+    * Clicking on this avatar will toggle the view of the reaction selection block.
+    * Once you choose a reaction from the block, it becomes your set preference and the block avatar.
+    * A small round sort icon will appear in the bottom right corner. Clicking on it will change the sort.
+  * Clicking on a sort reaction button or avatar sort icon will sort the comments by the selected reaction: "+1", "-1", "laugh", "hooray", "confused" and "heart".
   * One extra button is included (speak no evil 🙊 monkey):
     * Clicking it will sort the comments using a calculated value based on all reactions for that comment.
     * The calculated values are as follows: "👍", "🎉" &amp; "❤️" = `+1`; "😄" = `+0.5`; "😕" = `-0.5`; "👎" = `-1`.
@@ -15,12 +20,21 @@ A userscript that sorts comments by reaction
 
 ## Screenshots
 
-![sort-reaction-block](https://user-images.githubusercontent.com/136959/36068032-fa424a0e-0e90-11e8-8cf4-efb701bee3f9.png)
+![github-sort-reactions-block](https://user-images.githubusercontent.com/136959/37052947-77e45c2e-2140-11e8-8185-66c52b221086.gif)
+
+![github-sort-buttons](https://user-images.githubusercontent.com/136959/37052861-373a814e-2140-11e8-92f9-5c6fb57de7ba.gif)
 
 ![github-sort-reactions](https://user-images.githubusercontent.com/136959/36067966-2affc1f0-0e8f-11e8-8bb7-991d3cd83827.gif)
 
 ## Change Log
 
+### Version 0.2.0 (2018-03-06)
+
+* Multiple enhancements; closes [issue #39](https://github.com/Mottie/GitHub-userscripts/issues/39):
+  * Make sort reaction block collapsible.
+  * Added sort button to avatar.
+  * Store user selected reaction for sorting.
+
 ### Version 0.1.0 (2018-02-10)
 
-* Initial commit
+* Initial commit.
