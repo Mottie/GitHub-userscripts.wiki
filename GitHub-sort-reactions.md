@@ -28,6 +28,11 @@ A userscript that sorts comments by reaction
 
 ## Change Log
 
+### Version 0.2.1 (2018-03-11)
+
+* Update mutations version.
+* Fix JS error & code cleanup.
+
 ### Version 0.2.0 (2018-03-06)
 
 * Multiple enhancements; closes [issue #39](https://github.com/Mottie/GitHub-userscripts/issues/39):
