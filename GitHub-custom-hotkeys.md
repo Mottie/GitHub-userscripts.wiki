@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.13 (2018-04-02)
+
+* Add build for reserved names & update.
+
 ### Version 1.0.12 (2018-02-10)
 
 * Update GitHub reserved names.

@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.2.2 (2018-04-02)
+
+* Stop using `:any` selector (See https://caniuse.com/#feat=css-matches-pseudo).
+
 ### Version 0.2.1 (2018-01-28)
 
 * Fix compatibility with [GitHub Toggle Code Wrap](https://github.com/StylishThemes/GitHub-Dark-Script) userscript. Fixes [issue #35](https://github.com/Mottie/GitHub-userscripts/issues/35).
