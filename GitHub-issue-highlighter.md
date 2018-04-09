@@ -10,6 +10,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.0.8 (2018-04-09)
+
+* Run on pjax:end.
+
 ### Version 1.0.7 (2018-01-30)
 
 * Update GM4 polyfill.
