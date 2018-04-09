@@ -20,6 +20,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.14 (2018-04-09)
+
+* Update mutation script url.
+
 ### Version 1.0.13 (2018-01-18)
 
 * Extract syntax type from class name.

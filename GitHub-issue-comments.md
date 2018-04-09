@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.1.5 (2018-04-09)
+
+* Update mutation script url.
+
 ### Version 1.1.4 (2018-01-18)
 
 * Update assets.

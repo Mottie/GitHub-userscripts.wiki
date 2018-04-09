@@ -14,6 +14,10 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.12 (2018-04-09)
+
+* Update mutation script url.
+
 ### Version 1.0.11 (2018-02-27)
 
 * Fix arrow position.

@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.2.3 (2018-04-09)
+
+* Update mutation script url.
+
 ### Version 0.2.2 (2018-04-02)
 
 * Stop using `:any` selector (See https://caniuse.com/#feat=css-matches-pseudo).

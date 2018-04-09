@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.6 (2018-04-09)
+
+* Update mutation script url.
+
 ### Version 1.2.5 (2018-01-30)
 
 * Update GM4 polyfill.
