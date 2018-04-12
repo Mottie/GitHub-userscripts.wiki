@@ -28,6 +28,10 @@ A userscript that sorts comments by reaction
 
 ## Change Log
 
+### Version 0.2.3 (2018-04-12)
+
+* Correct unsorted comment order. Fixes #42.
+
 ### Version 0.2.2 (2018-04-09)
 
 * Update mutation script url.
