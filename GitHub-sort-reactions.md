@@ -30,7 +30,7 @@ A userscript that sorts comments by reaction
 
 ### Version 0.2.3 (2018-04-12)
 
-* Correct unsorted comment order. Fixes #42.
+* Correct unsorted comment order. Fixes [issue #42](https://github.com/Mottie/GitHub-userscripts/issues/42).
 
 ### Version 0.2.2 (2018-04-09)
 
