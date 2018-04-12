@@ -45,6 +45,11 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.7 (2018-04-12)
+
+* Code cleanup.
+* Fix user/org sorting.
+
 ### Version 1.2.6 (2018-04-09)
 
 * Update mutation script url.
