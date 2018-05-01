@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.15 (2018-05-01)
+
+* Update reserved names list.
+
 ### Version 1.0.14 (2018-04-10)
 
 * Update reserved names list.
