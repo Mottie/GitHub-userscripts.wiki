@@ -24,6 +24,13 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.2.0 (2018-05-10)
+
+* Add internal checks to prevent JS errors.
+* Swap checkmark behavior. See [issue #44](https://github.com/Mottie/GitHub-userscripts/issues/44).
+* Check more words for comments to hide.
+* Update mutation script.
+
 ### Version 1.1.5 (2018-04-09)
 
 * Update mutation script url.

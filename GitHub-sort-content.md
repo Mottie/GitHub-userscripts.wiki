@@ -45,6 +45,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 1.2.8 (2018-05-10)
+
+* Update mutation script.
+
 ### Version 1.2.7 (2018-04-12)
 
 * Code cleanup.
