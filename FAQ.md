@@ -2,6 +2,8 @@
 
 Reporting an issue would be better done in the [issues section](https://github.com/Mottie/GitHub-userscripts/issues) of this repository. Posting the problem on Greasy Fork, or other userscript hosting site would delay my response and resolution of the issue because I usually only check those sites after updating a userscript.
 
+Also, check the [[known issues]] page and search the [issues](https://github.com/Mottie/GitHub-userscripts/issues) to make sure the problem isn't already known.
+
 ## What if I am requesting an enhancement?
 
 Enhancement requests should also be added to the [issues section](https://github.com/Mottie/GitHub-userscripts/issues) of this repository. Implementation of the request may or may not be possible; and if it is a feasible request, the time until implementation may vary.
