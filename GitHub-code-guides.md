@@ -1,6 +1,6 @@
 A userscript that allows you to add one or more vertical guidelines to the code
 
-* NOTE: A [Chrome linear gradients bug](https://bugs.chromium.org/p/chromium/issues/detail?id=729727) currently makes the guide(s) blurry ([gif](https://user-images.githubusercontent.com/136959/29995665-6243ffe6-8fb4-11e7-9def-ba9da0a9b07d.gif)).
+* NOTE: A [Chrome linear gradients bug](https://bugs.chromium.org/p/chromium/issues/detail?id=729727) currently makes the guide(s) invisible or blurry - See the [[known issues]] page for more details.
 * The userscript adds guideline(s) to code blocks.
 * Customize the guideline position, color and width.
 * Add as many guidelines as you desire.

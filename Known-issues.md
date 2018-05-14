@@ -1,0 +1,17 @@
+# Known issues
+
+## [GitHub Code Guides](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-code-guides) are broken in Chrome!
+
+* You may not see any guides, or the guides are ugly and blurry.
+* The problem is an issue with Webkit's linear gradient rendering.
+  * Original issue: https://github.com/Mottie/GitHub-userscripts/issues/10#issuecomment-313202506.
+  * Bug as reported to Chromium: https://bugs.chromium.org/p/chromium/issues/detail?id=729727.
+* The guides will *flicker* as the page is resized
+
+  ![gif](https://user-images.githubusercontent.com/136959/29995665-6243ffe6-8fb4-11e7-9def-ba9da0a9b07d.gif)
+
+## [GitHub Show Repo Issues](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-issue-counts) (GitHub issue counts) are not showing in all repos!
+
+* This userscript uses GitHub's REST API v3 because their GraphQL API v4 *requires* an authentication token; adding this token would be quite a hassle for the end user.
+* Sadly the REST API response for a user's list of repositories only includes thirty (random?) repositories and sometimes not all of a user's repositories are included.
+* This is currently the only userscript with this problem.
