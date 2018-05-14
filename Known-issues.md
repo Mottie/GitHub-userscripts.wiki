@@ -1,5 +1,3 @@
-# Known issues
-
 ## [GitHub Code Guides](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-code-guides) are broken in Chrome!
 
 * You may not see any guides, or the guides are ugly and blurry.

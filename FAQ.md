@@ -1,5 +1,3 @@
-# FAQ
-
 ## Where do I report an issue?
 
 Reporting an issue would be better done in the [issues section](https://github.com/Mottie/GitHub-userscripts/issues) of this repository. Posting the problem on Greasy Fork, or other userscript hosting site would delay my response and resolution of the issue because I usually only check those sites after updating a userscript.

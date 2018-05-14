@@ -1,4 +1,4 @@
-Userscript: [[FAQ]] [[Known issues]]
+Userscript: [[FAQ]] &amp; [[Known issues]]
 
 Go to the specific userscript page:
 
