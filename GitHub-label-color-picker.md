@@ -35,6 +35,11 @@ A userscript that adds a color picker to the label color input
 
 ## Change Log
 
+### Version 1.0.5 (2018-05-16)
+
+* Restore functionality due to recent GitHub layout changes. See [pull #45](https://github.com/Mottie/GitHub-userscripts/pull/45); thanks [@darkred](https://github.com/darkred)!
+* Actively update swatch & preview label.
+
 ### Version 1.0.4 (2018-01-18)
 
 * Update assets.
