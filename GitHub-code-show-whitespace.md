@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.1.10 (2018-05-17)
+
+* Update mutation script.
+
 ### Version 1.1.9 (2018-05-10)
 
 * Update mutation script.

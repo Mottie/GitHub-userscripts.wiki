@@ -12,6 +12,10 @@ A userscript that adds a button to insert a details block into comments
 
 ## Change Log
 
+### Version 1.0.3 (2018-05-17)
+
+* Update mutation script.
+
 ### Version 1.0.2 (2018-05-10)
 
 * Update mutation script.
