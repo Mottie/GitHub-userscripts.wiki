@@ -1,6 +1,7 @@
 A userscript that adds filters that toggle the view of repo files by extension
 
 * A group of buttons are added above the repository files, each one is set to filter a file name extension.
+* In v1.1.0, extension subcategories are now separate, e.g. "user.js" and "js" target different files.
 * The filters are *only visible* when there is more than one type of file extension present in the folder.
 * Files with no extension will be labeled as "&laquo;no-ext&raquo;".
 * Click on one or more filters to toggle the view of the files.
