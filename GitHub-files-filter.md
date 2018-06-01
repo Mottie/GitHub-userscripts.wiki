@@ -26,6 +26,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.1.2 (2018-06-01)
+
+* Don't hide image preview up tree link.
+
 ### Version 1.1.0 &amp; 1.1.1 (2018-05-22)
 
 * Code cleanup.

@@ -12,6 +12,12 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.1.17 (2018-06-01)
+
+* Maintain view state more reliably & code clean up.
+* Add title tooltips & more clean up.
+* Add class to up tree link; needed so files-filter doesn't hide it.
+
 ### Version 1.1.16 (2018-05-22)
 
 * Use button element for accessibility.
