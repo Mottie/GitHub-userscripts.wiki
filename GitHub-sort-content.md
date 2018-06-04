@@ -21,7 +21,7 @@ A userscript that makes some lists & markdown tables sortable
     * [`https://github.com/:user?tab=following`](https://github.com/Mottie?tab=following).
     * [`https://github.com/:user/following`](https://github.com/sindresorhus/following).
     * [`https://github.com/:user/following/you_know`](https://github.com/sindresorhus/following/you_know).
-  * Watching - https://github.com/watching.
+  * Watching - [`https://github.com/watching`](https://github.com/watching).
   * Global stars pages (REMOVED; already sortable):
     * <del>[`https://github.com/stars`](https://github.com/stars)</del>.
     * <del>[`https://github.com/stars/:user`](https://github.com/stars/sindresorhus)</del>.
