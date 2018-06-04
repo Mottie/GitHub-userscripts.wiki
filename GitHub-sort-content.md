@@ -1,27 +1,32 @@
 A userscript that makes some lists & markdown tables sortable
 
-* This userscript makes the following content sortable, and examples
-  * Any tables inside of markdown - https://github.com/Mottie/GitHub-userscripts
-  * The repos you contribute to & your repos list - https://github.com/
-  * Organization repos - https://github.com/jquery
-  * Organization members - https://github.com/orgs/jquery/people
-  * Overview pinned & popular repos - https://github.com/addyosmani
-  * User repos - https://github.com/addyosmani?tab=repositories
-  * User Stars
-    * https://github.com/addyosmani?tab=stars
-    * https://github.com/stars/sindresorhus
-  * User Followers
-    * https://github.com/addyosmani?tab=followers
-    * https://github.com/sindresorhus/followers
-    * https://github.com/sindresorhus/followers/you_know
-  * User Following
-    * https://github.com/addyosmani?tab=following
-    * https://github.com/sindresorhus/following
-    * https://github.com/sindresorhus/following/you_know
-  * Stars list - https://github.com/stars
-  * Watching list - https://github.com/watching
-* The script uses tinysort:
-  * So only a ascending or descending sort of the list can be applied.
+* This userscript makes the following content sortable; links to some example pages (install the userscript first!):
+  * Any tables inside of markdown - [`https://github.com/:user/:repo`](https://github.com/Mottie/GitHub-userscripts) or [wiki pages](https://github.com/openstyles/stylus/wiki/Stylish-Alternatives).
+  * Repo files table - [`https://github.com/:user/:repo`](https://github.com/Mottie/GitHub-userscripts) (sort content, message or age columns).
+  * Your repos & your teams - [`https://github.com/`](https://github.com/).
+  * Pinned Repos (org & user) - [`https://github.com/:org`](https://github.com/StylishThemes) & [`https://github.com/:user`](https://github.com/Mottie).
+  * Organization repos - [`https://github.com/:org`](https://github.com/jquery) (inline with search input).
+  * Organization people - [`https://github.com/orgs/:org/people`](https://github.com/orgs/jquery/people) (inline with search input).
+  * Organization outside collaborators (own orgs) - `https://github.com/orgs/:org/outside-collaborators`.
+  * Organization teams (own orgs) - `https://github.com/orgs/:org/teams`.
+  * Repo stargazers - [`https://github.com/:user/:repo/stargazers`](https://github.com/Mottie/GitHub-userscripts/stargazers).
+  * Repo watchers - [`https://github.com/:user/:repo/watchers`](https://github.com/Mottie/GitHub-userscripts/watchers).
+  * User repos - [`https://github.com/:user?tab=repositories`](https://github.com/Mottie?tab=repositories).
+  * User stars - [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars).
+  * User Followers:
+    * [`https://github.com/:user?tab=followers`](https://github.com/Mottie?tab=followers).
+    * [`https://github.com/:user/followers`](https://github.com/sindresorhus/followers).
+    * [`https://github.com/:user/followers/you_know`](https://github.com/sindresorhus/followers/you_know).
+  * User Following:
+    * [`https://github.com/:user?tab=following`](https://github.com/Mottie?tab=following).
+    * [`https://github.com/:user/following`](https://github.com/sindresorhus/following).
+    * [`https://github.com/:user/following/you_know`](https://github.com/sindresorhus/following/you_know).
+  * Watching - https://github.com/watching.
+  * Global stars pages (REMOVED; already sortable):
+    * <del>[`https://github.com/stars`](https://github.com/stars)</del>.
+    * <del>[`https://github.com/stars/:user`](https://github.com/stars/sindresorhus)</del>.
+* The script uses [tinysort](http://tinysort.sjeiti.com/):
+  * Therefore, only a ascending or descending sort of the list can be applied.
   * The only way to reset the sort is to reload the page.
   * Sorting of dates will work if all dates are within the same year; *dates that span years will not sort properly* - this is a limitation of the tinysort plugin.
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
@@ -44,6 +49,10 @@ Following/You Know
 ![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
 
 ## Change Log
+
+### Version 2.0.0 (2018-06-03)
+
+* Complete rewrite for new layout.
 
 ### Version 1.2.9 (2018-05-17)
 
