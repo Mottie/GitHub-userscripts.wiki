@@ -43,6 +43,7 @@ Go to the specific userscript page:
 
 ## Diff
 
+* [[GitHub diff expander]] - More ways to expand diff code.
 * [[GitHub diff filename]] - Highlight filename & permission alterations.
 * [[GitHub diff files filter]] - Adds filters that toggle diff & PR files by extension.
 * [[GitHub diff links]] - Adds links to diff and pull request headers to jump back & forth between files.
