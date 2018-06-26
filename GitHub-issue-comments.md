@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.2.2 (2018-06-26)
+
+* Add more key words to ignore.
+
 ### Version 1.2.1 (2018-05-17)
 
 * Update mutation script.
