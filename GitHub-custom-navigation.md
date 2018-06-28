@@ -3,7 +3,7 @@ A userscript that allows you to customize GitHub's main navigation bar
 * The navigation bars that can be customized separately with this userscript include:
   * GitHub's main navigation bar found on the feed, user, organization and all repository pages.
   * GitHub's gist subdomain.
-  * Works great with the [GitHub-FixedHeader userstyle](https://github.com/StylishThemes/GitHub-FixedHeader) installed.
+  * Works great along with the [GitHub-FixedHeader userstyle](https://github.com/StylishThemes/GitHub-FixedHeader) installed.
 * Open the custom navigation settings panel to allow moving of links into or out of the navigation bar by dragging and dropping the links.
 * Add new custom links as desired.
 * JSON code can be copied from or pasted into this userscript settings panel to make it easy to transfer your custom navigation bar to and from other computers.
