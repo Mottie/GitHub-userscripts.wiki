@@ -10,6 +10,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.1.0 (2018-07-16)
+
+* Update for new HTML structure.
+
 ### Version 1.0.8 (2018-04-09)
 
 * Run on pjax:end.

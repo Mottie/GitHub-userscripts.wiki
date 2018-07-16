@@ -62,6 +62,11 @@ draw();
 
 ## Change Log
 
+### Version 1.2.0 (2018-07-16)
+
+* Speed up DOM interaction.
+* Code cleanup & start using `requestAnimationFrame` with a generator.
+
 ### Version 1.1.16 (2018-05-17)
 
 * Update mutation script.
