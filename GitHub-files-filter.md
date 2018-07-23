@@ -26,6 +26,13 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.1.3 (2018-07-23)
+
+* Limit subcategories.
+  * Ignore version numbers ("1.0" and "1.0.0").
+  * Strings with periods (e.g. "vs.").
+  * See https://github.com/tpn/pdfs.
+
 ### Version 1.1.2 (2018-06-01)
 
 * Don't hide image preview up tree link.
