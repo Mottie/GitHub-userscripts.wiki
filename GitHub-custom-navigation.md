@@ -325,6 +325,14 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.2 (2018-07-24)
+
+* Adjust JSON button tooltip direction. This is an issue when [GitHub fixed header](https://github.com/StylishThemes/GitHub-FixedHeader) is active.
+
+### Version 1.1.1 (2018-05-27)
+
+* Update marketplace icon (removed the clock).
+
 ### Version 1.1.0 (2018-02-11)
 
 * Tweak explore & marketplace icons.
