@@ -1,3 +1,9 @@
+## **Deprecated**
+
+GitHub added this functionality on 2018.07.26; this userscript is no longer required!
+
+---
+
 A userscript that highlights the linked-to comment.
 
 * It works on issue comment pages only.

@@ -35,7 +35,7 @@ Go to the specific userscript page:
 * [[GitHub indent comments]] - Allows you to indent & outdent blocks in the comment editor.
 * [[GitHub issue add details]] - Adds a button to insert a details block into comments.
 * [[GitHub issue comments]] - Adds a popup menu that allows toggling comments &amp; events.
-* [[GitHub issue highlighter]] - Add a border highlight to the linked-to comment.
+* [[GitHub issue highlighter]] - (Deprecated) Add a border highlight to the linked-to comment.
 * [[GitHub issue show status]] - Adds an obvious indicator showing if an issue or pull request is open or closed.
 * [[GitHub label color picker]] - Adds a color picker to the label color input.
 * [[GitHub rtl comments]] - Adds a button to insert RTL text blocks in comments.
