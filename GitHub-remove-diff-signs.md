@@ -1,3 +1,5 @@
+## **Deprecated**
+
 GitHub stopped adding the diff signs inline some time before July 2018; this userscript is no longer required!
 
 ---
