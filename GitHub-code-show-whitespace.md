@@ -18,9 +18,16 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ![](https://cloud.githubusercontent.com/assets/136959/24334599/9868280e-1232-11e7-875a-1c3caa23db7c.gif)
 
-&dagger; A leading space, + or - is added to every line by GitHub. Use the [[GitHub remove diff signs]] script to remove them.
+&dagger; <del>A leading space, + or - is added to every line by GitHub</del>. Use the [[GitHub remove diff signs]] script to remove them.
 
 ## Change Log
+
+### Version 1.2.0 (2018-07-31)
+
+* Fix JS error. Only seen when used with a certain chrome extension.
+* Diffs signs now use a pseudo-element.
+* Add show whitespace option. Closes [issue #53](https://github.com/Mottie/GitHub-userscripts/issues/53).
+* Speed up DOM interaction. Start using `requestAnimationFrame` with a generator.
 
 ### Version 1.1.10 (2018-05-17)
 

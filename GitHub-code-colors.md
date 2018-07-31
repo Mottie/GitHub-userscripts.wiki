@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.2.1 (2018-07-31)
+
+* Fix JS error. Only seen when used with a certain chrome extension.
+
 ### Version 1.2.0 (2018-07-16)
 
 * Speed up DOM interaction.
