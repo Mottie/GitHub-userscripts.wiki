@@ -4,7 +4,7 @@ GitHub stopped adding the diff signs inline some time before July 2018; this use
 
 ---
 
-A userscript that removes the "+" and "-" from code diffs
+A userscript that hides the "+" and "-" from code diffs
 
 * This userscript modifies the "+" and "-" signs, and the first space from the diff code.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-remove-diff-signs.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18520-github-remove-diff-signs) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Remove_Diff_Signs).
@@ -14,6 +14,10 @@ A userscript that removes the "+" and "-" from code diffs
 ![github-remove-diff-signs](https://cloud.githubusercontent.com/assets/136959/14293827/ea2b4016-fb33-11e5-9633-d1cdbfcbd391.gif)
 
 ## Change Log
+
+### Version 1.3.0 (2018-07-31)
+
+* Modified the script to hide the content block. Removed non-essential code & meta data.
 
 ### Version 1.2.4 (2018-05-17)
 
