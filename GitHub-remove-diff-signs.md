@@ -1,3 +1,7 @@
+GitHub stopped adding the diff signs inline some time before July 2018; this userscript is no longer required!
+
+---
+
 A userscript that removes the "+" and "-" from code diffs
 
 * This userscript modifies the "+" and "-" signs, and the first space from the diff code.

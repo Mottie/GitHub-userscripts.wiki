@@ -47,7 +47,7 @@ Go to the specific userscript page:
 * [[GitHub diff filename]] - Highlight filename & permission alterations.
 * [[GitHub diff files filter]] - Adds filters that toggle diff & PR files by extension.
 * [[GitHub diff links]] - Adds links to diff and pull request headers to jump back & forth between files.
-* [[GitHub remove diff signs]] - Remove the "+" and "-" from code diffs.
+* [[GitHub remove diff signs]] - (**Deprecated**) Remove the "+" and "-" from code diffs.
 * [[GitHub toggle diff comments]] - Toggles diff/PR and commit comments.
 
 ## Miscellaneous
