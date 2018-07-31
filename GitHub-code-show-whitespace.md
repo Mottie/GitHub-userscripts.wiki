@@ -22,12 +22,13 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
-### Version 1.2.0 (2018-07-31)
+### Version 1.2.0 & 1.2.1 (2018-07-31)
 
 * Fix JS error. Only seen when used with a certain chrome extension.
 * Diffs signs now use a pseudo-element.
 * Add show whitespace option. Closes [issue #53](https://github.com/Mottie/GitHub-userscripts/issues/53).
 * Speed up DOM interaction. Start using `requestAnimationFrame` with a generator.
+* Fix GM command issues & other silly mistakes.
 
 ### Version 1.1.10 (2018-05-17)
 
