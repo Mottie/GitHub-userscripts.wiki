@@ -22,6 +22,15 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.18 (2018-08-01)
+
+* When collapsed, add padding to header & align button.
+* Darken collapsed button.
+
+### Version 1.2.17 (2018-06-16)
+
+* Change class names to prevent addon conflicts. Fixes [issue #48](https://github.com/Mottie/GitHub-userscripts/issues/48).
+
 ### Version 1.2.16 (2018-05-17)
 
 * Update mutation script.
