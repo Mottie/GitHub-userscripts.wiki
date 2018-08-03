@@ -15,6 +15,10 @@ A userscript that hides the "+" and "-" from code diffs
 
 ## Change Log
 
+### Version 1.3.1 (2018-08-02)
+
+* Fix alignment in expanded code blocks.
+
 ### Version 1.3.0 (2018-07-31)
 
 * Modified the script to hide the content block. Removed non-essential code & meta data.
