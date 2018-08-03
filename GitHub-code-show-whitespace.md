@@ -22,9 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
-### Version 1.2.2 (2018-08-02)
+### Version 1.2.2 & 1.2.3 (2018-08-02)
 
 * Hide extra leading space in diffs. Partially revert https://github.com/Mottie/GitHub-userscripts/commit/813ca673488b0d67cd347bc7b8f4d5e40d2ec787.
+* Only hide first wrapped space in expanded blocks.
 
 ### Version 1.2.0 & 1.2.1 (2018-07-31)
 
