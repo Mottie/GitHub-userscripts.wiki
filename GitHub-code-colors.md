@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.2.2 (2018-08-13)
+
+* Prevent adding a swatch to JS `Math.tan`.
+
 ### Version 1.2.1 (2018-07-31)
 
 * Fix JS error. Only seen when used with a certain chrome extension.
