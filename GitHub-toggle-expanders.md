@@ -8,7 +8,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
 * Outdated reviews (added v1.1.0)
   * Click to toggle the outdated review as normally.
   * Use <kbd>Shift</kbd> + Click to toggle all outdated blocks *within* a single review.
-  * Use <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + Click to toggle all outdated blocks on the page.
+  * Use (<kbd>Ctrl</kbd> or <kbd>&#x2318;</kbd>)+ <kbd>Shift</kbd> + Click to toggle all outdated blocks on the page.
 * The script was inspired by this thread: https://github.com/dear-github/dear-github/issues/193 and [pull #22](https://github.com/Mottie/GitHub-userscripts/pull/22).
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Toggle_Expanders).
 
@@ -23,6 +23,14 @@ A userscript that toggles all expanders when one expander is shift-clicked
 ![github-toggle-expanders-outdated](https://user-images.githubusercontent.com/136959/27198292-2f2436b4-51d7-11e7-8bfa-03d7a184ae8e.gif)
 
 ## Change Log
+
+### Version 1.1.3 (2018-08-15)
+
+* Update for [GitHub's details component](https://github.com/github/details-menu-element).
+
+### Version 1.1.2 (2018-08-13)
+
+* Support Cmd + Shift + Click for Macs. See [pull #54](https://github.com/Mottie/GitHub-userscripts/pull/54); thanks [@vmphipps](https://github.com/vmphipps)!
 
 ### Version 1.1.1 (2018-01-18)
 

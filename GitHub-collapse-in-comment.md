@@ -6,6 +6,7 @@ A userscript that adds a header that can toggle long code and quote blocks in co
   * Includes the number of lines within the block.
   * Click the header to toggle the view of the content immediately below the header.
   * Use <kbd>Shift</kbd> + Click to toggle all the view of all blocks within the same issue comment.
+  * Use <kbd>Shift</kbd> + (<kbd>Ctrl</kbd> or <kbd>&#x2318;</kbd>) + Click to toggle all blocks on the page.
 * Can be used along with the [[GitHub-collapse-markdown]] userscript.
 * Use the userscript addon to change these settings (see screenshot below):
   * **"Set GitHub Collapse in Comment Max Lines"** to the number of lines within a block needed to add a header (set to `10` by default).
@@ -19,6 +20,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 ![github-collapse-in-comment](https://cloud.githubusercontent.com/assets/136959/16365968/71ebeeac-3bd4-11e6-970f-b7616347e440.gif)
 
 ## Change Log
+
+### Version 1.0.17 (2018-08-13)
+
+* Support Cmd + Shift + Click for Macs.
 
 ### Version 1.0.16 (2018-05-17)
 
