@@ -24,6 +24,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.2.3 (2018-09-21)
+
+* Prevent JS error reported in [issue #56](https://github.com/Mottie/GitHub-userscripts/issues/56).
+
 ### Version 1.2.2 (2018-06-26)
 
 * Add more key words to ignore.
