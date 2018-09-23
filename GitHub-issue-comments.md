@@ -10,19 +10,28 @@ A userscript that adds a popup menu that allows toggling comments
 
 ## Screenshot
 
-![github-issue-comments](https://cloud.githubusercontent.com/assets/136959/14270698/465e0108-fab6-11e5-9932-b7de2cbdc36d.gif)
+![github-issue-comments-in-action](https://user-images.githubusercontent.com/136959/45923506-fdb64280-bead-11e8-9018-e6b4521d4e14.gif)
+
+![github-issue-comments-active-items](https://user-images.githubusercontent.com/136959/45923503-fd1dac00-bead-11e8-8429-8cf4e7c9ba86.png)
 
 ### Menu (with ZenHub installed)
 
-![github-issue-comments-zenhub](https://cloud.githubusercontent.com/assets/136959/15455157/8429a26e-2011-11e6-980e-33ace4d3c786.png)
+![github-issue-comments-zenhub](https://user-images.githubusercontent.com/136959/45923504-fdb64280-bead-11e8-9d3a-5d2e4a007ca4.png)
 
 ### Reaction text
 
 Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
-![github-issue-comments-reaction-text](https://cloud.githubusercontent.com/assets/136959/15557225/8758c518-2297-11e6-9c46-f859d4578177.png)
+![github-issue-comments-reaction-text](https://user-images.githubusercontent.com/136959/45923505-fdb64280-bead-11e8-8cca-ecdb2d2b2f0b.png)
 
 ## Change Log
+
+### Version 1.3.0 (2018-09-22)
+
+* Ignore sort reactions block. Fixes [issue #57](https://github.com/Mottie/GitHub-userscripts/issues/57).
+* Show toggle button instead of checkmark.
+* Add only active toggle. Closes [issue #58](https://github.com/Mottie/GitHub-userscripts/issues/58).
+* Update screenshot images.
 
 ### Version 1.2.3 (2018-09-21)
 
