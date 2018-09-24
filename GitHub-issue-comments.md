@@ -26,6 +26,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.2 (2018-09-24)
+
+* Fix reaction item visibility. See [issue #58](https://github.com/Mottie/GitHub-userscripts/issues/58).
+
 ### Version 1.3.1 (2018-09-23)
 
 * Detect & show "+1 comments". See [issue #58](https://github.com/Mottie/GitHub-userscripts/issues/58).
