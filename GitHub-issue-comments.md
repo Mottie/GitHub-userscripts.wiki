@@ -26,6 +26,12 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.1 (2018-09-23)
+
+* Detect & show "+1 comments". See [issue #58](https://github.com/Mottie/GitHub-userscripts/issues/58).
+* Highlight unhidden +1 comments.
+* Add more ignorable key words.
+
 ### Version 1.3.0 (2018-09-22)
 
 * Ignore sort reactions block. Fixes [issue #57](https://github.com/Mottie/GitHub-userscripts/issues/57).
