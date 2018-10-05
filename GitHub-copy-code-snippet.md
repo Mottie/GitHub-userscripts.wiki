@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.3.3 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 0.3.2 (2018-05-17)
 
 * Update mutation script.

@@ -20,6 +20,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 1.1.1 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.1.0 (2018-06-23)
 
 * Add «renamed» filter. This allows toggling of files that have renamed or moved. These files may or may not have been edited.

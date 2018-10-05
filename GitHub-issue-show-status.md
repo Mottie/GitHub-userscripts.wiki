@@ -17,6 +17,10 @@ A userscript that adds an obvious indicator showing if an issue or pull request 
 
 ## Change Log
 
+### Version 1.0.4 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.0.3 (2018-05-17)
 
 * Update mutation script.

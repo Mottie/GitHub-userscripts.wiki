@@ -50,6 +50,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 2.0.1 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 2.0.0 (2018-06-03)
 
 * Complete rewrite for new layout.

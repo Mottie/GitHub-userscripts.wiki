@@ -26,6 +26,12 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.3 (2018-10-05)
+
+* Strikethrough applied filter names. See [issue #59](https://github.com/Mottie/GitHub-userscripts/issues/59).
+* Fix avatar toggle & append new on update.
+* Update mutation script.
+
 ### Version 1.3.2 (2018-09-24)
 
 * Fix reaction item visibility. See [issue #58](https://github.com/Mottie/GitHub-userscripts/issues/58).

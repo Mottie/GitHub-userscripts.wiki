@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 1.2.3 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.2.2 (2018-08-13)
 
 * Prevent adding a swatch to JS `Math.tan`.

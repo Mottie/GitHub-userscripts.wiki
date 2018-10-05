@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.2.20 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.2.19 (2018-09-19)
 
 * Update TOC position due to Github design update (compare [PR #43](https://github.com/Mottie/GitHub-userscripts/pull/43)). See [PR #55](https://github.com/Mottie/GitHub-userscripts/pull/55); thanks [@ottnorml](https://github.com/ottnorml)!

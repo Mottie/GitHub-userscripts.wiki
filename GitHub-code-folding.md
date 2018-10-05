@@ -14,6 +14,10 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.0.16 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.0.15 (2018-05-28)
 
 * Make github-code-folding.user.js work on mobile layout. See [PR #47](https://github.com/Mottie/GitHub-userscripts/pull/47); thanks [@zb3](https://github.com/zb3)!

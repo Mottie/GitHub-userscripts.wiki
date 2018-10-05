@@ -21,6 +21,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.18 (2018-10-05)
+
+* Update mutation script.
+
 ### Version 1.0.17 (2018-08-13)
 
 * Support Cmd + Shift + Click for Macs.
