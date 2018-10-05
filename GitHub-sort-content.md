@@ -50,9 +50,10 @@ Following/You Know
 
 ## Change Log
 
-### Version 2.0.1 (2018-10-05)
+### Version 2.0.1 & 2.0.2 (2018-10-05)
 
 * Update mutation script.
+* Add support for gist.github.com. See [PR #61](https://github.com/Mottie/GitHub-userscripts/pull/61); thanks [@AviSynthPlus](https://github.com/AviSynthPlus)!
 
 ### Version 2.0.0 (2018-06-03)
 
