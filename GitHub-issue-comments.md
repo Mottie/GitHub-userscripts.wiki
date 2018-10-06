@@ -26,7 +26,7 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
-### Version 1.3.4
+### Version 1.3.4 (2018-10-05)
 
 * Fix avatar duplication & updating. See [issue #60](https://github.com/Mottie/GitHub-userscripts/issues/60).
 * Add toggle for similar comments.
