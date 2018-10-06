@@ -26,10 +26,15 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.4
+
+* Fix avatar duplication & updating. See [issue #60](https://github.com/Mottie/GitHub-userscripts/issues/60).
+* Add toggle for similar comments.
+
 ### Version 1.3.3 (2018-10-05)
 
 * Strikethrough applied filter names. See [issue #59](https://github.com/Mottie/GitHub-userscripts/issues/59).
-* Fix avatar toggle & append new on update.
+* Fix avatar toggle & append new on update. See [issue #60](https://github.com/Mottie/GitHub-userscripts/issues/60).
 * Update mutation script.
 
 ### Version 1.3.2 (2018-09-24)
