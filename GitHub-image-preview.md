@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.2.0 (2018-10-20)
+
+* Switch to lazy loading of SVG images.
+
 ### Version 1.1.18 (2018-10-05)
 
 * Update mutation script.
