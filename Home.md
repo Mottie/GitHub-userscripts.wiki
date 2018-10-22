@@ -16,6 +16,7 @@ Go to the specific userscript page:
 
 ## Repo
 
+* [[GitHub download zip]] - Modifies main download link & adds commit download links.
 * [[GitHub files filter]] - Adds filters that toggle the view of repo files by extension.
 * [[GitHub font preview]] - Adds a font file preview.
 * [[GitHub image preview]] - Preview repository images.
