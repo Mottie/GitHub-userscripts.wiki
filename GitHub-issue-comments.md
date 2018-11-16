@@ -26,6 +26,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.5 (2018-11-15)
+
+* Add project changes toggle.
+
 ### Version 1.3.4 (2018-10-05)
 
 * Fix avatar duplication & updating. See [issue #60](https://github.com/Mottie/GitHub-userscripts/issues/60).
