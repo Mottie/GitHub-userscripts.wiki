@@ -325,6 +325,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.3 (2018-11-22)
+
+* Target new header.
+
 ### Version 1.1.2 (2018-07-24)
 
 * Adjust JSON button tooltip direction. This is an issue when [GitHub fixed header](https://github.com/StylishThemes/GitHub-FixedHeader) is active.
