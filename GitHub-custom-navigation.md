@@ -165,6 +165,10 @@ Gist - After
 
   Here are the default settings. This is the JSON seen when the content is reset.
 
+  <details>
+  <summary>defaults</summary>
+
+  <!-- leave a blank line above -->
   ```js
   {
     "github": [
@@ -294,6 +298,7 @@ Gist - After
     }
   }
   ```
+</details>
 
 ### Footer
 
