@@ -169,7 +169,7 @@ Here is a basic hotkey example (paste this JSON into the code window)
 {
   "all": [
     { "f1" : "#hotkey-settings" },
-    { "g g": "{repo}/graphs" },
+    { "g g": "{repo}/graphs/code-frequency" },
     { "g p": "{repo}/pulse" },
     { "g u": "{user}" },
     { "g s": "{upstream}" }
