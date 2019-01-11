@@ -1,3 +1,9 @@
+## **Deprecated**
+
+GitHub added this functionality on [2019.01.04](https://blog.github.com/changelog/2019-01-04-sticky-coversation-headers/); this userscript is no longer required!
+
+---
+
 A userscript that adds an obvious indicator showing if an issue or pull request is open or closed
 
 * The userscript adds a label to the top of the issue and pull request side bar indicating the status of the issue: open, closed or merged.
