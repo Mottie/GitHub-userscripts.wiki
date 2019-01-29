@@ -24,6 +24,10 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
+### Version 0.1.1 (2019-01-28)
+
+* Update mutation script.
+
 ### Version 0.1.0 (2018-10-22)
 
 * Initial commit.

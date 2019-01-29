@@ -11,6 +11,10 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
+### Version 1.2.13 (2019-01-28)
+
+* Update mutation script.
+
 ### Version 1.2.12 (2018-10-05)
 
 * Update mutation script.

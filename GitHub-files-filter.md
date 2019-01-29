@@ -26,6 +26,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.1.6 (2019-01-28)
+
+* Update mutation script.
+
 ### Version 1.1.5 (2019-01-11)
 
 * Strikethrough applied filter names. See [PR #68](https://github.com/Mottie/GitHub-userscripts/pull/68).

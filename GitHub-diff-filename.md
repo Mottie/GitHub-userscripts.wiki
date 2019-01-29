@@ -10,6 +10,10 @@ A userscript that highlights filename & permission alterations
 
 ## Change Log
 
+### Version 1.0.5 (2019-01-28)
+
+* Update mutation script.
+
 ### Version 1.0.4 (2018-10-05)
 
 * Update mutation script.

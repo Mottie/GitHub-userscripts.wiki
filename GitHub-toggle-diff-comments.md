@@ -28,6 +28,10 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
+### Version 0.1.7 (2019-01-28)
+
+* Update mutation script.
+
 ### Version 0.1.6 (2018-10-05)
 
 * Update mutation script.

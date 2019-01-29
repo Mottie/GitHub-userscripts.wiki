@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.21 (2019-01-28)
+
+* Update reserved names list.
+
 ### Version 1.0.20 (2019-01-11)
 
 * Fix default graph code link.
