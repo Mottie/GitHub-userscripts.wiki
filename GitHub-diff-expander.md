@@ -1,3 +1,9 @@
+## **Deprecated**
+
+GitHub added this feature on [Jan 30, 2019](https://twitter.com/github/status/1090684311492165632)!
+
+---
+
 A userscript that adds more diff code expanding buttons
 
 * Without this userscript, the code expanders on a diff page work by expanding code blocks *up*, except for the last expander.
