@@ -26,6 +26,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.7 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.3.6 (2019-01-28)
 
 * Update mutation script.

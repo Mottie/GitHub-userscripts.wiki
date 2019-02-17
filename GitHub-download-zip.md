@@ -24,6 +24,12 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
+### Version 0.1.2 (2019-02-16)
+
+* Fixfor GitHub Download Zip stopped working due to GH changes. See [issue #72](https://github.com/Mottie/GitHub-userscripts/issues/72) & [pull #73](https://github.com/Mottie/GitHub-userscripts/pull/73); thanks [@CollinChaffin](https://github.com/CollinChaffin)!
+* Prevent duplicate buttons. Fixes [issue #74](https://github.com/Mottie/GitHub-userscripts/issues/74).
+* Update GitHub icon.
+
 ### Version 0.1.1 (2019-01-28)
 
 * Update mutation script.

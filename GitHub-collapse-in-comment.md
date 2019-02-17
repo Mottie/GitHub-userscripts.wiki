@@ -21,6 +21,10 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Change Log
 
+### Version 1.0.20 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.0.19 (2019-01-28)
 
 * Update mutation script.

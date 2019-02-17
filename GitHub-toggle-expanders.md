@@ -24,6 +24,10 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 1.1.4 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.1.3 (2018-08-15)
 
 * Update for [GitHub's details component](https://github.com/github/details-menu-element).

@@ -11,6 +11,10 @@ A userscript that reveals the header when hovering near the top of the screen
 
 ## Change Log
 
+### Version 0.1.3 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 0.1.2 (2018-01-18)
 
 * Update assets.

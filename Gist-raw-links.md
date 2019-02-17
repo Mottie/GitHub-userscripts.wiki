@@ -11,6 +11,10 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.1.8 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 0.1.7 (2018-01-30)
 
 * Update GM4 polyfill.

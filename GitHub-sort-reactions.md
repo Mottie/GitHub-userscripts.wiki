@@ -28,6 +28,10 @@ A userscript that sorts comments by reaction
 
 ## Change Log
 
+### Version 0.2.10 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 0.2.9 (2019-01-28)
 
 * Update mutation script.

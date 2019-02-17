@@ -26,6 +26,11 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.1.7 (2019-02-16)
+
+* Maintain case-sensitive names. Fixes [issue #76](https://github.com/Mottie/GitHub-userscripts/issues/76).
+* Update GitHub icon.
+
 ### Version 1.1.6 (2019-01-28)
 
 * Update mutation script.

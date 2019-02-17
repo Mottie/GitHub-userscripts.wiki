@@ -159,6 +159,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.11 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.1.10 (2018-01-18)
 
 * Update assets.

@@ -22,6 +22,12 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 1.3.0 (2019-02-16)
+
+* Make compatible with GM4. Fixes [issue #69](https://github.com/Mottie/GitHub-userscripts/issues/69).
+* Reduce minimum headers from 2 to 1.
+* Update GitHub icon.
+
 ### Version 1.2.21 (2019-01-28)
 
 * Update mutation script.

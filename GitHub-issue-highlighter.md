@@ -16,6 +16,10 @@ A userscript that highlights the linked-to comment.
 
 ## Change Log
 
+### Version 1.1.1 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.1.0 (2018-07-16)
 
 * Update for new HTML structure.

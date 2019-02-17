@@ -26,6 +26,10 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
+### Version 1.0.1 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.0.0 (2018-01-18)
 
 * Update assets.

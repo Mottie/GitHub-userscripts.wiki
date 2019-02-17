@@ -15,6 +15,10 @@ A userscript that hides the "+" and "-" from code diffs
 
 ## Change Log
 
+### Version 1.3.2 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.3.1 (2018-08-02)
 
 * Fix alignment in expanded code blocks.

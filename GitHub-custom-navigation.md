@@ -329,6 +329,11 @@ Gist - After
 * This is useful if the userscript has been modified to include new entries. Outdated entries will not be removed unless you use the "Reset" button.
 
 ## Change Log
+
+### Version 1.1.5 (2019-02-16)
+
+* Update GitHub icon.
+
 ### Version 1.1.4 (2019-01-30)
 
 * Updated the Blog site URL.
