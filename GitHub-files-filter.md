@@ -26,6 +26,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 1.1.8 (2019-02-17)
+
+* Filters work after using go back. Fixes [issue #77](https://github.com/Mottie/GitHub-userscripts/issues/77).
+
 ### Version 1.1.7 (2019-02-16)
 
 * Maintain case-sensitive names. Fixes [issue #76](https://github.com/Mottie/GitHub-userscripts/issues/76).
