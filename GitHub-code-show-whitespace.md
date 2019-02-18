@@ -24,7 +24,7 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ### Version 1.2.7 (2019-02-17)
 
-* Hide extra <br> in code. Fixes [issue #65](https://github.com/Mottie/GitHub-userscripts/issues/65).
+* Hide extra `<br>` in code. Fixes [issue #65](https://github.com/Mottie/GitHub-userscripts/issues/65).
 
 ### Version 1.2.6 (2019-02-16)
 
