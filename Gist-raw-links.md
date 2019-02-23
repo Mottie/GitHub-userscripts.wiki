@@ -13,7 +13,7 @@ Add a button that contains a list of gist raw file links
 
 ### Version 0.2.0 (2019-02-23)
 
-* Update using details/summary dropdown.
+* Update using details/summary dropdown. Fixes [issue #78](https://github.com/Mottie/GitHub-userscripts/issues/78).
 
 ### Version 0.1.8 (2019-02-16)
 
