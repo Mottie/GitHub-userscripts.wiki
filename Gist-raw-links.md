@@ -11,6 +11,10 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.2.0 (2019-02-23)
+
+* Update using details/summary dropdown.
+
 ### Version 0.1.8 (2019-02-16)
 
 * Update GitHub icon.
