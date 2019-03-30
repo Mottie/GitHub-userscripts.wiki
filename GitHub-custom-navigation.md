@@ -330,6 +330,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.6 (2019-03-29)
+
+* Update header selector.
+
 ### Version 1.1.5 (2019-02-16)
 
 * Update GitHub icon.

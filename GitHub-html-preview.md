@@ -1,0 +1,20 @@
+A userscript that adds preview links to HTML files
+
+* Not all repositories create gh-pages to display their examples. This userscript uses the
+  ingenious code from https://github.com/htmlpreview/htmlpreview.github.com to build and
+  render an example page built from the source repository.
+* There is no guarantee that the linked page will work.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-html-preview.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/381133-github-html-preview) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_HTML_Preview).
+* After installing, try the userscript on one of these pages:
+  * [CoDrops Decorative Letter Animations](https://github.com/codrops/DecorativeLetterAnimations).
+  * [GitHub Dark](https://github.com/StylishThemes/GitHub-Dark).
+
+## Screenshot
+
+![github-html-preview](https://user-images.githubusercontent.com/136959/55271382-dc2d7d80-5279-11e9-81ed-7b6a0f7bd40d.png)
+
+## Change Log
+
+### Version 0.1.0 (2019-03-29)
+
+* Initial commit.

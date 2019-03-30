@@ -10,6 +10,7 @@ A userscript that adds filters that toggle diff & PR files by extension
   * The "&laquo;no-ext&raquo;" filter button toggles all files that do not have an extension. It is only added if such files exist.
   * The "&laquo;dot-files&raquo;" filter button toggles all dot-files (e.g. `.gitignore`, `.gitattributes`, etc). It is only added if such files exist.
   * The "&laquo;renamed&raquo;" filter button toggles all files that have been either renamed or moved; these files may or may not have been edited (added v1.1.0).
+  * The "&laquo;min&raquo;" filter button toggles all min files (e.g. `.min.js`, `.min.css`, etc); It is only added if such files exist (added v2.1.0).
 * Original idea from the [Github Pr Filter](https://github.com/danielhusar/github-pr-filter) extension.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-diff-files-filter.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/26191-github-diff-files-filter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Diff_Files_Filter).
 * After installing, try the userscript on this page: [repo inital commit](https://github.com/Mottie/GitHub-userscripts/commit/eaefd49fcc5fad1c97f6c86ad2dfb39b99f87a50).
@@ -19,6 +20,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 ![github-diff-files-filter](https://cloud.githubusercontent.com/assets/136959/21579359/b9f47c5c-cf70-11e6-9b06-1960ec8949d1.gif)
 
 ## Change Log
+
+### Version 2.1.0 (2019-03-29)
+
+* Add "min" file filter.
 
 ### Version 2.0.2 (2019-02-16)
 

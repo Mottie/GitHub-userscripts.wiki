@@ -11,6 +11,10 @@ A userscript that reveals the header when hovering near the top of the screen
 
 ## Change Log
 
+### Version 0.1.4 (2019-03-29)
+
+* Update header selector.
+
 ### Version 0.1.3 (2019-02-16)
 
 * Update GitHub icon.

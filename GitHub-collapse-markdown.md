@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.2.0 (2019-03-29)
+
+* Ignore empty headers. Closes [issue #79](https://github.com/Mottie/GitHub-userscripts/issues/79).
+
 ### Version 1.1.13 (2019-02-16)
 
 * Update GitHub icon.

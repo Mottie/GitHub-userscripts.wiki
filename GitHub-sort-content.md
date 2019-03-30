@@ -50,6 +50,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 2.0.5 (2019-03-29)
+
+* Update header selector.
+
 ### Version 2.0.4 (2019-02-16)
 
 * Update GitHub icon.

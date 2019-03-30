@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.24 (2019-03-29)
+
+* Update header selector.
+
 ### Version 1.0.23 (2019-02-16)
 
 * Update GitHub icon.
