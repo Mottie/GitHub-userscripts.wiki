@@ -19,6 +19,7 @@ Go to the specific userscript page:
 * [[GitHub download zip]] - Modifies main download link & adds commit download links.
 * [[GitHub files filter]] - Adds filters that toggle the view of repo files by extension.
 * [[GitHub font preview]] - Adds a font file preview.
+* [[GitHub html preview]] - Adds an external link to preview (most) html pages.
 * [[GitHub image preview]] - Preview repository images.
 * [[GitHub issue counts]] - Adds a repo issues count to the user repository & organization page.
 
