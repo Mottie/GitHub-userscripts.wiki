@@ -330,6 +330,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.7 (2019-04-06)
+
+* Update header menu selector & layout.
+
 ### Version 1.1.6 (2019-03-29)
 
 * Update header selector.
