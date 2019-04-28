@@ -22,9 +22,11 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 1.3.2 (2019-04-28)
+### Version 1.3.2 &ndash; 1.3.3 (2019-04-28)
 
 * Fix header alignment.
+* Code Cleanup.
+* Fix clickable toggle area.
 
 ### Version 1.3.1 (2019-03-29)
 
