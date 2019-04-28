@@ -22,8 +22,9 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 1.3.2 &ndash; 1.3.3 (2019-04-28)
+### Version 1.3.2 &ndash; 1.3.4 (2019-04-28)
 
+* Update TOC position due to GitHub design update. See [PR #80](https://github.com/Mottie/GitHub-userscripts/pull/80); thanks [@ottnorml](https://github.com/ottnorml)!
 * Fix header alignment.
 * Code Cleanup.
 * Fix clickable toggle area.
