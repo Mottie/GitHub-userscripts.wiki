@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.2.8 (2019-04-28)
+
+* Fix alignment in new diff layout.
+
 ### Version 1.2.7 (2019-02-17)
 
 * Hide extra `<br>` in code. Fixes [issue #65](https://github.com/Mottie/GitHub-userscripts/issues/65).

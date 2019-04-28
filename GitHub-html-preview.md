@@ -15,6 +15,10 @@ A userscript that adds preview links to HTML files
 
 ## Change Log
 
+### Version 0.1.1 (2019-04-28)
+
+* Fix styling by GitHub-Dark.
+
 ### Version 0.1.0 (2019-03-29)
 
 * Initial commit.
