@@ -24,11 +24,12 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
-### Version 0.2.0 &ndash; 0.2.1 (2019-05-05)
+### Version 0.2.0 &ndash; 0.2.2 (2019-05-05)
 
 * Use non-truncated path. Fixes [issue #81](https://github.com/Mottie/GitHub-userscripts/issues/81).
 * Add release links dropdown. Closes [issue #62](https://github.com/Mottie/GitHub-userscripts/issues/62).
 * Fix message for no releases.
+* Prevent truncated branch name usage. See [issue #81](https://github.com/Mottie/GitHub-userscripts/issues/81).
 
 ### Version 0.1.2 (2019-02-16)
 
