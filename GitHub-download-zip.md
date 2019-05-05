@@ -18,7 +18,7 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Screenshots
 
-![github-download-zip](https://user-images.githubusercontent.com/136959/47278707-a54b9100-d590-11e8-8132-7b990fe19ed5.png)
+![github-download-zip](https://user-images.githubusercontent.com/136959/57196322-85bef900-6f21-11e9-9541-c532a2c352e8.gif)
 
 ![github-download-zip-commits](https://user-images.githubusercontent.com/136959/47278708-a5e42780-d590-11e8-8147-5c0c71568c06.png)
 
