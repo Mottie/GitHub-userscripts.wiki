@@ -11,6 +11,10 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.2.1 (2019-05-05)
+
+* Fix clicking on down arrow & minor code cleanup.
+
 ### Version 0.2.0 (2019-02-23)
 
 * Update using details/summary dropdown. Fixes [issue #78](https://github.com/Mottie/GitHub-userscripts/issues/78).

@@ -24,6 +24,11 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
+### Version 0.2.0 (2019-05-05)
+
+* Use non-truncated path. Fixes [issue #81](https://github.com/Mottie/GitHub-userscripts/issues/81).
+* Add release links dropdown. Closes [issue #62](https://github.com/Mottie/GitHub-userscripts/issues/62).
+
 ### Version 0.1.2 (2019-02-16)
 
 * Fixfor GitHub Download Zip stopped working due to GH changes. See [issue #72](https://github.com/Mottie/GitHub-userscripts/issues/72) & [pull #73](https://github.com/Mottie/GitHub-userscripts/pull/73); thanks [@CollinChaffin](https://github.com/CollinChaffin)!
