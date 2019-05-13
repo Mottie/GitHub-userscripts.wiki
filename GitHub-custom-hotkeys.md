@@ -197,6 +197,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.0.25 (2019-05-12)
+
+* Add "{branch}" and "{commit}". See [PR #82](https://github.com/Mottie/GitHub-userscripts/pull/82); thanks [@dale3h](https://github.com/dale3h)!
+
 ### Version 1.0.24 (2019-03-29)
 
 * Update header selector.
