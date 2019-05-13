@@ -146,6 +146,8 @@ The following placeholders can be used within the hotkey scope &amp; URL.
 | `{issue}`    | Contains the current issue number, if on an issue page.                                    |
 | `{issue+#}` or `{issue-#}` | Gets replaces with the current issue number plus or minus a number.<br>Here are some examples:<ul><li>`{issue+1}` points to the current issue plus one</li><li>`{issue+10}` points to the current issue number plus ten.</li><li>`{issue-1}` points to the current issue minus one.</li></ul> |
 | `{page+#}` or `{page-#}` | Gets replaces the page search parameter with the page plus or minus a number.<br>Here are some examples:<ul><li>`{page+1}` points to the current page plus one</li><li>`{page+10}` points to the current page number plus ten.</li><li>`{page-1}` points to the current page minus one.</li></ul> |
+| `{branch}`   | Contains the currently selected branch (added in v1.0.25)                                 |
+| `{commit}`   | Contains the current commit SHA (added in v1.0.25)                                        |
 
 * If the placeholder data doesn't exist, then the URL is considered invalid and associated hotkeys will not be applied.
 * For example, if a hotkey is in the "All of GitHub..." scope and can not be defined, then the hotkey will not work; e.g. when the browser is set to `http://github.com`, then the `{repo}` placeholder will not be valid and any associated hotkeys will not be active.
@@ -172,7 +174,9 @@ Here is a basic hotkey example (paste this JSON into the code window)
     { "g g": "{repo}/graphs/code-frequency" },
     { "g p": "{repo}/pulse" },
     { "g u": "{user}" },
-    { "g s": "{upstream}" }
+    { "g s": "{upstream}" },
+    { "c m": "{repo}/compare/{branch}...master" },
+    { "c m": "{repo}/compare/{commit}...master" }
   ],
   "{repo}/issues": [
     { "g right": "{issue+1}" },
@@ -191,6 +195,7 @@ Here is a basic hotkey example (paste this JSON into the code window)
 * The second entry `"g p"` is already set by GitHub as a hotkey that goes to the current repository's pull request page. This setting **will** override the original and the key sequence will go to the pulse page instead.
 * `"g u"` points to the owner of the current repo. Use a `{me}` placeholder instead of `{user}` to point to your own profile page.
 * The `"g s"` hotkey example will only work when viewing a forked repository, otherwise the `{upstream}` hotkey sequence will not be active.
+* Using `"c m"` from a commit or branch view will take you to the compare page. Added in v1.0.25; see [PR #82](https://github.com/Mottie/GitHub-userscripts/pull/82) for examples.
 * There are special placeholders in the custom scopes:
   * `{issue+#}` and `{issue-#}` - these placeholders will only work on issue pages, allowing incrementing or decrementing the current issue number. It can not determine if the targeted issue is open or closed.
   * `{page+#}` and `{page-#}` - these placeholders only work when a search query (`?q=`) is active in the current URL. It increments or decrements the result page number.
