@@ -26,6 +26,10 @@ A userscript that adds autocomplete search filters to GitHub
 
 ## Change Log
 
+### Version 1.0.2 (2019-05-19)
+
+* Partially fix GitHub Dark styling. Fixes [issue #83](https://github.com/Mottie/GitHub-userscripts/issues/83).
+
 ### Version 1.0.1 (2019-02-16)
 
 * Update GitHub icon.
