@@ -26,6 +26,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.3.8 (2019-05-23)
+
+* Fix path to GitHub emoji assets. Fixes [issue #84](https://github.com/Mottie/GitHub-userscripts/issues/84).
+
 ### Version 1.3.7 (2019-02-16)
 
 * Update GitHub icon.

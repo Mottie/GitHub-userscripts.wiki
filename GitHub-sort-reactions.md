@@ -28,6 +28,10 @@ A userscript that sorts comments by reaction
 
 ## Change Log
 
+### Version 0.2.11 (2019-05-23)
+
+* Fix path to GitHub emoji assets.
+
 ### Version 0.2.10 (2019-02-16)
 
 * Update GitHub icon.
