@@ -330,6 +330,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.8 (2019-06-02)
+
+* Use new GitHub classes.
+
 ### Version 1.1.7 (2019-04-06)
 
 * Update header menu selector & layout.
