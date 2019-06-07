@@ -22,6 +22,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.2.9 (2019-06-07)
+
+* Update selectors for GitHub changes.
+
 ### Version 1.2.8 (2019-04-28)
 
 * Fix alignment in new diff layout.

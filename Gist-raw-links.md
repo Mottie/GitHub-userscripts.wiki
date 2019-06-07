@@ -11,6 +11,11 @@ Add a button that contains a list of gist raw file links
 
 ## Change Log
 
+### Version 0.2.2 (2019-06-07)
+
+* Update loading icon.
+* Prevent JS error on click.
+
 ### Version 0.2.1 (2019-05-05)
 
 * Fix clicking on down arrow & minor code cleanup.

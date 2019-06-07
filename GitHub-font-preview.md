@@ -5,7 +5,7 @@ A userscript that adds a font file preview
 * [opentype.js](http://opentype.js.org/) is used for font rendering and the preview code has been blatantly copied from the [font inspector](http://opentype.js.org/font-inspector.html) and [glyph inspector](http://opentype.js.org/glyph-inspector.html) demos (Copyright © 2015 Frederik De Bleser; MIT license).
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-font-preview.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/20479-github-font-preview) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Font_Preview).
 * After installing, try the userscript on one of these pages:
-  * [Font-Awesome](https://github.com/FortAwesome/Font-Awesome/tree/master/fonts)
+  * [Font-Awesome](https://github.com/FortAwesome/Font-Awesome/tree/master/webfonts)
   * [material-design-iconic-font](https://github.com/zavoloklom/material-design-iconic-font/tree/master/dist/fonts)
   * [Google fonts](https://github.com/google/fonts)
   * [FontSquirrel fonts](https://github.com/Jolg42/FontSquirrel-Fonts)
@@ -19,6 +19,10 @@ A userscript that adds a font file preview
 ![github-font-preview](https://cloud.githubusercontent.com/assets/136959/15997539/fac278ca-30fa-11e6-8ecf-7e95f5ff9694.gif)
 
 ## Change Log
+
+### Version 1.0.22 (2019-06-07)
+
+* Update selectors for GitHub changes & cleanup.
 
 ### Version 1.0.21 (2019-02-16)
 

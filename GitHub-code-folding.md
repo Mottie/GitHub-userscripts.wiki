@@ -14,6 +14,12 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.1.0 (2019-06-07)
+
+* Updated selectors to match new GitHub class names.
+* Added support for gists.
+* General code cleanup.
+
 ### Version 1.0.18 (2019-02-16)
 
 * Update GitHub icon.

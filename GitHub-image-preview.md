@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 1.2.3 (2019-06-07)
+
+* Update loading icon.
+
 ### Version 1.2.2 (2019-02-16)
 
 * Update GitHub icon.

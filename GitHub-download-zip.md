@@ -24,6 +24,11 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
+### Version 0.2.3 (2019-06-07)
+
+* Update loading icon.
+* Prevent JS error on click.
+
 ### Version 0.2.0 &ndash; 0.2.2 (2019-05-05)
 
 * Use non-truncated path. Fixes [issue #81](https://github.com/Mottie/GitHub-userscripts/issues/81).
