@@ -24,6 +24,10 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 1.2.0 (2019-06-13)
+
+* Allow shift-click only on compare. Fixes [issue #87](https://github.com/Mottie/GitHub-userscripts/issues/87).
+
 ### Version 1.1.4 (2019-02-16)
 
 * Update GitHub icon.
