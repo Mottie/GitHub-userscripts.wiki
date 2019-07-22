@@ -21,6 +21,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 2.1.1 (2019-07-21)
+
+* Fix folders filter; previously would hide mid-path files.
+
 ### Version 2.1.0 (2019-03-29)
 
 * Add "min" file filter.
