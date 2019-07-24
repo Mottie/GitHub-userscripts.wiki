@@ -62,6 +62,20 @@ draw();
 
 ## Change Log
 
+### Version 2.0.0 (2019-07-23)
+
+* Clicking on the color swatch will now open a popup showing the same color in different formats:
+  * Associated named color (if any)
+  * Hex format
+  * RGB and RGBA (if alpha < 1) formats
+  * HSL and HSLA (if alpha < 1) formats
+  * HWB format
+  * CMYK format
+* The swatches can be opened by clicking or through tab navigation and pressing <kbd>Space</kbd> or <kbd>Enter</kbd>
+* Close all swatches by pressing <kbd>Esc</kbd>
+* And it works in any markdown comment preview
+* Completes [issue #95](https://github.com/Mottie/GitHub-userscripts/issues/95) request
+
 ### Version 1.2.5 (2019-02-16)
 
 * Update GitHub icon.
