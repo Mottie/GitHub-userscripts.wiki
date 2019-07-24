@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.2 (2019-07-24)
+
+* Fix text selection in popup. See [issue #95](https://github.com/Mottie/GitHub-userscripts/issues/95).
+
 ### Version 2.0.1 (2019-07-23)
 
 * Fix issue comment submit.
