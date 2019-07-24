@@ -8,7 +8,7 @@ A userscript that adds a color swatch next to the code color definition
 
 ## Screenshot
 
-![github-code-color](https://cloud.githubusercontent.com/assets/136959/13907921/ca60e732-eec6-11e5-8226-80364365ff05.gif)
+![github-code-color](https://github.com/mottie/Github-userscripts/blob/master/images/github-code-colors.gif)
 
 ## Examples
 
