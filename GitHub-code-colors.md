@@ -62,6 +62,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.1 (2019-07-23)
+
+* Fix issue comment submit.
+
 ### Version 2.0.0 (2019-07-23)
 
 * Clicking on the color swatch will now open a popup showing the same color in different formats:
