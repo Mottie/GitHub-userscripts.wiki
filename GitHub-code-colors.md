@@ -66,6 +66,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.3 (2019-07-25)
+
+* Fix horizontal overflow. Closes [issue #96](https://github.com/Mottie/GitHub-userscripts/issues/96).
+
 ### Version 2.0.2 (2019-07-24)
 
 * Fix text selection in popup. See [issue #95](https://github.com/Mottie/GitHub-userscripts/issues/95).
