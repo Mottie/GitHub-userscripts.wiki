@@ -35,6 +35,10 @@ A userscript that adds a color picker to the label color input
 
 ## Change Log
 
+### Version 1.0.7 (2019-07-25)
+
+* Fix popup location.
+
 ### Version 1.0.6 (2019-02-16)
 
 * Update GitHub icon.
