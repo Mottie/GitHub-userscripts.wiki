@@ -66,6 +66,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.4 (2019-07-31)
+
+* Add copy to clipboard buttons to popup.
+
 ### Version 2.0.3 (2019-07-25)
 
 * Fix horizontal overflow. Closes [issue #96](https://github.com/Mottie/GitHub-userscripts/issues/96).
