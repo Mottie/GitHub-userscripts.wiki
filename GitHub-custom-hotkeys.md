@@ -102,6 +102,7 @@ Below the last hotkey block is a `+ Click to add a new hotkey` button to add a n
 
 ### Valid Hotkeys
 
+* Update: Get more details from https://github.com/github/hotkey.
 * Only a sequence of hotkeys will work in GitHub's hotkey module; e.g. `g g` means that the `g` key is pressed &amp; released, then the `g` key is pressed &amp; released again.
 * More than two hotkeys in the sequence is also valid; e.g. `"g 1 2"`.
 * Hotkey combinations (e.g. `ctrl+q`) *can not* be used.
