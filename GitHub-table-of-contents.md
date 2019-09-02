@@ -22,6 +22,15 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.0.0 (2019-09-02)
+
+* Position popup based on window center:
+  * This may cause some issues with previously saved positions, thus the major version bump.
+  * Make sure to reset the position using the hot keys <kbd>g</kbd> + <kbd>r</kbd> (unless you remapped the hotkeys).
+  * Position is maintained even if the window is resized, except for narrower screens.
+  * Closes [issue #102](https://github.com/Mottie/GitHub-userscripts/issues/102).
+  * When the popup is reset, it hugs the right side of the screen, even on resize.
+
 ### Version 1.3.2 &ndash; 1.3.4 (2019-04-28)
 
 * Update TOC position due to GitHub design update. See [PR #80](https://github.com/Mottie/GitHub-userscripts/pull/80); thanks [@ottnorml](https://github.com/ottnorml)!
