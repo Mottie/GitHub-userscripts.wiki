@@ -1,16 +1,18 @@
 A userscript that makes some lists & markdown tables sortable
 
 * This userscript makes the following content sortable; links to some example pages (install the userscript first!):
-  * Any tables inside of markdown - [`https://github.com/:user/:repo`](https://github.com/Mottie/GitHub-userscripts) or [wiki pages](https://github.com/openstyles/stylus/wiki/Stylish-Alternatives).
-  * Repo files table - [`https://github.com/:user/:repo`](https://github.com/Mottie/GitHub-userscripts) (sort content, message or age columns).
-  * Your repos & your teams - [`https://github.com/`](https://github.com/).
-  * Pinned Repos (org & user) - [`https://github.com/:org`](https://github.com/StylishThemes) & [`https://github.com/:user`](https://github.com/Mottie).
-  * Organization repos - [`https://github.com/:org`](https://github.com/jquery) (inline with search input).
-  * Organization people - [`https://github.com/orgs/:org/people`](https://github.com/orgs/jquery/people) (inline with search input).
-  * Organization outside collaborators (own orgs) - `https://github.com/orgs/:org/outside-collaborators`.
-  * Organization teams (own orgs) - `https://github.com/orgs/:org/teams`.
-  * Repo stargazers - [`https://github.com/:user/:repo/stargazers`](https://github.com/Mottie/GitHub-userscripts/stargazers).
-  * Repo watchers - [`https://github.com/:user/:repo/watchers`](https://github.com/Mottie/GitHub-userscripts/watchers).
+  * Markdown tables - on [`https://github.com/(:user|:org)/:repo`](https://github.com/Mottie/GitHub-userscripts) and [https://github.com/(:user|:org)/:repo/wiki](https://github.com/openstyles/stylus/wiki/Stylish-Alternatives) pages
+  * Repo files table - [`https://github.com/(:user|:org)/:repo`](https://github.com/Mottie/GitHub-userscripts) (sort content, message or age columns)
+  * Feed Activity - [`https://github.com`](https://github.com) (recent & all)
+  * Main Sidebar - [`https://github.com`](https://github.com) (Repositories & Your teams)
+  * Pinned Repos - [`https://github.com/:org`](https://github.com/StylishThemes) & [`https://github.com/:user`](https://github.com/Mottie)
+  * Organization repos - [`https://github.com/:org`](https://github.com/jquery) (inline with search input)
+  * Organization people - [`https://github.com/orgs/:org/people`](https://github.com/orgs/jquery/people) (inline with search input)
+  * Organization outside collaborators (own orgs) - `https://github.com/orgs/:org/outside-collaborators`
+  * Organization teams (own orgs) - `https://github.com/orgs/:org/teams`
+  * Organization team repos - https://github.com/orgs/:org/teams/:team/repositories
+  * Organization team members - https://github.com/orgs/:org/teams/:team/members
+  * Organization projects - https://github.com/:org/projects
   * User repos - [`https://github.com/:user?tab=repositories`](https://github.com/Mottie?tab=repositories).
   * User stars - [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars).
   * User Followers:
@@ -22,9 +24,8 @@ A userscript that makes some lists & markdown tables sortable
     * [`https://github.com/:user/following`](https://github.com/sindresorhus/following).
     * [`https://github.com/:user/following/you_know`](https://github.com/sindresorhus/following/you_know).
   * Watching - [`https://github.com/watching`](https://github.com/watching).
-  * Global stars pages (REMOVED; already sortable):
-    * <del>[`https://github.com/stars`](https://github.com/stars)</del>.
-    * <del>[`https://github.com/stars/:user`](https://github.com/stars/sindresorhus)</del>.
+  * Repo stargazers - [`https://github.com/:user/:repo/stargazers`](https://github.com/Mottie/GitHub-userscripts/stargazers).
+  * Repo watchers - [`https://github.com/:user/:repo/watchers`](https://github.com/Mottie/GitHub-userscripts/watchers).
 * The script uses [tinysort](http://tinysort.sjeiti.com/):
   * Therefore, only a ascending or descending sort of the list can be applied.
   * The only way to reset the sort is to reload the page.
@@ -32,23 +33,35 @@ A userscript that makes some lists & markdown tables sortable
 * The sort *only applies to the elements on the current page*; lists that continue on to other pages are not included.
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-sort-content.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/21373-github-sort-content) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Sort_Content).
 
-\* NOTE \* Columns containing dates will not sort as expected because the [tinysort](https://github.com/Sjeiti/TinySort/issues/68) library does not support it natively.
+\* NOTES \*
+
+* In v3.0+, the [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars) and [`https://github.com/watching`](https://github.com/watching) pages sort the content using the repository name, and **not** the owner of the repo.
+* Columns containing dates will not sort as expected because the [tinysort](https://github.com/Sjeiti/TinySort/issues/68) library does not support it natively.
 
 ## Screenshots
 
 Markdown table
 
-![github-sort-content-table](https://cloud.githubusercontent.com/assets/136959/16826529/99bc8b4a-4943-11e6-8c29-b53b2a02a461.gif)
+![github-sort-content-table](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-sort-content-table.gif)
 
 Organization repos/people (only the current page)
 
-![github-sort-content-organization](https://cloud.githubusercontent.com/assets/136959/16826910/11b08b44-4947-11e6-9fcd-2942df889c27.gif)
+![github-sort-content-organization](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-sort-content-organization.gif)
 
 Following/You Know
 
-![github-sort-content-following](https://cloud.githubusercontent.com/assets/136959/17037736/f2adc95c-4f57-11e6-8380-f20a5b38b827.gif)
+![github-sort-content-following](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-sort-content-following.gif)
 
 ## Change Log
+
+### Version 3.0.0 (2019-09-01)
+
+* Rewrite script to ease updating of constantly changing class names & markup; thanks GitHub!
+* Sort indicators have *all* been moved to the left of the sortable block; previously positioned to the right, and adjusted to make room for admin buttons.
+* Add support to team members, team repos, repos & project pages.
+* Changed the [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars) and [`https://github.com/watching`](https://github.com/watching) pages to sort the content using the repository name, and **not** the owner of the repo.
+* Lots of code cleanup.
+* Fixes [issue #99](https://github.com/Mottie/GitHub-userscripts/issues/99).
 
 ### Version 2.0.5 (2019-03-29)
 
