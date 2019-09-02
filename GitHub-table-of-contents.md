@@ -13,7 +13,7 @@ A userscript that adds a table of contents to both readme and wiki pages.
   * Press <kbd>Esc</kbd> to "hide" the TOC in the upper right corner.
   * Press <kbd>g</kbd> + <kbd>t</kbd>, within one second of each other, to toggle the TOC view.
   * Press <kbd>g</kbd> + <kbd>r</kbd>, within one second of each other, to reset the TOC position.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toc.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18344-github-toc) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_TOC).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toc.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18344-github-toc) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Table_of_Contents).
 * Then test it on [this page](https://github.com/sinatra/sinatra).
 
 ## Screenshot
