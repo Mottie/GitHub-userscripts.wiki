@@ -1,7 +1,7 @@
 A userscript that makes some lists & markdown tables sortable
 
 * This userscript makes the following content sortable; links to some example pages (install the userscript first!):
-  * Markdown tables - on [`https://github.com/(:user|:org)/:repo`](https://github.com/Mottie/GitHub-userscripts) and [https://github.com/(:user|:org)/:repo/wiki](https://github.com/openstyles/stylus/wiki/Stylish-Alternatives) pages
+  * Markdown tables - on [`https://github.com/(:user|:org)/:repo`](https://github.com/Mottie/GitHub-userscripts) and [`https://github.com/(:user|:org)/:repo/wiki`](https://github.com/openstyles/stylus/wiki/Stylish-Alternatives) pages
   * Repo files table - [`https://github.com/(:user|:org)/:repo`](https://github.com/Mottie/GitHub-userscripts) (sort content, message or age columns)
   * Feed Activity - [`https://github.com`](https://github.com) (recent & all)
   * Main Sidebar - [`https://github.com`](https://github.com) (Repositories & Your teams)
@@ -10,9 +10,9 @@ A userscript that makes some lists & markdown tables sortable
   * Organization people - [`https://github.com/orgs/:org/people`](https://github.com/orgs/jquery/people) (inline with search input)
   * Organization outside collaborators (own orgs) - `https://github.com/orgs/:org/outside-collaborators`
   * Organization teams (own orgs) - `https://github.com/orgs/:org/teams`
-  * Organization team repos - https://github.com/orgs/:org/teams/:team/repositories
-  * Organization team members - https://github.com/orgs/:org/teams/:team/members
-  * Organization projects - https://github.com/:org/projects
+  * Organization team repos - `https://github.com/orgs/:org/teams/:team/repositories`
+  * Organization team members - `https://github.com/orgs/:org/teams/:team/members`
+  * Organization projects - `https://github.com/:org/projects`
   * User repos - [`https://github.com/:user?tab=repositories`](https://github.com/Mottie?tab=repositories).
   * User stars - [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars).
   * User Followers:
