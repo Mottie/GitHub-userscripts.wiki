@@ -54,6 +54,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 3.0.1 (2019-09-22)
+
+* Prevent adding duplicate thead.
+
 ### Version 3.0.0 (2019-09-01)
 
 * Rewrite script to ease updating of constantly changing class names & markup; thanks GitHub!

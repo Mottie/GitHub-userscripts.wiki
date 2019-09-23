@@ -69,6 +69,7 @@ draw();
 ### Version 2.0.4 (2019-07-31)
 
 * Add copy to clipboard buttons to popup.
+* Fix linting issue.
 
 ### Version 2.0.3 (2019-07-25)
 

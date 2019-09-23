@@ -26,6 +26,12 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 2.0.0 (2019-09-22)
+
+* Change toggle button.
+* Fix image preview interaction.
+* Add <kbd>Ctrl</kbd> + click for single filter. See [issue #97](https://github.com/Mottie/GitHub-userscripts/issues/97).
+
 ### Version 1.1.8 (2019-02-17)
 
 * Filters work after using go back. Fixes [issue #77](https://github.com/Mottie/GitHub-userscripts/issues/77).
