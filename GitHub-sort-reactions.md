@@ -28,9 +28,10 @@ A userscript that sorts comments by reaction
 
 ## Change Log
 
-### Version 0.2.12 (2019-09-26)
+### Version 0.2.12 &ndash; 0.2.13 (2019-09-26)
 
 * Move block back under original comment.
+* Style tweaks.
 
 ### Version 0.2.11 (2019-05-23)
 
