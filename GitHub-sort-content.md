@@ -54,6 +54,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 3.0.2 (2019-11-10)
+
+* Update selectors. Fixes [issue #104](https://github.com/Mottie/GitHub-userscripts/issues/104).
+
 ### Version 3.0.1 (2019-09-22)
 
 * Prevent adding duplicate thead.
