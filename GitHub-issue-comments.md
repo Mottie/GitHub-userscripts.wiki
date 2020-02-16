@@ -26,7 +26,7 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
-### Version 1.4.0 (2020-02-16)
+### Version 1.4.0 &amp; 1.4.1 (2020-02-16)
 
 * Updated selectors (timeline classes changed).
 * Add "Mentioned" menu item.
@@ -34,6 +34,8 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 * Fix last comment avatar not being included.
 * General code cleanup.
 * See [issue #105](https://github.com/Mottie/GitHub-userscripts/issues/105).
+* Fix reaction feature.
+* Only force display of existing reactions. See [issue #84](https://github.com/Mottie/GitHub-userscripts/issues/84).
 
 ### Version 1.3.8 (2019-05-23)
 
