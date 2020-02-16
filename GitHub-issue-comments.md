@@ -33,6 +33,7 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 * Add "Resolved" menu item.
 * Fix last comment avatar not being included.
 * General code cleanup.
+* See [issue #105](https://github.com/Mottie/GitHub-userscripts/issues/105).
 
 ### Version 1.3.8 (2019-05-23)
 
