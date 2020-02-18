@@ -6,7 +6,12 @@ A userscript that adds a popup menu that allows toggling comments
 * Toggle comments from specific users by clicking on their avatar in the popup menu.
 * Menu items that do not have content to hide will appear darker, except for the "Hide +1s" menu item (added v1.0.12).
 * All menu settings are saved except for specific user that have their comments hidden.
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-comments.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18503-github-toggle-issue-comments) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Toggle_Issue_Comments).
+* In v1.4.2, there are new/updated review entries:
+  - `Reviews (All)` - hides _all_ reviews. This also includes review requests, approvals and change requests.
+  - `Reviews (Outdated)` - hides only outdated reviews; but may include current reviews depending on the wrapper.
+  - `Reviews (Resolved)` - hides only resolved reviews, which usually means they are outdated. Also may include other reviews depending on the grouping.
+  - `Reviews (Current)` - hides only current reviews; but again it may include other review types.
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-issue-comments.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/18503-github-toggle-issue-comments) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Issue_Comments).
 
 ## Screenshot
 
