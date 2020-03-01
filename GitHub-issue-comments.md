@@ -31,11 +31,16 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.4.3 (2020-02-29)
+
+* Use correct function name to fix hide plus 1 & reactions.
+* Fix redefined variable.
+
 ### Version 1.4.2 (2020-02-18)
 
 * Code cleanup
 * Fixes for PR comments: commits, reviews, resolved, merged & integrations.
-* Fixe +1 comments display. See [issue #84](https://github.com/Mottie/GitHub-userscripts/issues/84). 
+* Fix +1 comments display. See [issue #84](https://github.com/Mottie/GitHub-userscripts/issues/84). 
 
 ### Version 1.4.0 &amp; 1.4.1 (2020-02-16)
 
