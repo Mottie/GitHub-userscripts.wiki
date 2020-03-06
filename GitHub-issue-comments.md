@@ -31,6 +31,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.4.4 (2020-03-06)
+
+* Add Jenkins auto-merge & inactive deployments.
+
 ### Version 1.4.3 (2020-02-29)
 
 * Use correct function name to fix hide plus 1 & reactions.
