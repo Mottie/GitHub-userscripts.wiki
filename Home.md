@@ -22,6 +22,7 @@ Go to the specific userscript page:
 * [[GitHub html preview]] - Adds an external link to preview (most) html pages.
 * [[GitHub image preview]] - Preview repository images.
 * [[GitHub issue counts]] - Adds a repo issues count to the user repository & organization page.
+* [[GitHub update fork]] - Adds a link to update your fork.
 
 ## Code
 
@@ -37,19 +38,16 @@ Go to the specific userscript page:
 * [[GitHub indent comments]] - Allows you to indent & outdent blocks in the comment editor.
 * [[GitHub issue add details]] - Adds a button to insert a details block into comments.
 * [[GitHub issue comments]] - Adds a popup menu that allows toggling comments &amp; events.
-* [[GitHub issue highlighter]] - (**Deprecated**) Add a border highlight to the linked-to comment.
-* [[GitHub issue show status]] - (**Deprecated**) Adds an obvious indicator showing if an issue or pull request is open or closed.
+or closed.
 * [[GitHub label color picker]] - Adds a color picker to the label color input.
 * [[GitHub rtl comments]] - Adds a button to insert RTL text blocks in comments.
 * [[GitHub sort reactions]] - Adds a block of reaction buttons that sorts comments by reaction count.
 
 ## Diff
 
-* [[GitHub diff expander]] - (**Deprecated**) More ways to expand diff code.
 * [[GitHub diff filename]] - Highlight filename & permission alterations.
 * [[GitHub diff files filter]] - Adds filters that toggle diff & PR files by extension.
 * [[GitHub diff links]] - Adds links to diff and pull request headers to jump back & forth between files.
-* [[GitHub remove diff signs]] - (**Deprecated**) Remove the "+" and "-" from code diffs.
 * [[GitHub toggle diff comments]] - Toggles diff/PR and commit comments.
 
 ## Miscellaneous
@@ -66,3 +64,10 @@ Go to the specific userscript page:
 ## Informational
 
 * [[How to work with dynamically loaded content on GitHub|How to]].
+
+## Deprecated
+
+* [[GitHub diff expander]] - More ways to expand diff code.
+* [[GitHub issue highlighter]] - Add a border highlight to the linked-to comment.
+* [[GitHub issue show status]] - Adds an obvious indicator showing if an issue or pull request is open 
+* [[GitHub remove diff signs]] - Remove the "+" and "-" from code diffs.
