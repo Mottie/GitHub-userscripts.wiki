@@ -26,6 +26,10 @@ A userscript that adds filters that toggle the view of repo files by extension
 
 ## Change Log
 
+### Version 2.0.1 (2020-03-24)
+
+* Fix filter block location selector.
+
 ### Version 2.0.0 (2019-09-22)
 
 * Change toggle button.

@@ -104,7 +104,7 @@ Below the last hotkey block is a `+ Click to add a new hotkey` button to add a n
 
 * **Update**: Get more details from https://github.com/github/hotkey.
   * Multiple hotkeys are separated by a `,`.
-  * Key combinations are separated by a `+`
+  * Key combinations are separated by a `+`, e.g. `Control+q,Meta+q`
   * Key sequences are separated by a space; e.g. `g g` means that the `g` key is pressed &amp; released, then the `g` key is pressed &amp; released again.
 * More than two hotkeys in the sequence is also valid; e.g. `"g 1 2"`.
 * Hotkey combinations (e.g. `Control+q`) can be used. Modifier key names are named on their [`key` value](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key/Key_Values).
