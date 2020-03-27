@@ -24,6 +24,12 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Change Log
 
+### Version 0.2.5 (2020-03-27)
+
+* Fixed section alignment.
+* Fixed error & no results handling.
+* Included zip & tarball in results.
+
 ### Version 0.2.4 (2019-10-19)
 
 * Stop wrap on commits page.
