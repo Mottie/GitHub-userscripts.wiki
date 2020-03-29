@@ -11,7 +11,7 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 
 ## Screenshot
 
-![hotkey-settings](https://cloud.githubusercontent.com/assets/136959/14413597/63a1fe1c-ff44-11e5-9697-fdfaa85b4fcd.png)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-settings.png)
 
 ## Setup
 
@@ -20,11 +20,11 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 * Open the settings panel by pressing "F1" (default setting). Feel free to change this hotkey as desired.
 * Or, click on your avatar and select "GitHub Hotkey Settings".
 
-   ![2016-07-22 07_05_01-github custom hotkeys mottie_github-userscripts wiki](https://cloud.githubusercontent.com/assets/136959/17056714/c61b1902-4fda-11e6-9136-d8cd5ef22ead.png)
+   ![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-menu.png)
 
 ### Panel Elements
 
-![hotkey-panel-elements](https://cloud.githubusercontent.com/assets/136959/14413480/1be69c48-ff41-11e5-9757-2b55d057095e.png)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-panel-elements.png)
 
 #### Header
 
@@ -74,7 +74,7 @@ Below the last hotkey block is a `+ Click to add a new hotkey` button to add a n
 
 ### Add or edit JSON
 
-![hotkeys-code](https://cloud.githubusercontent.com/assets/136959/14413602/82bede96-ff44-11e5-8536-01b44c577f81.png)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-code.png)
 
 * In the hotkey settings panel header is a code (`{}`) button which will toggle the view of a textarea that contains the current hotkey settings in JSON format.
 * Copy this JSON to other computers to transfer your desired settings quickly and easily.

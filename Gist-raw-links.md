@@ -7,7 +7,7 @@ Add a button that contains a list of gist raw file links
 
 ## Screenshot
 
-[[https://github.com/Mottie/GitHub-userscripts/blob/master/images/gist-raw-links.gif|alt=raw-links]]
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/gist-raw-links.gif)
 
 ## Change Log
 

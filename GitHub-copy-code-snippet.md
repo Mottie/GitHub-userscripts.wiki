@@ -7,7 +7,7 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Screenshot
 
-![](https://user-images.githubusercontent.com/136959/34900403-59897efc-f7c5-11e7-8a38-57bec1295305.gif)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-copy-code-snippet.gif)
 
 ## Change Log
 

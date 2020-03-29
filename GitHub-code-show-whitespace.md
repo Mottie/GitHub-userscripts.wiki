@@ -12,13 +12,11 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ### File view
 
-![](https://cloud.githubusercontent.com/assets/136959/24334598/8e2f7a9a-1232-11e7-8550-90239387e5ab.gif)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-show-whitespace.gif)
 
-### Diff view <sup>&dagger;</sup>
+### Diff view
 
-![](https://cloud.githubusercontent.com/assets/136959/24334599/9868280e-1232-11e7-875a-1c3caa23db7c.gif)
-
-&dagger; <del>A leading space, + or - is added to every line by GitHub</del>. Use the [[GitHub remove diff signs]] script to remove them.
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-show-whitespace-diff.gif)
 
 ## Change Log
 

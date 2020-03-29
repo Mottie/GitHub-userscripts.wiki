@@ -12,7 +12,7 @@ A userscript that adds a color swatch next to the code color definition
 
 ## Screenshot
 
-![github-code-color](https://github.com/mottie/Github-userscripts/blob/master/images/github-code-colors.gif)
+![github-code-color](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-colors.gif)
 
 ## Examples
 

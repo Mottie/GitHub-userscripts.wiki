@@ -22,9 +22,9 @@ A userscript adds download links so that downloaded filenames include the SHA
 
 ## Screenshots
 
-![github-download-zip](https://user-images.githubusercontent.com/136959/57196322-85bef900-6f21-11e9-9541-c532a2c352e8.gif)
+![github-download-zip](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-download-zip.gif)
 
-![github-download-zip-commits](https://user-images.githubusercontent.com/136959/47278708-a5e42780-d590-11e8-8147-5c0c71568c06.png)
+![github-download-zip-commits](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-download-zip-commits.png)
 
 ## Change Log
 

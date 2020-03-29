@@ -8,11 +8,11 @@ A userscript that adds link buttons to a gist to open it on [dabblet.com](http:/
 
 ### Specific Gist page:
 
-![page](https://cloud.githubusercontent.com/assets/136959/14035422/0f1f0362-f1fc-11e5-8387-c58a44947e43.jpg)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/gist-to-dabblet-gist-page.jpg)
 
 ### All Gists page:
 
-![list](https://cloud.githubusercontent.com/assets/136959/14035421/0f0f9738-f1fc-11e5-80cf-2b2c2d7caa38.jpg)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/gist-to-dabblet-list.jpg)
 
 ## Change Log
 

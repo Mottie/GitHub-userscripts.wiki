@@ -16,11 +16,11 @@ A userscript that allows you to add one or more vertical guidelines to the code
 
 ### Repo file
 
-![github-code-guides](https://cloud.githubusercontent.com/assets/136959/24922326/88c3b778-1eb3-11e7-902a-afa73ad52b42.png)
+![github-code-guides](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-guides.png)
 
 ### Diff
 
-![github-code-guides-diff](https://cloud.githubusercontent.com/assets/136959/24922280/66f78c14-1eb3-11e7-863b-1cc29ae76ac8.gif)
+![github-code-guides-diff](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-guides-diff.gif)
 
 \* The misaligned guides inside the expanded content still align with the set position.
 

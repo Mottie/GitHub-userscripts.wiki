@@ -17,7 +17,7 @@ A userscript that adds a header that can toggle long code and quote blocks in co
 
 ## Screenshot
 
-![github-collapse-in-comment](https://cloud.githubusercontent.com/assets/136959/16365968/71ebeeac-3bd4-11e6-970f-b7616347e440.gif)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-collapse-in-comment.gif)
 
 ## Change Log
 

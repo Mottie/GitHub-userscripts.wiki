@@ -10,7 +10,7 @@ A userscript that adds code folding to GitHub files
 
 ## Screenshot
 
-![github-code-folding](https://cloud.githubusercontent.com/assets/136959/21536006/91af71b4-cd42-11e6-97a5-df8228c2efe1.gif)
+![github-code-folding](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-code-folding.gif)
 
 ## Change Log
 

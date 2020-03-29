@@ -23,9 +23,9 @@ A userscript that collapses markdown headers
 
 ## Screenshot
 
-![github-collapse-markdown-settings](https://cloud.githubusercontent.com/assets/136959/16364465/f204aad4-3bac-11e6-9d48-7ae03fa19ee6.png)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-collapse-markdown-settings.png)
 
-![github-collapse-markdown](https://cloud.githubusercontent.com/assets/136959/16364748/34f5d776-3bb4-11e6-84c7-a00f2817f80a.gif)
+![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-collapse-markdown.gif)
 
 ## Example
 
