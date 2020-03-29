@@ -14,6 +14,7 @@ A userscript that adds "unknown license" message in repos with no license set
 
 ## Change Log
 
-### Version 0.1.0 (2020-03-29)
+### Version 0.1.0 & 0.1.1 (2020-03-29)
 
-* Initial commit
+* Initial commit.
+* Fix JS error.
