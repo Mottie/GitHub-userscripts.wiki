@@ -6,7 +6,7 @@ A userscript that adds "unknown license" message in repos with no license set
   * A license icon (yellow)
   * "unknown license" text (yellow)
  * Idea from: https://github.com/isaacs/github/issues/1528
-* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-unknown-license.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/398945-github-unknown-license) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Unknown_License).
+* Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-unknown-license.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/398945-github-unknown-license) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_unknown_license).
 
 ## Screenshot
 
