@@ -38,8 +38,8 @@ Go to the specific userscript page:
 * [[GitHub indent comments]] - Allows you to indent & outdent blocks in the comment editor.
 * [[GitHub issue add details]] - Adds a button to insert a details block into comments.
 * [[GitHub issue comments]] - Adds a popup menu that allows toggling comments &amp; events.
-or closed.
 * [[GitHub label color picker]] - Adds a color picker to the label color input.
+* [[GitHub mentioned links]] - Adds a sidebar section with all mentioned links.
 * [[GitHub rtl comments]] - Adds a button to insert RTL text blocks in comments.
 * [[GitHub sort reactions]] - Adds a block of reaction buttons that sorts comments by reaction count.
 
