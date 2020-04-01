@@ -159,6 +159,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.13 (2020-04-01)
+
+* Restore diff +/- markers.
+
 ### Version 1.1.12 (2020-03-24)
 
 * Realign & stop interference with GitHub-Dark.
