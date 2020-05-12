@@ -14,6 +14,11 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.1.1 (2020-05-12)
+
+* Improve arrow transition. See [PR #111](https://github.com/Mottie/GitHub-userscripts/pull/111); thanks [@yuezk](https://github.com/yuezk)!
+* Reduce arrow container width.
+
 ### Version 1.1.0 (2019-06-07)
 
 * Updated selectors to match new GitHub class names.
