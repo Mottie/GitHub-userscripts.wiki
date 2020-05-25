@@ -28,6 +28,10 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
+### Version 0.2.0 (2020-05-25)
+
+* Rewrite using new selectors. Fixes [issue #109](https://github.com/Mottie/GitHub-userscripts/issues/109).
+
 ### Version 0.1.8 (2019-02-16)
 
 * Update GitHub icon.
