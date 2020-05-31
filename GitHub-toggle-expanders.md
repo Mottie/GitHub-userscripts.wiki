@@ -4,7 +4,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
 * Toggle expanders (`…`)
   * Click to toggle a single expander as normally.
   * Use <kbd>Shift</kbd> + Click on an expander to toggle all expanders within a date block (**New behavior in v2.0.0**)
-  * Use (<kbd>Ctrl</kbd> or <kbd>&#x2318;</kbd>) + <kbd>Shift</kbd> + Click on an expander to toggle *all visible* expanders on the page (**New behavior in v2.0.0**).
+  * Use (<kbd>Ctrl</kbd> or <kbd>&#x2318;</kbd>) + <kbd>Shift</kbd> + Click on an expander to toggle *all* expanders on the page (**New behavior in v2.0.0**).
   * Example page: https://github.com/torvalds/linux/commits/master (<kbd>Shift</kbd> + click on a commit title ellipsis).
 * Resolved <del>Outdated</del> reviews (added v1.1.0; updated v2.0.0)
   * Click to toggle the resolved review as normally.
@@ -14,7 +14,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
 * Click [this link](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/github-toggle-expanders.user.js) to install from GitHub; or, install from [GreasyFork](https://greasyfork.org/en/scripts/23303-github-toggle-expanders) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/GitHub_Toggle_Expanders).
 * Compare pages
   * Click to toggle a single expander as normally.
-  * Use <kbd>Shift</kbd> + Click on an expander to toggle *all visible* expanders on the page.
+  * Use <kbd>Shift</kbd> + Click on an expander to toggle *all* expanders on the page.
   * In this case, adding the <kbd>Ctrl</kbd> key does not change the behavior. [As requested](https://github.com/Mottie/GitHub-userscripts/issues/87).
 
 ## Screenshot
