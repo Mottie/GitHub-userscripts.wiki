@@ -15,15 +15,10 @@ A userscript that makes some lists & markdown tables sortable
   * Organization projects - `https://github.com/:org/projects`
   * User repos - [`https://github.com/:user?tab=repositories`](https://github.com/Mottie?tab=repositories).
   * User stars - [`https://github.com/:user?tab=stars`](https://github.com/Mottie?tab=stars).
-  * User Followers:
-    * [`https://github.com/:user?tab=followers`](https://github.com/Mottie?tab=followers).
-    * [`https://github.com/:user/followers`](https://github.com/sindresorhus/followers).
-    * [`https://github.com/:user/followers/you_know`](https://github.com/sindresorhus/followers/you_know).
-  * User Following:
-    * [`https://github.com/:user?tab=following`](https://github.com/Mottie?tab=following).
-    * [`https://github.com/:user/following`](https://github.com/sindresorhus/following).
-    * [`https://github.com/:user/following/you_know`](https://github.com/sindresorhus/following/you_know).
+  * User Followers - [`https://github.com/:user?tab=followers`](https://github.com/Mottie?tab=followers).
+  * User Following - [`https://github.com/:user?tab=following`](https://github.com/Mottie?tab=following).
   * Watching - [`https://github.com/watching`](https://github.com/watching).
+  * Subscriptions - [`https://github.com/notifications/subscriptions`](https://github.com/notifications/subscriptions).
   * Repo stargazers - [`https://github.com/:user/:repo/stargazers`](https://github.com/Mottie/GitHub-userscripts/stargazers).
   * Repo watchers - [`https://github.com/:user/:repo/watchers`](https://github.com/Mottie/GitHub-userscripts/watchers).
 * The script uses [tinysort](http://tinysort.sjeiti.com/):
@@ -53,6 +48,16 @@ Following/You Know
 ![github-sort-content-following](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-sort-content-following.gif)
 
 ## Change Log
+
+### Version 3.1.0 (2020-07-11)
+
+* Updated tinysort.
+* Update repo files - GitHub changed the table into divs.
+* Removed `https://github.com/:user/followers`, `https://github.com/:user/followers/you_know`,
+  `https://github.com/:user/following` and `https://github.com/:user/following/you_know` because
+  paths were completely removed
+* Added `https://github.com/notifications/subscriptions`.
+* Switched to use `aria-sort` attribute vs class name of sort direction.
 
 ### Version 3.0.2 (2019-11-10)
 

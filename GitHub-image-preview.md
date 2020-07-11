@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.0 (2020-07-11)
+
+* Update to match repo files grid.
+
 ### Version 1.2.4 (2019-09-22)
 
 * Remove console error & cleanup.

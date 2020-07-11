@@ -159,6 +159,10 @@ Resulting CSS (see the Guidelines section above to see why these values are used
 
 ## Change Log
 
+### Version 1.1.14 (2020-07-11)
+
+* Restore guides.
+
 ### Version 1.1.13 (2020-04-01)
 
 * Restore diff +/- markers.

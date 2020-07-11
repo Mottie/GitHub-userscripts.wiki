@@ -21,6 +21,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 2.1.2 (2020-07-11)
+
+* Update selectors. Fixes [issue #113](https://github.com/Mottie/GitHub-userscripts/issues/113).
+
 ### Version 2.1.1 (2019-07-21)
 
 * Fix folders filter; previously would hide mid-path files.
