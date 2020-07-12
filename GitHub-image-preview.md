@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.1 (2020-07-12)
+
+* Fix preview target. Closes [issue #116](https://github.com/Mottie/GitHub-userscripts/issues/116)
+
 ### Version 2.0.0 (2020-07-11)
 
 * Update to match repo files grid.
