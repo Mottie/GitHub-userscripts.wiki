@@ -12,6 +12,11 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.2 (2020-07-13)
+
+* Remove optional chaining.
+* Fix non-image alignment.
+
 ### Version 2.0.1 (2020-07-12)
 
 * Fix preview target. Closes [issue #116](https://github.com/Mottie/GitHub-userscripts/issues/116)
