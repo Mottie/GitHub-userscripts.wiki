@@ -22,6 +22,14 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.0.2 (2020-07-16)
+
+* Fix Google translate broken links. Closes [issue #117](https://github.com/Mottie/GitHub-userscripts/issues/117).
+
+### Version 2.0.1 (2019-09-05)
+
+* Fix title update DOM target. See [issue #102](https://github.com/Mottie/GitHub-userscripts/issues/102).
+
 ### Version 2.0.0 (2019-09-02)
 
 * Position popup based on window center:
