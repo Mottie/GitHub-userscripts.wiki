@@ -22,6 +22,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.0.3 (2020-07-23)
+
+* Double-click header to toggle. Closes [issue #118](https://github.com/Mottie/GitHub-userscripts/issues/118).
+
 ### Version 2.0.2 (2020-07-16)
 
 * Fix Google translate broken links. Closes [issue #117](https://github.com/Mottie/GitHub-userscripts/issues/117).
