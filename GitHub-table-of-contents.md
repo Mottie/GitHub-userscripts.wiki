@@ -1,5 +1,6 @@
 A userscript that adds a table of contents to both readme and wiki pages.
 
+* NOTE: When **updating to v2.0+**, you may have to reset the popup (<kbd>g</kbd> + <kbd>r</kbd>) as the positioning method has changed.
 * A draggable popup window is automatically added when rendered markdown is detected; there must be at least **three anchors** before the TOC is created.
 * The TOC will refresh while switching between pages, and previewing markdown changes.
 * **Move (drag-and-drop)**: Click and hold on the header to move the TOC window. If it gets moved and you can't get it back, use the keyboard shortcut to reset the position.
@@ -26,9 +27,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 2.0.3 (2020-07-23)
+### Version 2.0.3 &amp; 2.0.4 (2020-07-23)
 
 * Double-click header to toggle. Closes [issue #118](https://github.com/Mottie/GitHub-userscripts/issues/118).
+* Hide on header double-click (fix).
 
 ### Version 2.0.2 (2020-07-16)
 
