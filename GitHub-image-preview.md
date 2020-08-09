@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.3 (2020-08-08)
+
+* Prevent JS error.
+
 ### Version 2.0.2 (2020-07-13)
 
 * Remove optional chaining.

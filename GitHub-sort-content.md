@@ -49,6 +49,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 3.1.1 (2020-08-08)
+
+* Fix JS error.
+
 ### Version 3.1.0 (2020-07-11)
 
 * Updated tinysort.

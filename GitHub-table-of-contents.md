@@ -27,7 +27,11 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 2.0.3 &amp; 2.0.4 (2020-07-23)
+### Version 2.0.5 (2020-08-08)
+
+* Don't include sidebar headers. Closes [issue #124](https://github.com/Mottie/GitHub-userscripts/issues/124).
+
+### Version 2.0.3 &ndash; 2.0.4 (2020-07-23)
 
 * Double-click header to toggle. Closes [issue #118](https://github.com/Mottie/GitHub-userscripts/issues/118).
 * Hide on header double-click (fix).

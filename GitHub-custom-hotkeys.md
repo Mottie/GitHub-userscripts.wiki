@@ -1,5 +1,6 @@
 A userscript that allows you to add custom GitHub keyboard hotkeys
 
+* New in version 1.1.0: Added a checkbox to each hotkey, checking it will open the hotkey page in a new browser tab.
 * Keyboard shortcuts are added using GitHub's "hotkey" method.
 * A hotkey will not execute any code, it is set up to only be associated with a URL.
 * Custom hotkeys in this userscript can be scoped to specific GitHub URLs so they only work on those pages.
@@ -44,7 +45,7 @@ Below the last scope block is a `+ Click to add a new scope` button to add a new
 #### Hotkey block
 
 Each hotkey block contains:
-* A hotkey &amp; URL input.
+* A hotkey, URL input &amp; new tab checkbox.
 * A delete (`x`) button to the right of the inputs will remove the hotkey block.
 
 Below the last hotkey block is a `+ Click to add a new hotkey` button to add a new hotkey block.
@@ -176,7 +177,7 @@ Here is a basic hotkey example (paste this JSON into the code window)
     { "f1" : "#hotkey-settings" },
     { "g g": "{repo}/graphs/code-frequency" },
     { "g p": "{repo}/pulse" },
-    { "g u": "{user}" },
+    { "g u": [ "{user}", true ] },
     { "g s": "{upstream}" },
     { "c m": "{repo}/compare/{branch}...master" },
     { "c m": "{repo}/compare/{commit}...master" }
@@ -196,7 +197,11 @@ Here is a basic hotkey example (paste this JSON into the code window)
 * The "f1" entry opens the hotkeys settings panel for this userscript; alternatively, click on your avatar in the upper right corner and select "GitHub Hotkey Settings".
 * The first entry `"g g"` is the sequence of <kbd>g</kbd> followed by another <kbd>g</kbd> key pressed and released separately. Use a space between key definitions if more than one hotkey is added.
 * The second entry `"g p"` is already set by GitHub as a hotkey that goes to the current repository's pull request page. This setting **will** override the original and the key sequence will go to the pulse page instead.
-* `"g u"` points to the owner of the current repo. Use a `{me}` placeholder instead of `{user}` to point to your own profile page.
+* `"g u"`
+  * **UPDATED in v1.1.0** this entry includes an array.
+  * The first array value points to the owner of the current repo. Use a `{me}` placeholder instead of `{user}` to point to your own profile page.
+  * The second value of the array will _always_ be `true`; this indicated that the hotkey will open a new tab.
+  * If the hotkey does not open in a new browser tab, then the entry will not be an array.
 * The `"g s"` hotkey example will only work when viewing a forked repository, otherwise the `{upstream}` hotkey sequence will not be active.
 * Using `"c m"` from a commit or branch view will take you to the compare page. Added in v1.0.25; see [PR #82](https://github.com/Mottie/GitHub-userscripts/pull/82) for examples.
 * There are special placeholders in the custom scopes:
@@ -204,6 +209,15 @@ Here is a basic hotkey example (paste this JSON into the code window)
   * `{page+#}` and `{page-#}` - these placeholders only work when a search query (`?q=`) is active in the current URL. It increments or decrements the result page number.
 
 ## Change Log
+
+### Version 1.1.0 (2020-08-08)
+
+* General code cleanup & improved accessibility.
+* Updated UI to show "Hotkey" & "URL" in a tooltip, not inline text.
+* Add new tab checkbox
+  * When checked, using the hotkey will open page in a new browser tab.
+  * Closes [issue #123](https://github.com/Mottie/GitHub-userscripts/issues/123).
+  * This change is backwards compatible with existing saved JSON, but the updated JSON will not work in older versions of this userscript.
 
 ### Version 1.0.25 (2019-05-12)
 
