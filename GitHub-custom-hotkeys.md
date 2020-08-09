@@ -12,7 +12,7 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 
 ## Screenshot
 
-![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-settings.png)
+<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-settings.png" width="400" />
 
 ## Setup
 
@@ -25,7 +25,7 @@ A userscript that allows you to add custom GitHub keyboard hotkeys
 
 ### Panel Elements
 
-![](https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-panel-elements.png)
+<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-hotkeys-panel-elements.png" width="400" />
 
 #### Header
 
