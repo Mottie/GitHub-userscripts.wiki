@@ -210,6 +210,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.1.1 (2020-08-10)
+
+* Fix JS error. Closes [issue #125](https://github.com/Mottie/GitHub-userscripts/issues/125).
+
 ### Version 1.1.0 (2020-08-08)
 
 * General code cleanup & improved accessibility.
