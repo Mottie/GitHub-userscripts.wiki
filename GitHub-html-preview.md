@@ -11,9 +11,14 @@ A userscript that adds preview links to HTML files
 
 ## Screenshot
 
-![github-html-preview](https://user-images.githubusercontent.com/136959/55271382-dc2d7d80-5279-11e9-81ed-7b6a0f7bd40d.png)
+![github-html-preview](https://github.com/Mottie/GitHub-userscripts/blob/main/images/github-html-preview.png)
 
 ## Change Log
+
+### Version 1.0.0 (2020-09-08)
+
+* Update selectors. See [PR #126](https://github.com/Mottie/GitHub-userscripts/pull/126); thanks [@dotiful](https://github.com/dotiful)!
+* Include utils & other tweaks.
 
 ### Version 0.1.1 (2019-04-28)
 
