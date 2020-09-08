@@ -11,7 +11,7 @@ A userscript that adds preview links to HTML files
 
 ## Screenshot
 
-![github-html-preview](https://github.com/Mottie/GitHub-userscripts/blob/main/images/github-html-preview.png)
+![github-html-preview](https://github.com/Mottie/GitHub-userscripts/blob/master/images/github-html-preview.png)
 
 ## Change Log
 
