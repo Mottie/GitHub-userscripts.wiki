@@ -28,6 +28,11 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
+### Version 0.3.0 (2020-09-29)
+
+* Update selectors. Closes [issue #122](https://github.com/Mottie/GitHub-userscripts/issues/122).
+* Don't hide open editors. See [issue #121](https://github.com/Mottie/GitHub-userscripts/issues/121).
+
 ### Version 0.2.0 (2020-05-25)
 
 * Rewrite using new selectors. Fixes [issue #109](https://github.com/Mottie/GitHub-userscripts/issues/109).
