@@ -17,6 +17,10 @@ Target page (example)
 
 ## Change Log
 
+### Version 0.2.0 (2020-10-01)
+
+* Update selectors.
+
 ### Version 0.1.1 (2020-03-19)
 
 * Add missing meta urls.
