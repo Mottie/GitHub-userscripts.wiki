@@ -15,6 +15,11 @@ A userscript that adds preview links to HTML files
 
 ## Change Log
 
+### Version 1.0.1 (2020-10-22)
+
+* Fix the bowser warnings about dangerous & deceptive content
+* Fix the open link display when html's name is too long,it wiil be hidden. See [PR #129](https://github.com/Mottie/GitHub-userscripts/pull/129); thanks [@Democookie](https://github.com/Democookie)!
+
 ### Version 1.0.0 (2020-09-08)
 
 * Update selectors. See [PR #126](https://github.com/Mottie/GitHub-userscripts/pull/126); thanks [@dotiful](https://github.com/dotiful)!
