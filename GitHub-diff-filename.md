@@ -10,6 +10,10 @@ A userscript that highlights filename & permission alterations
 
 ## Change Log
 
+### Version 1.1.0 (2020-10-23)
+
+* Show full path in changes.
+
 ### Version 1.0.6 (2019-02-16)
 
 * Update GitHub icon.
