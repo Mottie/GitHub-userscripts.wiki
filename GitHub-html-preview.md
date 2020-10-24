@@ -15,6 +15,10 @@ A userscript that adds preview links to HTML files
 
 ## Change Log
 
+### Version 1.0.3 (2020-10-23)
+
+* Increase external link icon to 14px. See [PR #129](https://github.com/Mottie/GitHub-userscripts/pull/129).
+
 ### Version 1.0.1 & 1.0.2 (2020-10-22)
 
 * Fix the bowser warnings about dangerous & deceptive content
