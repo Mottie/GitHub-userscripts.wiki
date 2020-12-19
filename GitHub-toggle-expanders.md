@@ -24,7 +24,7 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ### Expanders
 
-![github-toggle-expanders](https://cloud.githubusercontent.com/assets/136959/18611934/23386722-7d10-11e6-81b2-60db18079849.gif)
+![github-toggle-expanders](https://github.com/Mottie/GitHub-userscripts/blob/master/images/github-toggle-expanders.gif)
 
 ### Outdated Reviews
 
@@ -32,6 +32,9 @@ A userscript that toggles all expanders when one expander is shift-clicked
 
 ## Change Log
 
+### Version 2.0.1 (2020-12-18)
+
+* Update selector. Closes [issue #131](https://github.com/Mottie/GitHub-userscripts/issues/131).
 ### Version 2.0.0 (2019-09-02)
 
 Update to use new GitHub class names:
