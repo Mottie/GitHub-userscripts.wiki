@@ -27,11 +27,12 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
-### Version 2.1.0 &ndash; 2.1.1 (2021-01-31)
+### Version 2.1.0 &ndash; 2.1.2 (2021-01-31)
 
 * Make container resizable. Closes [issue #132](https://github.com/Mottie/GitHub-userscripts/issues/132).
 * Code cleanup
 * Increase collapse hit box & fix redundant binding
+* Fix logged out menu
 
 ### Version 2.0.6 (2021-01-31)
 
