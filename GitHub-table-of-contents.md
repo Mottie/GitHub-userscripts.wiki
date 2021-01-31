@@ -27,6 +27,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.0.6 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 2.0.5 (2020-08-08)
 
 * Don't include sidebar headers. Closes [issue #124](https://github.com/Mottie/GitHub-userscripts/issues/124).

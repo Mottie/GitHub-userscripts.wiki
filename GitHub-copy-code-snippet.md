@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.3.7 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 0.3.6 (2020-07-23)
 
 * Remove blue class. Closes [issue #119](https://github.com/Mottie/GitHub-userscripts/issues/119).

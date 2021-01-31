@@ -21,6 +21,10 @@ A userscript that adds filters that toggle diff & PR files by extension
 
 ## Change Log
 
+### Version 2.1.3 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 2.1.2 (2020-07-11)
 
 * Update selectors. Fixes [issue #113](https://github.com/Mottie/GitHub-userscripts/issues/113).

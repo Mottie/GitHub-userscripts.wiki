@@ -20,6 +20,10 @@ A userscript that shows whitespace (space, tabs and carriage returns) in code bl
 
 ## Change Log
 
+### Version 1.2.11 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 1.2.10 (2019-07-02)
 
 * Fix PR button alignment. Closes [issue #91](https://github.com/Mottie/GitHub-userscripts/issues/91).

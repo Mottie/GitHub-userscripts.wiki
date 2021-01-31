@@ -28,6 +28,10 @@ A userscript that toggles diff/PR and commit comments
 
 ## Change Log
 
+### Version 0.3.1 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 0.3.0 (2020-09-29)
 
 * Update selectors. Closes [issue #122](https://github.com/Mottie/GitHub-userscripts/issues/122).

@@ -33,6 +33,10 @@ A userscript that adds more diff code expanding buttons
 
 ## Change Log
 
+### Version 0.1.4 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 0.1.3 (2019-02-16)
 
 * Update GitHub icon.

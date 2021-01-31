@@ -20,6 +20,11 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+
+### Version 1.0.23 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 1.0.22 (2019-06-07)
 
 * Update selectors for GitHub changes & cleanup.

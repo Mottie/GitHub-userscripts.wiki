@@ -49,6 +49,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 3.1.2 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 3.1.1 (2020-08-08)
 
 * Fix JS error.

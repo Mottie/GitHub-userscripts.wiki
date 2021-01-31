@@ -210,6 +210,12 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.1.2 (2021-01-31)
+
+* Restore menu link. Closes [issue #133](https://github.com/Mottie/GitHub-userscripts/issues/133).
+* Update GitHub reserved names list.
+* Update mutation script.
+
 ### Version 1.1.1 (2020-08-10)
 
 * Fix JS error. Closes [issue #125](https://github.com/Mottie/GitHub-userscripts/issues/125).

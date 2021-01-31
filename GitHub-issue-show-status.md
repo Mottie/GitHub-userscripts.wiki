@@ -23,6 +23,10 @@ A userscript that adds an obvious indicator showing if an issue or pull request 
 
 ## Change Log
 
+### Version 1.0.7 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 1.0.6 (2019-02-16)
 
 * Update GitHub icon.

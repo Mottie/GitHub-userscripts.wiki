@@ -31,6 +31,10 @@ Note: repeat +1s removed, so this number may not match the "Hide +1s" value.
 
 ## Change Log
 
+### Version 1.4.5 (2021-01-31)
+
+* Update mutation script.
+
 ### Version 1.4.4 (2020-03-06)
 
 * Add Jenkins auto-merge & inactive deployments.
