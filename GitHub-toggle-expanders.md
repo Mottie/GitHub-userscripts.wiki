@@ -20,6 +20,14 @@ A userscript that toggles all expanders when one expander is shift-clicked
   * Use <kbd>Shift</kbd> + Click on an expander to toggle *all* expanders on the page.
   * In this case, adding the <kbd>Ctrl</kbd> key does not change the behavior. [As requested](https://github.com/Mottie/GitHub-userscripts/issues/87).
 
+* As mentioned in [issue #135](https://github.com/Mottie/GitHub-userscripts/issues/135), the state of the toggle expander is not shown by the button itself. If you use [Stylus](https://add0n.com/stylus.html), you can add, and adjust the following css to change the color:
+
+  ```css
+  .Details--on .ellipsis-expander {
+    background: var(--color-scale-blue-2);
+  }
+  ```
+
 ## Screenshot
 
 ### Expanders
