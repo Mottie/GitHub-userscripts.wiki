@@ -6,9 +6,13 @@ A userscript that adds a button to open a repo in VSCode using github1s.com
 
 ## Screenshot
 
-<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-in-vscode.png" width="400" />
+### Repo page
 
-<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-in-vscode-file.png" width="400" />
+<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-in-vscode.png" />
+
+### File page
+
+<img src="https://raw.githubusercontent.com/Mottie/GitHub-userscripts/master/images/github-in-vscode-file.png" />
 
 ## Change Log
 
