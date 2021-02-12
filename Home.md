@@ -21,6 +21,7 @@ Go to the specific userscript page:
 * [[GitHub font preview]] - Adds a font file preview.
 * [[GitHub html preview]] - Adds an external link to preview (most) html pages.
 * [[GitHub image preview]] - Preview repository images.
+* [[GitHub in VSCode]] - Adds a button to open a repo in VSCode using github1s.com.
 * [[GitHub issue counts]] - Adds a repo issues count to the user repository & organization page.
 * [[GitHub unknown license]] - Adds "unknown license" message in repos with no license set.
 * [[GitHub update fork]] - Adds a link to update your fork.

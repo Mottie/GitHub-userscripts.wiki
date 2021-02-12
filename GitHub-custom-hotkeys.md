@@ -210,6 +210,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.1.3 (2021-02-11)
+
+* Remove logs.
+
 ### Version 1.1.2 (2021-01-31)
 
 * Restore menu link. Closes [issue #133](https://github.com/Mottie/GitHub-userscripts/issues/133).
