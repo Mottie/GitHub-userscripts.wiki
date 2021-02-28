@@ -13,6 +13,7 @@ Go to the specific userscript page:
 * [[GitHub static time]] - Replaces relative times with a static time formatted as you like it.
 * [[GitHub table of contents]] - Adds a table of contents to both readme and wiki pages.
 * [[GitHub title notification]] - Changes the document title if there are unread messages.
+* [[GitHub watcher]] - Check a repo, folder, file or branch for updates.
 
 ## Repo
 
