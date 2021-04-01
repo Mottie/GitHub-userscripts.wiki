@@ -14,6 +14,11 @@ A userscript that adds code folding to GitHub files
 
 ## Change Log
 
+### Version 1.1.3 (2021-04-01)
+
+* Insert triangles before other nodes. See [PR #142](https://github.com/Mottie/GitHub-userscripts/pull/142); thanks [@murphyne](https://github.com/murphyne)!
+* Code cleanup
+
 ### Version 1.1.2 (2021-01-31)
 
 * Update mutation script.
