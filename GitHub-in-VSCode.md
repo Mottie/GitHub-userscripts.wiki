@@ -16,6 +16,10 @@ A userscript that adds a button to open a repo in VSCode using github1s.com
 
 ## Change Log
 
+### Version 0.1.1 (2021-06-10)
+
+* Make the link open in a new tab (per @147)
+
 ### Version 0.1.0 (2021-02-11)
 
 * Initial commit
