@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.5 (2021-07-21)
+
+* Update mutation script.
+
 ### Version 2.0.4 (2021-01-31)
 
 * Update mutation script.

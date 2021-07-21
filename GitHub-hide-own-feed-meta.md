@@ -15,6 +15,10 @@ A userscript that hides your own repo metadata in the GitHub feed
 
 ## Change Log
 
+### Version 0.1.8 (2021-07-21)
+
+* Update mutation script.
+
 ### Version 0.1.7 (2021-01-31)
 
 * Update mutation script.

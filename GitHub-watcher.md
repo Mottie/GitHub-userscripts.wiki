@@ -126,6 +126,11 @@ Use this button to delete the entry.
 
 ## Change Log
 
+### Version 0.2.1 (2021-07-21)
+
+* Update mutation script.
+* Update utils script.
+
 ### Version 0.2.0 (2021-02-28)
 
 * Initial commit.

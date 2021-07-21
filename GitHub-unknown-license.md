@@ -14,6 +14,11 @@ A userscript that adds "unknown license" message in repos with no license set
 
 ## Change Log
 
+### Version 0.1.3 (2021-07-21)
+
+* Update mutation script.
+* Update utils script.
+
 ### Version 0.1.2 (2021-01-31)
 
 * Update mutation script.

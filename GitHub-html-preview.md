@@ -15,6 +15,11 @@ A userscript that adds preview links to HTML files
 
 ## Change Log
 
+### Version 1.0.5 (2021-07-21)
+
+* Update mutation script.
+* Update utils script.
+
 ### Version 1.0.4 (2021-01-31)
 
 * Update mutation script.

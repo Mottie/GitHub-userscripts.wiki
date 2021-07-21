@@ -66,6 +66,11 @@ draw();
 
 ## Change Log
 
+### Version 2.0.6 (2021-07-21)
+
+* Update mutation script.
+* Update selectors.
+
 ### Version 2.0.5 (2021-01-31)
 
 * Update mutation script.
