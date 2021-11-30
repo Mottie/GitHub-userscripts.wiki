@@ -20,6 +20,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.25 (2021-11-30)
+
+* Fix colors.
+
 ### Version 1.0.24 (2021-07-21)
 
 * Update mutation script.

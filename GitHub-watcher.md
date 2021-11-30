@@ -126,6 +126,10 @@ Use this button to delete the entry.
 
 ## Change Log
 
+### Version 0.2.2 (2021-11-30)
+
+* Fix colors.
+
 ### Version 0.2.1 (2021-07-21)
 
 * Update mutation script.

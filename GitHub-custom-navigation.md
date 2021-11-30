@@ -330,6 +330,10 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.10 (2021-11-30)
+
+* Fix JS error.
+
 ### Version 1.1.9 (2020-05-10)
 
 * Fix navigation bar height. Closes [issue #110](https://github.com/Mottie/GitHub-userscripts/issues/110).
