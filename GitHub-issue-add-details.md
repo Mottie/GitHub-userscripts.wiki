@@ -12,6 +12,10 @@ A userscript that adds a button to insert a details block into comments
 
 ## Change Log
 
+### Version 1.0.11 (2022-02-14)
+
+* Update selector.
+
 ### Version 1.0.10 (2021-11-30)
 
 * Fix selector.
