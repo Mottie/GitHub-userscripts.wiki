@@ -10,6 +10,10 @@ A userscript that highlights filename & permission alterations
 
 ## Change Log
 
+### Version 1.1.5 (2022-02-28)
+
+* Fix colors again.
+
 ### Version 1.1.4 (2021-11-30)
 
 * Fix colors.

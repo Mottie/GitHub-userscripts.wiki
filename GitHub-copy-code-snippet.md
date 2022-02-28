@@ -11,6 +11,10 @@ A userscript adds a copy to clipboard button on hover of markdown code snippets
 
 ## Change Log
 
+### Version 0.3.9 (2022-02-24)
+
+* Copy code snippet now only enabled for Gists.
+
 ### Version 0.3.8 (2021-07-21)
 
 * Update mutation script.
