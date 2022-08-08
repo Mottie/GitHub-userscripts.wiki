@@ -14,6 +14,11 @@ A userscript that changes the document title if there are unread messages
 
 ## Change Log
 
+### Version 1.0.7 (2022-08-08)
+
+* Update notification detection
+* Fix set indicator variable. Thanks [@TFWol](https://github.com/TFWol)!
+
 ### Version 1.0.6 (2019-02-16)
 
 * Update GitHub icon.

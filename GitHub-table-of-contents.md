@@ -27,6 +27,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.1.4 (2022-04-30)
+
+* Add missing `GM.registerMenuCommand`. Thanks [@darkred](https://github.com/darkred)!
+
 ### Version 2.1.3 (2021-07-21)
 
 * Update mutation script.

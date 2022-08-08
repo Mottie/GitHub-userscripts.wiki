@@ -66,6 +66,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.7 (2022-05-30)
+
+* Support gist.github.com. Thanks [@thuanpham2311](https://github.com/thuanpham2311)!
+
 ### Version 2.0.6 (2021-07-21)
 
 * Update mutation script.
