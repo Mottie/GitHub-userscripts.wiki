@@ -66,6 +66,10 @@ draw();
 
 ## Change Log
 
+### Version 2.0.8 (2022-10-24)
+
+* Update dependencies
+
 ### Version 2.0.7 (2022-05-30)
 
 * Support gist.github.com. Thanks [@thuanpham2311](https://github.com/thuanpham2311)!

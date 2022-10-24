@@ -11,6 +11,10 @@ A userscript that adds links to diff and pull request headers to jump back & for
 
 ## Change Log
 
+### Version 1.2.18 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 1.2.17 (2021-07-21)
 
 * Move nav buttons. Closes [#158](https://github.com/Mottie/GitHub-userscripts/issues/158).

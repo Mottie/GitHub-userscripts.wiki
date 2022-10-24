@@ -9,6 +9,10 @@ A userscript that adds a button to insert RTL text blocks in comments
 
 ## Change Log
 
+### Version 1.3.3 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 1.3.2 (2021-07-21)
 
 * Update mutation script.

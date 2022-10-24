@@ -330,6 +330,12 @@ Gist - After
 
 ## Change Log
 
+### Version 1.1.11 (2022-10-24)
+
+* Fix nav in projects
+* Clean up
+* Update dependencies
+
 ### Version 1.1.10 (2021-11-30)
 
 * Fix JS error.

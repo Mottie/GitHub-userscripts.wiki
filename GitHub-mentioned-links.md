@@ -24,6 +24,11 @@ Links
 
 ## Change Log
 
+### Version 0.1.3 (2022-10-24)
+
+* Include count
+* Update dependencies.
+
 ### Version 0.1.2 (2021-07-21)
 
 * Update mutation script.

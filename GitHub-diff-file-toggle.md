@@ -10,10 +10,15 @@ A userscript that toggles all diff file viewed checkboxes
 
 ## Change Log
 
+### Version 0.1.3 (2022-10-24)
+
+* Update dependencies
+
+### Version 0.1.1 &ndash; 0.1.2 (2022-02-28)
+
+* Initial commit
+* Add meta URLs
+
 ### Version 0.1.0 (2020-08-02)
 
 * Shared in https://github.com/Mottie/GitHub-userscripts/issues/120.
-
-### Version 0.1.1 (2022-02-28)
-
-* Initial commit

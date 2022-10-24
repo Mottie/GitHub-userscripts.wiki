@@ -16,6 +16,10 @@ A userscript that adds a button to open a repo in VSCode using github1s.com
 
 ## Change Log
 
+### Version 0.1.4 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 0.1.3 (2022-01-06)
 
 * Hide VSCode button when printing (per #164). Thanks [@stdedos](https://github.com/stdedos)!

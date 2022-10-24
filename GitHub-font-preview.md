@@ -20,6 +20,10 @@ A userscript that adds a font file preview
 
 ## Change Log
 
+### Version 1.0.26 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 1.0.25 (2021-11-30)
 
 * Fix colors.

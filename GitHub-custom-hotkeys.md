@@ -210,6 +210,10 @@ Here is a basic hotkey example (paste this JSON into the code window)
 
 ## Change Log
 
+### Version 1.1.5 (2022-10-24)
+
+* Update dependencies
+
 ### Version 1.1.4 (2021-07-21)
 
 * Update mutation script.

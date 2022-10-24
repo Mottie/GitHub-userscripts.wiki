@@ -49,6 +49,10 @@ Following/You Know
 
 ## Change Log
 
+### Version 3.1.4 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 3.1.3 (2021-07-21)
 
 * Update mutation script.

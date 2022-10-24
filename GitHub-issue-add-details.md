@@ -12,6 +12,11 @@ A userscript that adds a button to insert a details block into comments
 
 ## Change Log
 
+### Version 1.0.12 (2022-10-24)
+
+* Fix in mutations file allows this to work in PR comments now.
+* Update dependencies.
+
 ### Version 1.0.11 (2022-02-14)
 
 * Update selector.

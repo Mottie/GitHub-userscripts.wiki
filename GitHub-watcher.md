@@ -126,6 +126,10 @@ Use this button to delete the entry.
 
 ## Change Log
 
+### Version 0.2.3 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 0.2.2 (2021-11-30)
 
 * Fix colors.

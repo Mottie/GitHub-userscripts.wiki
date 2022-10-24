@@ -12,6 +12,10 @@ A userscript that allows the previewing of repository images.
 
 ## Change Log
 
+### Version 2.0.8 (2022-10-24)
+
+* Update dependencies.
+
 ### Version 2.0.7 (2022-07-17)
 
 * Better compatibility with other extensions. Thanks [@kidonng](https://github.com/kidonng)!

@@ -92,6 +92,10 @@ A userscript that collapses markdown headers
 
 ## Change Log
 
+### Version 1.2.3 (2022-10-24)
+
+* Update dependencies
+
 ### Version 1.2.2 (2021-07-21)
 
 * Update mutation script.
