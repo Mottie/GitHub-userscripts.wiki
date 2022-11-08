@@ -27,6 +27,10 @@ A userscript that adds a table of contents to both readme and wiki pages.
 
 ## Change Log
 
+### Version 2.1.6 (2022-11-07)
+
+* Properly detect Gist markdown files
+
 ### Version 2.1.5 (2022-10-24)
 
 * Update dependencies.
